@@ -1,9 +1,15 @@
 [
  {
   "source": "Sandstorm",
-  "hits": 515,
-  "damage": 30.94,
-  "faints": 17
+  "hits": 538,
+  "damage": 32.26,
+  "faints": 20
+ },
+ {
+  "source": "Poison",
+  "hits": 183,
+  "damage": 22.91,
+  "faints": 16
  },
  {
   "source": "Stealth Rock",
@@ -12,16 +18,10 @@
   "faints": 2
  },
  {
-  "source": "Poison",
-  "hits": 179,
-  "damage": 22.47,
-  "faints": 16
- },
- {
   "source": "Life Orb recoil",
-  "hits": 209,
-  "damage": 20.23,
-  "faints": 7
+  "hits": 212,
+  "damage": 20.44,
+  "faints": 8
  },
  {
   "source": "Burn",
@@ -37,8 +37,8 @@
  },
  {
   "source": "Move recoil",
-  "hits": 31,
-  "damage": 5.57,
+  "hits": 32,
+  "damage": 5.82,
   "faints": 0
  },
  {

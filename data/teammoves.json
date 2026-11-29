@@ -40,20 +40,20 @@
   "share": 0.059
  },
  {
+  "id": "Alex|Crobat|Brave Bird",
+  "player": "Alex",
+  "pokemon": "Crobat",
+  "move": "Brave Bird",
+  "uses": 11,
+  "share": 0.282
+ },
+ {
   "id": "Alex|Crobat|Tailwind",
   "player": "Alex",
   "pokemon": "Crobat",
   "move": "Tailwind",
   "uses": 11,
-  "share": 0.289
- },
- {
-  "id": "Alex|Crobat|Brave Bird",
-  "player": "Alex",
-  "pokemon": "Crobat",
-  "move": "Brave Bird",
-  "uses": 10,
-  "share": 0.263
+  "share": 0.282
  },
  {
   "id": "Alex|Crobat|Super Fang",
@@ -61,7 +61,7 @@
   "pokemon": "Crobat",
   "move": "Super Fang",
   "uses": 7,
-  "share": 0.184
+  "share": 0.179
  },
  {
   "id": "Alex|Crobat|Taunt",
@@ -69,7 +69,7 @@
   "pokemon": "Crobat",
   "move": "Taunt",
   "uses": 5,
-  "share": 0.132
+  "share": 0.128
  },
  {
   "id": "Alex|Crobat|U-turn",
@@ -77,7 +77,7 @@
   "pokemon": "Crobat",
   "move": "U-turn",
   "uses": 5,
-  "share": 0.132
+  "share": 0.128
  },
  {
   "id": "Alex|Gurdurr|Wide Guard",
@@ -125,7 +125,7 @@
   "pokemon": "Kangaskhan",
   "move": "Rock Slide",
   "uses": 6,
-  "share": 0.261
+  "share": 0.25
  },
  {
   "id": "Alex|Kangaskhan|Fake Out",
@@ -133,7 +133,7 @@
   "pokemon": "Kangaskhan",
   "move": "Fake Out",
   "uses": 5,
-  "share": 0.217
+  "share": 0.208
  },
  {
   "id": "Alex|Kangaskhan|Protect",
@@ -141,7 +141,7 @@
   "pokemon": "Kangaskhan",
   "move": "Protect",
   "uses": 5,
-  "share": 0.217
+  "share": 0.208
  },
  {
   "id": "Alex|Kangaskhan|Sucker Punch",
@@ -149,7 +149,7 @@
   "pokemon": "Kangaskhan",
   "move": "Sucker Punch",
   "uses": 4,
-  "share": 0.174
+  "share": 0.167
  },
  {
   "id": "Alex|Kangaskhan|Return",
@@ -157,7 +157,15 @@
   "pokemon": "Kangaskhan",
   "move": "Return",
   "uses": 3,
-  "share": 0.13
+  "share": 0.125
+ },
+ {
+  "id": "Alex|Kangaskhan|Ice Punch",
+  "player": "Alex",
+  "pokemon": "Kangaskhan",
+  "move": "Ice Punch",
+  "uses": 1,
+  "share": 0.042
  },
  {
   "id": "Alex|Keldeo|Secret Sword",
@@ -165,15 +173,15 @@
   "pokemon": "Keldeo",
   "move": "Secret Sword",
   "uses": 15,
-  "share": 0.395
+  "share": 0.385
  },
  {
   "id": "Alex|Keldeo|Hidden Power",
   "player": "Alex",
   "pokemon": "Keldeo",
   "move": "Hidden Power",
-  "uses": 10,
-  "share": 0.263
+  "uses": 11,
+  "share": 0.282
  },
  {
   "id": "Alex|Keldeo|Protect",
@@ -181,7 +189,7 @@
   "pokemon": "Keldeo",
   "move": "Protect",
   "uses": 7,
-  "share": 0.184
+  "share": 0.179
  },
  {
   "id": "Alex|Keldeo|Hydro Pump",
@@ -189,7 +197,7 @@
   "pokemon": "Keldeo",
   "move": "Hydro Pump",
   "uses": 6,
-  "share": 0.158
+  "share": 0.154
  },
  {
   "id": "Alex|Metagross|Meteor Mash",
@@ -197,23 +205,23 @@
   "pokemon": "Metagross",
   "move": "Meteor Mash",
   "uses": 16,
-  "share": 0.333
+  "share": 0.302
  },
  {
   "id": "Alex|Metagross|Zen Headbutt",
   "player": "Alex",
   "pokemon": "Metagross",
   "move": "Zen Headbutt",
-  "uses": 13,
-  "share": 0.271
+  "uses": 14,
+  "share": 0.264
  },
  {
   "id": "Alex|Metagross|Protect",
   "player": "Alex",
   "pokemon": "Metagross",
   "move": "Protect",
-  "uses": 9,
-  "share": 0.188
+  "uses": 11,
+  "share": 0.208
  },
  {
   "id": "Alex|Metagross|Bullet Punch",
@@ -221,15 +229,15 @@
   "pokemon": "Metagross",
   "move": "Bullet Punch",
   "uses": 6,
-  "share": 0.125
+  "share": 0.113
  },
  {
   "id": "Alex|Metagross|Ice Punch",
   "player": "Alex",
   "pokemon": "Metagross",
   "move": "Ice Punch",
-  "uses": 4,
-  "share": 0.083
+  "uses": 6,
+  "share": 0.113
  },
  {
   "id": "Alex|Piloswine|Earthquake",
@@ -268,8 +276,16 @@
   "player": "Alex",
   "pokemon": "Rotom-Wash",
   "move": "Volt Switch",
-  "uses": 17,
-  "share": 0.548
+  "uses": 20,
+  "share": 0.556
+ },
+ {
+  "id": "Alex|Rotom-Wash|Hydro Pump",
+  "player": "Alex",
+  "pokemon": "Rotom-Wash",
+  "move": "Hydro Pump",
+  "uses": 7,
+  "share": 0.194
  },
  {
   "id": "Alex|Rotom-Wash|Thunder Wave",
@@ -277,15 +293,7 @@
   "pokemon": "Rotom-Wash",
   "move": "Thunder Wave",
   "uses": 6,
-  "share": 0.194
- },
- {
-  "id": "Alex|Rotom-Wash|Hydro Pump",
-  "player": "Alex",
-  "pokemon": "Rotom-Wash",
-  "move": "Hydro Pump",
-  "uses": 5,
-  "share": 0.161
+  "share": 0.167
  },
  {
   "id": "Alex|Rotom-Wash|Protect",
@@ -293,7 +301,7 @@
   "pokemon": "Rotom-Wash",
   "move": "Protect",
   "uses": 1,
-  "share": 0.032
+  "share": 0.028
  },
  {
   "id": "Alex|Rotom-Wash|Thunderbolt",
@@ -301,7 +309,7 @@
   "pokemon": "Rotom-Wash",
   "move": "Thunderbolt",
   "uses": 1,
-  "share": 0.032
+  "share": 0.028
  },
  {
   "id": "Alex|Rotom-Wash|Will-O-Wisp",
@@ -309,15 +317,15 @@
   "pokemon": "Rotom-Wash",
   "move": "Will-O-Wisp",
   "uses": 1,
-  "share": 0.032
+  "share": 0.028
  },
  {
   "id": "Alex|Stoutland|Ice Fang",
   "player": "Alex",
   "pokemon": "Stoutland",
   "move": "Ice Fang",
-  "uses": 12,
-  "share": 0.375
+  "uses": 14,
+  "share": 0.389
  },
  {
   "id": "Alex|Stoutland|Return",
@@ -325,7 +333,7 @@
   "pokemon": "Stoutland",
   "move": "Return",
   "uses": 9,
-  "share": 0.281
+  "share": 0.25
  },
  {
   "id": "Alex|Stoutland|Crunch",
@@ -333,7 +341,7 @@
   "pokemon": "Stoutland",
   "move": "Crunch",
   "uses": 8,
-  "share": 0.25
+  "share": 0.222
  },
  {
   "id": "Alex|Stoutland|Protect",
@@ -341,7 +349,15 @@
   "pokemon": "Stoutland",
   "move": "Protect",
   "uses": 3,
-  "share": 0.094
+  "share": 0.083
+ },
+ {
+  "id": "Alex|Stoutland|Superpower",
+  "player": "Alex",
+  "pokemon": "Stoutland",
+  "move": "Superpower",
+  "uses": 2,
+  "share": 0.056
  },
  {
   "id": "Alex|Tangrowth|Rage Powder",
@@ -396,16 +412,16 @@
   "player": "Alex",
   "pokemon": "Tyranitar",
   "move": "Rock Slide",
-  "uses": 22,
-  "share": 0.407
+  "uses": 25,
+  "share": 0.417
  },
  {
   "id": "Alex|Tyranitar|Protect",
   "player": "Alex",
   "pokemon": "Tyranitar",
   "move": "Protect",
-  "uses": 17,
-  "share": 0.315
+  "uses": 20,
+  "share": 0.333
  },
  {
   "id": "Alex|Tyranitar|Earthquake",
@@ -413,7 +429,7 @@
   "pokemon": "Tyranitar",
   "move": "Earthquake",
   "uses": 12,
-  "share": 0.222
+  "share": 0.2
  },
  {
   "id": "Alex|Tyranitar|Crunch",
@@ -421,7 +437,7 @@
   "pokemon": "Tyranitar",
   "move": "Crunch",
   "uses": 3,
-  "share": 0.056
+  "share": 0.05
  },
  {
   "id": "Bo|Chandelure|Heat Wave",
@@ -756,8 +772,8 @@
   "player": "Brayden",
   "pokemon": "Celebi",
   "move": "Hidden Power",
-  "uses": 12,
-  "share": 0.387
+  "uses": 13,
+  "share": 0.394
  },
  {
   "id": "Brayden|Celebi|Calm Mind",
@@ -765,7 +781,7 @@
   "pokemon": "Celebi",
   "move": "Calm Mind",
   "uses": 8,
-  "share": 0.258
+  "share": 0.242
  },
  {
   "id": "Brayden|Celebi|Psychic",
@@ -773,7 +789,7 @@
   "pokemon": "Celebi",
   "move": "Psychic",
   "uses": 6,
-  "share": 0.194
+  "share": 0.182
  },
  {
   "id": "Brayden|Celebi|Rest",
@@ -781,7 +797,15 @@
   "pokemon": "Celebi",
   "move": "Rest",
   "uses": 5,
-  "share": 0.161
+  "share": 0.152
+ },
+ {
+  "id": "Brayden|Celebi|Leaf Storm",
+  "player": "Brayden",
+  "pokemon": "Celebi",
+  "move": "Leaf Storm",
+  "uses": 1,
+  "share": 0.03
  },
  {
   "id": "Brayden|Entei|Flamethrower",
@@ -884,24 +908,24 @@
   "player": "Brayden",
   "pokemon": "Honchkrow",
   "move": "Sucker Punch",
-  "uses": 13,
-  "share": 0.371
+  "uses": 16,
+  "share": 0.381
  },
  {
   "id": "Brayden|Honchkrow|Superpower",
   "player": "Brayden",
   "pokemon": "Honchkrow",
   "move": "Superpower",
-  "uses": 12,
-  "share": 0.343
+  "uses": 14,
+  "share": 0.333
  },
  {
   "id": "Brayden|Honchkrow|Protect",
   "player": "Brayden",
   "pokemon": "Honchkrow",
   "move": "Protect",
-  "uses": 6,
-  "share": 0.171
+  "uses": 8,
+  "share": 0.19
  },
  {
   "id": "Brayden|Honchkrow|Brave Bird",
@@ -909,15 +933,15 @@
   "pokemon": "Honchkrow",
   "move": "Brave Bird",
   "uses": 4,
-  "share": 0.114
+  "share": 0.095
  },
  {
   "id": "Brayden|Mienshao|Fake Out",
   "player": "Brayden",
   "pokemon": "Mienshao",
   "move": "Fake Out",
-  "uses": 22,
-  "share": 0.478
+  "uses": 25,
+  "share": 0.472
  },
  {
   "id": "Brayden|Mienshao|Rock Slide",
@@ -925,7 +949,7 @@
   "pokemon": "Mienshao",
   "move": "Rock Slide",
   "uses": 10,
-  "share": 0.217
+  "share": 0.189
  },
  {
   "id": "Brayden|Mienshao|Drain Punch",
@@ -933,7 +957,15 @@
   "pokemon": "Mienshao",
   "move": "Drain Punch",
   "uses": 8,
-  "share": 0.174
+  "share": 0.151
+ },
+ {
+  "id": "Brayden|Mienshao|Low Kick",
+  "player": "Brayden",
+  "pokemon": "Mienshao",
+  "move": "Low Kick",
+  "uses": 4,
+  "share": 0.075
  },
  {
   "id": "Brayden|Mienshao|Wide Guard",
@@ -941,15 +973,15 @@
   "pokemon": "Mienshao",
   "move": "Wide Guard",
   "uses": 3,
-  "share": 0.065
+  "share": 0.057
  },
  {
-  "id": "Brayden|Mienshao|Low Kick",
+  "id": "Brayden|Mienshao|U-turn",
   "player": "Brayden",
   "pokemon": "Mienshao",
-  "move": "Low Kick",
+  "move": "U-turn",
   "uses": 2,
-  "share": 0.043
+  "share": 0.038
  },
  {
   "id": "Brayden|Mienshao|Acrobatics",
@@ -957,15 +989,15 @@
   "pokemon": "Mienshao",
   "move": "Acrobatics",
   "uses": 1,
-  "share": 0.022
+  "share": 0.019
  },
  {
   "id": "Brayden|Milotic|Scald",
   "player": "Brayden",
   "pokemon": "Milotic",
   "move": "Scald",
-  "uses": 17,
-  "share": 0.354
+  "uses": 18,
+  "share": 0.34
  },
  {
   "id": "Brayden|Milotic|Ice Beam",
@@ -973,23 +1005,23 @@
   "pokemon": "Milotic",
   "move": "Ice Beam",
   "uses": 11,
-  "share": 0.229
+  "share": 0.208
  },
  {
   "id": "Brayden|Milotic|Recover",
   "player": "Brayden",
   "pokemon": "Milotic",
   "move": "Recover",
-  "uses": 8,
-  "share": 0.167
+  "uses": 9,
+  "share": 0.17
  },
  {
   "id": "Brayden|Milotic|Toxic",
   "player": "Brayden",
   "pokemon": "Milotic",
   "move": "Toxic",
-  "uses": 5,
-  "share": 0.104
+  "uses": 7,
+  "share": 0.132
  },
  {
   "id": "Brayden|Milotic|Magic Coat",
@@ -997,7 +1029,7 @@
   "pokemon": "Milotic",
   "move": "Magic Coat",
   "uses": 3,
-  "share": 0.062
+  "share": 0.057
  },
  {
   "id": "Brayden|Milotic|Whirlpool",
@@ -1005,7 +1037,7 @@
   "pokemon": "Milotic",
   "move": "Whirlpool",
   "uses": 2,
-  "share": 0.042
+  "share": 0.038
  },
  {
   "id": "Brayden|Milotic|Haze",
@@ -1013,7 +1045,15 @@
   "pokemon": "Milotic",
   "move": "Haze",
   "uses": 1,
-  "share": 0.021
+  "share": 0.019
+ },
+ {
+  "id": "Brayden|Milotic|Protect",
+  "player": "Brayden",
+  "pokemon": "Milotic",
+  "move": "Protect",
+  "uses": 1,
+  "share": 0.019
  },
  {
   "id": "Brayden|Milotic|Taunt",
@@ -1021,7 +1061,7 @@
   "pokemon": "Milotic",
   "move": "Taunt",
   "uses": 1,
-  "share": 0.021
+  "share": 0.019
  },
  {
   "id": "Brayden|Salamence|Draco Meteor",
@@ -1029,7 +1069,7 @@
   "pokemon": "Salamence",
   "move": "Draco Meteor",
   "uses": 5,
-  "share": 0.455
+  "share": 0.417
  },
  {
   "id": "Brayden|Salamence|Flamethrower",
@@ -1037,7 +1077,7 @@
   "pokemon": "Salamence",
   "move": "Flamethrower",
   "uses": 2,
-  "share": 0.182
+  "share": 0.167
  },
  {
   "id": "Brayden|Salamence|Earthquake",
@@ -1045,7 +1085,7 @@
   "pokemon": "Salamence",
   "move": "Earthquake",
   "uses": 1,
-  "share": 0.091
+  "share": 0.083
  },
  {
   "id": "Brayden|Salamence|Heat Wave",
@@ -1053,7 +1093,7 @@
   "pokemon": "Salamence",
   "move": "Heat Wave",
   "uses": 1,
-  "share": 0.091
+  "share": 0.083
  },
  {
   "id": "Brayden|Salamence|Hydro Pump",
@@ -1061,7 +1101,15 @@
   "pokemon": "Salamence",
   "move": "Hydro Pump",
   "uses": 1,
-  "share": 0.091
+  "share": 0.083
+ },
+ {
+  "id": "Brayden|Salamence|Outrage",
+  "player": "Brayden",
+  "pokemon": "Salamence",
+  "move": "Outrage",
+  "uses": 1,
+  "share": 0.083
  },
  {
   "id": "Brayden|Salamence|Protect",
@@ -1069,7 +1117,15 @@
   "pokemon": "Salamence",
   "move": "Protect",
   "uses": 1,
-  "share": 0.091
+  "share": 0.083
+ },
+ {
+  "id": "Brayden|Thundurus-Therian|Thunderbolt",
+  "player": "Brayden",
+  "pokemon": "Thundurus-Therian",
+  "move": "Thunderbolt",
+  "uses": 13,
+  "share": 0.464
  },
  {
   "id": "Brayden|Thundurus-Therian|Hidden Power",
@@ -1077,15 +1133,7 @@
   "pokemon": "Thundurus-Therian",
   "move": "Hidden Power",
   "uses": 8,
-  "share": 0.348
- },
- {
-  "id": "Brayden|Thundurus-Therian|Thunderbolt",
-  "player": "Brayden",
-  "pokemon": "Thundurus-Therian",
-  "move": "Thunderbolt",
-  "uses": 8,
-  "share": 0.348
+  "share": 0.286
  },
  {
   "id": "Brayden|Thundurus-Therian|Grass Knot",
@@ -1093,7 +1141,7 @@
   "pokemon": "Thundurus-Therian",
   "move": "Grass Knot",
   "uses": 7,
-  "share": 0.304
+  "share": 0.25
  },
  {
   "id": "Brayden|Uxie|Psychic",

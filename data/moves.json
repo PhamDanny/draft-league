@@ -1,7 +1,7 @@
 [
  {
   "move": "Protect",
-  "uses": 399,
+  "uses": 407,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
@@ -17,27 +17,35 @@
  },
  {
   "move": "Fake Out",
-  "uses": 108,
+  "uses": 111,
   "kos": 5,
-  "damage": 9.31,
+  "damage": 9.68,
   "damage_per_use": 0.09,
-  "kos_per_10_uses": 0.46
+  "kos_per_10_uses": 0.45
  },
  {
   "move": "Scald",
-  "uses": 100,
+  "uses": 101,
   "kos": 18,
   "damage": 27.82,
   "damage_per_use": 0.28,
-  "kos_per_10_uses": 1.8
+  "kos_per_10_uses": 1.78
+ },
+ {
+  "move": "Thunderbolt",
+  "uses": 85,
+  "kos": 31,
+  "damage": 36.61,
+  "damage_per_use": 0.43,
+  "kos_per_10_uses": 3.65
  },
  {
   "move": "Hidden Power",
-  "uses": 82,
-  "kos": 31,
-  "damage": 33.68,
-  "damage_per_use": 0.41,
-  "kos_per_10_uses": 3.78
+  "uses": 84,
+  "kos": 33,
+  "damage": 35.02,
+  "damage_per_use": 0.42,
+  "kos_per_10_uses": 3.93
  },
  {
   "move": "Earthquake",
@@ -48,16 +56,8 @@
   "kos_per_10_uses": 3.21
  },
  {
-  "move": "Thunderbolt",
-  "uses": 80,
-  "kos": 28,
-  "damage": 33.7,
-  "damage_per_use": 0.42,
-  "kos_per_10_uses": 3.5
- },
- {
   "move": "Toxic",
-  "uses": 76,
+  "uses": 78,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
@@ -65,11 +65,11 @@
  },
  {
   "move": "Rock Slide",
-  "uses": 74,
-  "kos": 27,
-  "damage": 28.82,
-  "damage_per_use": 0.39,
-  "kos_per_10_uses": 3.65
+  "uses": 77,
+  "kos": 28,
+  "damage": 29.48,
+  "damage_per_use": 0.38,
+  "kos_per_10_uses": 3.64
  },
  {
   "move": "Psychic",
@@ -161,11 +161,11 @@
  },
  {
   "move": "Volt Switch",
-  "uses": 41,
-  "kos": 6,
-  "damage": 8.93,
-  "damage_per_use": 0.22,
-  "kos_per_10_uses": 1.46
+  "uses": 44,
+  "kos": 7,
+  "damage": 10.95,
+  "damage_per_use": 0.25,
+  "kos_per_10_uses": 1.59
  },
  {
   "move": "Will-O-Wisp",
@@ -208,6 +208,14 @@
   "kos_per_10_uses": 1.35
  },
  {
+  "move": "Superpower",
+  "uses": 37,
+  "kos": 14,
+  "damage": 15.57,
+  "damage_per_use": 0.42,
+  "kos_per_10_uses": 3.78
+ },
+ {
   "move": "Tailwind",
   "uses": 37,
   "kos": 0,
@@ -230,14 +238,6 @@
   "damage": 0.0,
   "damage_per_use": null,
   "kos_per_10_uses": null
- },
- {
-  "move": "Superpower",
-  "uses": 33,
-  "kos": 12,
-  "damage": 13.69,
-  "damage_per_use": 0.41,
-  "kos_per_10_uses": 3.64
  },
  {
   "move": "Grass Knot",
@@ -272,6 +272,30 @@
   "kos_per_10_uses": null
  },
  {
+  "move": "Recover",
+  "uses": 25,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "U-turn",
+  "uses": 25,
+  "kos": 3,
+  "damage": 7.89,
+  "damage_per_use": 0.32,
+  "kos_per_10_uses": 1.2
+ },
+ {
+  "move": "Ice Fang",
+  "uses": 24,
+  "kos": 7,
+  "damage": 8.17,
+  "damage_per_use": 0.34,
+  "kos_per_10_uses": 2.92
+ },
+ {
   "move": "Knock Off",
   "uses": 24,
   "kos": 1,
@@ -280,12 +304,12 @@
   "kos_per_10_uses": 0.42
  },
  {
-  "move": "Recover",
+  "move": "Sucker Punch",
   "uses": 24,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
+  "kos": 6,
+  "damage": 4.03,
+  "damage_per_use": 0.17,
+  "kos_per_10_uses": 2.5
  },
  {
   "move": "Acrobatics",
@@ -294,14 +318,6 @@
   "damage": 10.17,
   "damage_per_use": 0.44,
   "kos_per_10_uses": 3.04
- },
- {
-  "move": "U-turn",
-  "uses": 23,
-  "kos": 3,
-  "damage": 6.99,
-  "damage_per_use": 0.3,
-  "kos_per_10_uses": 1.3
  },
  {
   "move": "Calm Mind",
@@ -320,12 +336,12 @@
   "kos_per_10_uses": 3.18
  },
  {
-  "move": "Ice Fang",
+  "move": "Hydro Pump",
   "uses": 22,
-  "kos": 6,
-  "damage": 6.83,
-  "damage_per_use": 0.31,
-  "kos_per_10_uses": 2.73
+  "kos": 9,
+  "damage": 8.3,
+  "damage_per_use": 0.38,
+  "kos_per_10_uses": 4.09
  },
  {
   "move": "Detect",
@@ -336,28 +352,12 @@
   "kos_per_10_uses": null
  },
  {
-  "move": "Sucker Punch",
-  "uses": 21,
-  "kos": 6,
-  "damage": 3.36,
-  "damage_per_use": 0.16,
-  "kos_per_10_uses": 2.86
- },
- {
   "move": "Sunny Day",
   "uses": 21,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
   "kos_per_10_uses": null
- },
- {
-  "move": "Hydro Pump",
-  "uses": 20,
-  "kos": 9,
-  "damage": 6.74,
-  "damage_per_use": 0.34,
-  "kos_per_10_uses": 4.5
  },
  {
   "move": "Night Shade",
@@ -374,6 +374,14 @@
   "damage": 9.79,
   "damage_per_use": 0.52,
   "kos_per_10_uses": 5.26
+ },
+ {
+  "move": "Ice Punch",
+  "uses": 18,
+  "kos": 2,
+  "damage": 6.58,
+  "damage_per_use": 0.37,
+  "kos_per_10_uses": 1.11
  },
  {
   "move": "Icy Wind",
@@ -408,6 +416,14 @@
   "kos_per_10_uses": 1.18
  },
  {
+  "move": "Brave Bird",
+  "uses": 17,
+  "kos": 4,
+  "damage": 8.84,
+  "damage_per_use": 0.52,
+  "kos_per_10_uses": 2.35
+ },
+ {
   "move": "Leaf Blade",
   "uses": 17,
   "kos": 4,
@@ -438,14 +454,6 @@
   "damage": 6.36,
   "damage_per_use": 0.37,
   "kos_per_10_uses": 2.94
- },
- {
-  "move": "Brave Bird",
-  "uses": 16,
-  "kos": 3,
-  "damage": 7.84,
-  "damage_per_use": 0.49,
-  "kos_per_10_uses": 1.88
  },
  {
   "move": "Bullet Punch",
@@ -504,14 +512,6 @@
   "kos_per_10_uses": 4.0
  },
  {
-  "move": "Ice Punch",
-  "uses": 15,
-  "kos": 2,
-  "damage": 4.63,
-  "damage_per_use": 0.31,
-  "kos_per_10_uses": 1.33
- },
- {
   "move": "Megahorn",
   "uses": 15,
   "kos": 8,
@@ -552,6 +552,14 @@
   "kos_per_10_uses": null
  },
  {
+  "move": "Low Kick",
+  "uses": 14,
+  "kos": 10,
+  "damage": 9.15,
+  "damage_per_use": 0.65,
+  "kos_per_10_uses": 7.14
+ },
+ {
   "move": "Super Fang",
   "uses": 14,
   "kos": 0,
@@ -566,6 +574,14 @@
   "damage": 0.0,
   "damage_per_use": null,
   "kos_per_10_uses": null
+ },
+ {
+  "move": "Zen Headbutt",
+  "uses": 14,
+  "kos": 6,
+  "damage": 6.18,
+  "damage_per_use": 0.44,
+  "kos_per_10_uses": 4.29
  },
  {
   "move": "Dragon Claw",
@@ -600,22 +616,6 @@
   "kos_per_10_uses": 3.08
  },
  {
-  "move": "Zen Headbutt",
-  "uses": 13,
-  "kos": 5,
-  "damage": 5.75,
-  "damage_per_use": 0.44,
-  "kos_per_10_uses": 3.85
- },
- {
-  "move": "Low Kick",
-  "uses": 12,
-  "kos": 9,
-  "damage": 7.71,
-  "damage_per_use": 0.64,
-  "kos_per_10_uses": 7.5
- },
- {
   "move": "Shadow Ball",
   "uses": 12,
   "kos": 3,
@@ -646,6 +646,14 @@
   "damage": 2.96,
   "damage_per_use": 0.27,
   "kos_per_10_uses": 0.0
+ },
+ {
+  "move": "Outrage",
+  "uses": 11,
+  "kos": 6,
+  "damage": 7.01,
+  "damage_per_use": 0.64,
+  "kos_per_10_uses": 5.45
  },
  {
   "move": "Reflect",
@@ -686,14 +694,6 @@
   "damage": 1.48,
   "damage_per_use": 0.15,
   "kos_per_10_uses": 2.0
- },
- {
-  "move": "Outrage",
-  "uses": 10,
-  "kos": 6,
-  "damage": 6.31,
-  "damage_per_use": 0.63,
-  "kos_per_10_uses": 6.0
  },
  {
   "move": "Spore",
@@ -808,6 +808,14 @@
   "kos_per_10_uses": 3.33
  },
  {
+  "move": "Leaf Storm",
+  "uses": 6,
+  "kos": 3,
+  "damage": 2.63,
+  "damage_per_use": 0.44,
+  "kos_per_10_uses": 5.0
+ },
+ {
   "move": "Magic Coat",
   "uses": 6,
   "kos": 0,
@@ -862,14 +870,6 @@
   "damage": 0.0,
   "damage_per_use": null,
   "kos_per_10_uses": null
- },
- {
-  "move": "Leaf Storm",
-  "uses": 5,
-  "kos": 2,
-  "damage": 2.47,
-  "damage_per_use": 0.49,
-  "kos_per_10_uses": 4.0
  },
  {
   "move": "Solar Beam",
