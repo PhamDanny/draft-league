@@ -1434,66 +1434,66 @@
   "player": "Ethan",
   "event": "Crits you landed",
   "kind": "Critical hits",
-  "tries": 158,
-  "happened": 11,
-  "expected": 9.88,
-  "luck": 1.12,
-  "score": 0.37
+  "tries": 202,
+  "happened": 14,
+  "expected": 12.62,
+  "luck": 1.38,
+  "score": 0.4
  },
  {
   "id": "Ethan|crit|vic",
   "player": "Ethan",
   "event": "Crits you took",
   "kind": "Critical hits",
-  "tries": 181,
-  "happened": 10,
-  "expected": 11.5,
-  "luck": 1.5,
-  "score": 0.46
+  "tries": 234,
+  "happened": 11,
+  "expected": 14.81,
+  "luck": 3.81,
+  "score": 1.02
  },
  {
   "id": "Ethan|acc|ben",
   "player": "Ethan",
   "event": "Your moves hitting",
   "kind": "Accuracy",
-  "tries": 52,
-  "happened": 46,
-  "expected": 45.25,
-  "luck": 0.75,
-  "score": 0.32
+  "tries": 55,
+  "happened": 48,
+  "expected": 47.75,
+  "luck": 0.25,
+  "score": 0.1
  },
  {
   "id": "Ethan|acc|vic",
   "player": "Ethan",
   "event": "Opponent moves hitting you",
   "kind": "Accuracy",
-  "tries": 73,
-  "happened": 70,
-  "expected": 65.45,
-  "luck": -4.55,
-  "score": -1.77
+  "tries": 95,
+  "happened": 87,
+  "expected": 84.65,
+  "luck": -2.35,
+  "score": -0.78
  },
  {
   "id": "Ethan|brn|ben",
   "player": "Ethan",
   "event": "Burns you inflicted",
   "kind": "Burns",
-  "tries": 23,
-  "happened": 1,
-  "expected": 2.3,
-  "luck": -1.3,
-  "score": -0.9
+  "tries": 30,
+  "happened": 3,
+  "expected": 4.4,
+  "luck": -1.4,
+  "score": -0.74
  },
  {
   "id": "Ethan|brn|vic",
   "player": "Ethan",
   "event": "Burns you took",
   "kind": "Burns",
-  "tries": 5,
-  "happened": 2,
-  "expected": 1.5,
-  "luck": -0.5,
-  "score": -0.49
+  "tries": 14,
+  "happened": 5,
+  "expected": 3.6,
+  "luck": -1.4,
+  "score": -0.87
  },
  {
   "id": "Ethan|frz|ben",
@@ -1555,22 +1555,22 @@
   "player": "Ethan",
   "event": "Flinches you took",
   "kind": "Flinches",
-  "tries": 11,
+  "tries": 12,
   "happened": 0,
-  "expected": 2.6,
-  "luck": 2.6,
-  "score": 1.89
+  "expected": 2.9,
+  "luck": 2.9,
+  "score": 2.0
  },
  {
   "id": "Ethan|drop|ben",
   "player": "Ethan",
   "event": "Stat drops you caused",
   "kind": "Stat drops",
-  "tries": 8,
+  "tries": 12,
   "happened": 2,
-  "expected": 0.8,
-  "luck": 1.2,
-  "score": 1.41
+  "expected": 1.2,
+  "luck": 0.8,
+  "score": 0.77
  },
  {
   "id": "Ethan|drop|vic",
@@ -1582,6 +1582,28 @@
   "expected": 2.0,
   "luck": -1.0,
   "score": -0.76
+ },
+ {
+  "id": "Ethan|other|ben",
+  "player": "Ethan",
+  "event": "Other effects you caused",
+  "kind": "Other effects",
+  "tries": 4,
+  "happened": 2,
+  "expected": 1.2,
+  "luck": 0.8,
+  "score": 0.87
+ },
+ {
+  "id": "Ethan|other|vic",
+  "player": "Ethan",
+  "event": "Other effects you took",
+  "kind": "Other effects",
+  "tries": 2,
+  "happened": 0,
+  "expected": 0.4,
+  "luck": 0.4,
+  "score": 0.71
  },
  {
   "id": "Ethan|fpar|ben",
@@ -1632,66 +1654,66 @@
   "player": "Max",
   "event": "Crits you landed",
   "kind": "Critical hits",
-  "tries": 196,
-  "happened": 11,
-  "expected": 12.25,
-  "luck": -1.25,
-  "score": -0.37
+  "tries": 249,
+  "happened": 12,
+  "expected": 15.56,
+  "luck": -3.56,
+  "score": -0.93
  },
  {
   "id": "Max|crit|vic",
   "player": "Max",
   "event": "Crits you took",
   "kind": "Critical hits",
-  "tries": 226,
-  "happened": 17,
-  "expected": 14.62,
-  "luck": -2.38,
-  "score": -0.64
+  "tries": 270,
+  "happened": 20,
+  "expected": 17.38,
+  "luck": -2.62,
+  "score": -0.65
  },
  {
   "id": "Max|acc|ben",
   "player": "Max",
   "event": "Your moves hitting",
   "kind": "Accuracy",
-  "tries": 39,
-  "happened": 37,
-  "expected": 34.95,
-  "luck": 2.05,
-  "score": 1.09
+  "tries": 61,
+  "happened": 54,
+  "expected": 54.15,
+  "luck": -0.15,
+  "score": -0.06
  },
  {
   "id": "Max|acc|vic",
   "player": "Max",
   "event": "Opponent moves hitting you",
   "kind": "Accuracy",
-  "tries": 76,
-  "happened": 67,
-  "expected": 66.8,
-  "luck": -0.2,
-  "score": -0.07
+  "tries": 79,
+  "happened": 69,
+  "expected": 69.3,
+  "luck": 0.3,
+  "score": 0.11
  },
  {
   "id": "Max|brn|ben",
   "player": "Max",
   "event": "Burns you inflicted",
   "kind": "Burns",
-  "tries": 20,
-  "happened": 2,
-  "expected": 4.2,
-  "luck": -2.2,
-  "score": -1.25
+  "tries": 29,
+  "happened": 5,
+  "expected": 6.3,
+  "luck": -1.3,
+  "score": -0.6
  },
  {
   "id": "Max|brn|vic",
   "player": "Max",
   "event": "Burns you took",
   "kind": "Burns",
-  "tries": 27,
-  "happened": 6,
-  "expected": 3.5,
-  "luck": -2.5,
-  "score": -1.47
+  "tries": 34,
+  "happened": 8,
+  "expected": 5.6,
+  "luck": -2.4,
+  "score": -1.15
  },
  {
   "id": "Max|frz|ben",
@@ -1731,11 +1753,11 @@
   "player": "Max",
   "event": "Flinches you caused",
   "kind": "Flinches",
-  "tries": 5,
+  "tries": 6,
   "happened": 2,
-  "expected": 1.5,
-  "luck": 0.5,
-  "score": 0.49
+  "expected": 1.8,
+  "luck": 0.2,
+  "score": 0.18
  },
  {
   "id": "Max|flinch|vic",
@@ -1764,11 +1786,33 @@
   "player": "Max",
   "event": "Stat drops you took",
   "kind": "Stat drops",
-  "tries": 40,
+  "tries": 44,
   "happened": 6,
-  "expected": 5.5,
-  "luck": -0.5,
-  "score": -0.23
+  "expected": 5.9,
+  "luck": -0.1,
+  "score": -0.04
+ },
+ {
+  "id": "Max|other|ben",
+  "player": "Max",
+  "event": "Other effects you caused",
+  "kind": "Other effects",
+  "tries": 2,
+  "happened": 0,
+  "expected": 0.4,
+  "luck": -0.4,
+  "score": -0.71
+ },
+ {
+  "id": "Max|other|vic",
+  "player": "Max",
+  "event": "Other effects you took",
+  "kind": "Other effects",
+  "tries": 4,
+  "happened": 2,
+  "expected": 1.2,
+  "luck": -0.8,
+  "score": -0.87
  },
  {
   "id": "Max|cself|vic",

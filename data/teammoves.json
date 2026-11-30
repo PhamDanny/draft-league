@@ -4188,8 +4188,16 @@
   "player": "Ethan",
   "pokemon": "Alakazam",
   "move": "Protect",
-  "uses": 11,
-  "share": 0.297
+  "uses": 15,
+  "share": 0.294
+ },
+ {
+  "id": "Ethan|Alakazam|Psychic",
+  "player": "Ethan",
+  "pokemon": "Alakazam",
+  "move": "Psychic",
+  "uses": 9,
+  "share": 0.176
  },
  {
   "id": "Ethan|Alakazam|Focus Blast",
@@ -4197,7 +4205,7 @@
   "pokemon": "Alakazam",
   "move": "Focus Blast",
   "uses": 5,
-  "share": 0.135
+  "share": 0.098
  },
  {
   "id": "Ethan|Alakazam|Taunt",
@@ -4205,7 +4213,15 @@
   "pokemon": "Alakazam",
   "move": "Taunt",
   "uses": 5,
-  "share": 0.135
+  "share": 0.098
+ },
+ {
+  "id": "Ethan|Alakazam|Calm Mind",
+  "player": "Ethan",
+  "pokemon": "Alakazam",
+  "move": "Calm Mind",
+  "uses": 4,
+  "share": 0.078
  },
  {
   "id": "Ethan|Alakazam|Psyshock",
@@ -4213,7 +4229,15 @@
   "pokemon": "Alakazam",
   "move": "Psyshock",
   "uses": 4,
-  "share": 0.108
+  "share": 0.078
+ },
+ {
+  "id": "Ethan|Alakazam|Energy Ball",
+  "player": "Ethan",
+  "pokemon": "Alakazam",
+  "move": "Energy Ball",
+  "uses": 3,
+  "share": 0.059
  },
  {
   "id": "Ethan|Alakazam|Grass Knot",
@@ -4221,23 +4245,7 @@
   "pokemon": "Alakazam",
   "move": "Grass Knot",
   "uses": 3,
-  "share": 0.081
- },
- {
-  "id": "Ethan|Alakazam|Psychic",
-  "player": "Ethan",
-  "pokemon": "Alakazam",
-  "move": "Psychic",
-  "uses": 3,
-  "share": 0.081
- },
- {
-  "id": "Ethan|Alakazam|Energy Ball",
-  "player": "Ethan",
-  "pokemon": "Alakazam",
-  "move": "Energy Ball",
-  "uses": 2,
-  "share": 0.054
+  "share": 0.059
  },
  {
   "id": "Ethan|Alakazam|Trick Room",
@@ -4245,15 +4253,7 @@
   "pokemon": "Alakazam",
   "move": "Trick Room",
   "uses": 2,
-  "share": 0.054
- },
- {
-  "id": "Ethan|Alakazam|Calm Mind",
-  "player": "Ethan",
-  "pokemon": "Alakazam",
-  "move": "Calm Mind",
-  "uses": 1,
-  "share": 0.027
+  "share": 0.039
  },
  {
   "id": "Ethan|Alakazam|Toxic",
@@ -4261,7 +4261,15 @@
   "pokemon": "Alakazam",
   "move": "Toxic",
   "uses": 1,
-  "share": 0.027
+  "share": 0.02
+ },
+ {
+  "id": "Ethan|Blissey|Heal Pulse",
+  "player": "Ethan",
+  "pokemon": "Blissey",
+  "move": "Heal Pulse",
+  "uses": 15,
+  "share": 0.167
  },
  {
   "id": "Ethan|Blissey|Ice Beam",
@@ -4269,7 +4277,23 @@
   "pokemon": "Blissey",
   "move": "Ice Beam",
   "uses": 13,
-  "share": 0.194
+  "share": 0.144
+ },
+ {
+  "id": "Ethan|Blissey|Protect",
+  "player": "Ethan",
+  "pokemon": "Blissey",
+  "move": "Protect",
+  "uses": 13,
+  "share": 0.144
+ },
+ {
+  "id": "Ethan|Blissey|Toxic",
+  "player": "Ethan",
+  "pokemon": "Blissey",
+  "move": "Toxic",
+  "uses": 12,
+  "share": 0.133
  },
  {
   "id": "Ethan|Blissey|Flamethrower",
@@ -4277,31 +4301,15 @@
   "pokemon": "Blissey",
   "move": "Flamethrower",
   "uses": 11,
-  "share": 0.164
- },
- {
-  "id": "Ethan|Blissey|Toxic",
-  "player": "Ethan",
-  "pokemon": "Blissey",
-  "move": "Toxic",
-  "uses": 10,
-  "share": 0.149
+  "share": 0.122
  },
  {
   "id": "Ethan|Blissey|Helping Hand",
   "player": "Ethan",
   "pokemon": "Blissey",
   "move": "Helping Hand",
-  "uses": 6,
-  "share": 0.09
- },
- {
-  "id": "Ethan|Blissey|Protect",
-  "player": "Ethan",
-  "pokemon": "Blissey",
-  "move": "Protect",
-  "uses": 6,
-  "share": 0.09
+  "uses": 9,
+  "share": 0.1
  },
  {
   "id": "Ethan|Blissey|Thunder Wave",
@@ -4309,15 +4317,7 @@
   "pokemon": "Blissey",
   "move": "Thunder Wave",
   "uses": 5,
-  "share": 0.075
- },
- {
-  "id": "Ethan|Blissey|Heal Pulse",
-  "player": "Ethan",
-  "pokemon": "Blissey",
-  "move": "Heal Pulse",
-  "uses": 4,
-  "share": 0.06
+  "share": 0.056
  },
  {
   "id": "Ethan|Blissey|Wish",
@@ -4325,7 +4325,7 @@
   "pokemon": "Blissey",
   "move": "Wish",
   "uses": 4,
-  "share": 0.06
+  "share": 0.044
  },
  {
   "id": "Ethan|Blissey|Counter",
@@ -4333,7 +4333,7 @@
   "pokemon": "Blissey",
   "move": "Counter",
   "uses": 3,
-  "share": 0.045
+  "share": 0.033
  },
  {
   "id": "Ethan|Blissey|Seismic Toss",
@@ -4341,7 +4341,7 @@
   "pokemon": "Blissey",
   "move": "Seismic Toss",
   "uses": 2,
-  "share": 0.03
+  "share": 0.022
  },
  {
   "id": "Ethan|Blissey|Soft-Boiled",
@@ -4349,7 +4349,7 @@
   "pokemon": "Blissey",
   "move": "Soft-Boiled",
   "uses": 2,
-  "share": 0.03
+  "share": 0.022
  },
  {
   "id": "Ethan|Blissey|Healing Wish",
@@ -4357,7 +4357,7 @@
   "pokemon": "Blissey",
   "move": "Healing Wish",
   "uses": 1,
-  "share": 0.015
+  "share": 0.011
  },
  {
   "id": "Ethan|Deoxys-Speed|Taunt",
@@ -4488,28 +4488,44 @@
   "share": 0.043
  },
  {
-  "id": "Ethan|Garchomp|Outrage",
+  "id": "Ethan|Garchomp|Dragon Claw",
   "player": "Ethan",
   "pokemon": "Garchomp",
-  "move": "Outrage",
-  "uses": 2,
-  "share": 0.4
+  "move": "Dragon Claw",
+  "uses": 11,
+  "share": 0.393
  },
  {
   "id": "Ethan|Garchomp|Protect",
   "player": "Ethan",
   "pokemon": "Garchomp",
   "move": "Protect",
-  "uses": 2,
-  "share": 0.4
+  "uses": 6,
+  "share": 0.214
  },
  {
-  "id": "Ethan|Garchomp|Dragon Claw",
+  "id": "Ethan|Garchomp|Swords Dance",
   "player": "Ethan",
   "pokemon": "Garchomp",
-  "move": "Dragon Claw",
-  "uses": 1,
-  "share": 0.2
+  "move": "Swords Dance",
+  "uses": 5,
+  "share": 0.179
+ },
+ {
+  "id": "Ethan|Garchomp|Earthquake",
+  "player": "Ethan",
+  "pokemon": "Garchomp",
+  "move": "Earthquake",
+  "uses": 4,
+  "share": 0.143
+ },
+ {
+  "id": "Ethan|Garchomp|Outrage",
+  "player": "Ethan",
+  "pokemon": "Garchomp",
+  "move": "Outrage",
+  "uses": 2,
+  "share": 0.071
  },
  {
   "id": "Ethan|Gastrodon|Ice Beam",
@@ -4517,15 +4533,23 @@
   "pokemon": "Gastrodon",
   "move": "Ice Beam",
   "uses": 18,
-  "share": 0.353
+  "share": 0.228
  },
  {
   "id": "Ethan|Gastrodon|Protect",
   "player": "Ethan",
   "pokemon": "Gastrodon",
   "move": "Protect",
-  "uses": 12,
-  "share": 0.235
+  "uses": 17,
+  "share": 0.215
+ },
+ {
+  "id": "Ethan|Gastrodon|Scald",
+  "player": "Ethan",
+  "pokemon": "Gastrodon",
+  "move": "Scald",
+  "uses": 13,
+  "share": 0.165
  },
  {
   "id": "Ethan|Gastrodon|Toxic",
@@ -4533,7 +4557,7 @@
   "pokemon": "Gastrodon",
   "move": "Toxic",
   "uses": 10,
-  "share": 0.196
+  "share": 0.127
  },
  {
   "id": "Ethan|Gastrodon|Earth Power",
@@ -4541,7 +4565,23 @@
   "pokemon": "Gastrodon",
   "move": "Earth Power",
   "uses": 7,
-  "share": 0.137
+  "share": 0.089
+ },
+ {
+  "id": "Ethan|Gastrodon|Sludge Bomb",
+  "player": "Ethan",
+  "pokemon": "Gastrodon",
+  "move": "Sludge Bomb",
+  "uses": 7,
+  "share": 0.089
+ },
+ {
+  "id": "Ethan|Gastrodon|Rain Dance",
+  "player": "Ethan",
+  "pokemon": "Gastrodon",
+  "move": "Rain Dance",
+  "uses": 3,
+  "share": 0.038
  },
  {
   "id": "Ethan|Gastrodon|Recover",
@@ -4549,7 +4589,7 @@
   "pokemon": "Gastrodon",
   "move": "Recover",
   "uses": 2,
-  "share": 0.039
+  "share": 0.025
  },
  {
   "id": "Ethan|Gastrodon|Substitute",
@@ -4557,15 +4597,39 @@
   "pokemon": "Gastrodon",
   "move": "Substitute",
   "uses": 2,
-  "share": 0.039
+  "share": 0.025
  },
  {
   "id": "Ethan|Haunter|Taunt",
   "player": "Ethan",
   "pokemon": "Haunter",
   "move": "Taunt",
-  "uses": 5,
-  "share": 0.455
+  "uses": 19,
+  "share": 0.487
+ },
+ {
+  "id": "Ethan|Haunter|Disable",
+  "player": "Ethan",
+  "pokemon": "Haunter",
+  "move": "Disable",
+  "uses": 9,
+  "share": 0.231
+ },
+ {
+  "id": "Ethan|Haunter|Trick Room",
+  "player": "Ethan",
+  "pokemon": "Haunter",
+  "move": "Trick Room",
+  "uses": 4,
+  "share": 0.103
+ },
+ {
+  "id": "Ethan|Haunter|Clear Smog",
+  "player": "Ethan",
+  "pokemon": "Haunter",
+  "move": "Clear Smog",
+  "uses": 3,
+  "share": 0.077
  },
  {
   "id": "Ethan|Haunter|Knock Off",
@@ -4573,15 +4637,7 @@
   "pokemon": "Haunter",
   "move": "Knock Off",
   "uses": 2,
-  "share": 0.182
- },
- {
-  "id": "Ethan|Haunter|Trick Room",
-  "player": "Ethan",
-  "pokemon": "Haunter",
-  "move": "Trick Room",
-  "uses": 2,
-  "share": 0.182
+  "share": 0.051
  },
  {
   "id": "Ethan|Haunter|Destiny Bond",
@@ -4589,7 +4645,7 @@
   "pokemon": "Haunter",
   "move": "Destiny Bond",
   "uses": 1,
-  "share": 0.091
+  "share": 0.026
  },
  {
   "id": "Ethan|Haunter|Will-O-Wisp",
@@ -4597,7 +4653,7 @@
   "pokemon": "Haunter",
   "move": "Will-O-Wisp",
   "uses": 1,
-  "share": 0.091
+  "share": 0.026
  },
  {
   "id": "Ethan|Magnezone|Volt Switch",
@@ -4661,7 +4717,7 @@
   "pokemon": "Starmie",
   "move": "Protect",
   "uses": 7,
-  "share": 0.304
+  "share": 0.292
  },
  {
   "id": "Ethan|Starmie|Hydro Pump",
@@ -4669,7 +4725,7 @@
   "pokemon": "Starmie",
   "move": "Hydro Pump",
   "uses": 6,
-  "share": 0.261
+  "share": 0.25
  },
  {
   "id": "Ethan|Starmie|Psychic",
@@ -4677,7 +4733,7 @@
   "pokemon": "Starmie",
   "move": "Psychic",
   "uses": 5,
-  "share": 0.217
+  "share": 0.208
  },
  {
   "id": "Ethan|Starmie|Ice Beam",
@@ -4685,7 +4741,7 @@
   "pokemon": "Starmie",
   "move": "Ice Beam",
   "uses": 3,
-  "share": 0.13
+  "share": 0.125
  },
  {
   "id": "Ethan|Starmie|Surf",
@@ -4693,7 +4749,15 @@
   "pokemon": "Starmie",
   "move": "Surf",
   "uses": 1,
-  "share": 0.043
+  "share": 0.042
+ },
+ {
+  "id": "Ethan|Starmie|Thunder",
+  "player": "Ethan",
+  "pokemon": "Starmie",
+  "move": "Thunder",
+  "uses": 1,
+  "share": 0.042
  },
  {
   "id": "Ethan|Starmie|Toxic",
@@ -4701,7 +4765,7 @@
   "pokemon": "Starmie",
   "move": "Toxic",
   "uses": 1,
-  "share": 0.043
+  "share": 0.042
  },
  {
   "id": "Ethan|Zapdos|Thunderbolt",
@@ -4768,12 +4832,36 @@
   "share": 0.017
  },
  {
+  "id": "Ethan|Zoroark|Sucker Punch",
+  "player": "Ethan",
+  "pokemon": "Zoroark",
+  "move": "Sucker Punch",
+  "uses": 3,
+  "share": 0.375
+ },
+ {
+  "id": "Ethan|Zoroark|Protect",
+  "player": "Ethan",
+  "pokemon": "Zoroark",
+  "move": "Protect",
+  "uses": 2,
+  "share": 0.25
+ },
+ {
   "id": "Ethan|Zoroark|Flamethrower",
   "player": "Ethan",
   "pokemon": "Zoroark",
   "move": "Flamethrower",
   "uses": 1,
-  "share": 0.5
+  "share": 0.125
+ },
+ {
+  "id": "Ethan|Zoroark|Foul Play",
+  "player": "Ethan",
+  "pokemon": "Zoroark",
+  "move": "Foul Play",
+  "uses": 1,
+  "share": 0.125
  },
  {
   "id": "Ethan|Zoroark|Toxic",
@@ -4781,31 +4869,31 @@
   "pokemon": "Zoroark",
   "move": "Toxic",
   "uses": 1,
-  "share": 0.5
- },
- {
-  "id": "Max|Alomomola|Heal Pulse",
-  "player": "Max",
-  "pokemon": "Alomomola",
-  "move": "Heal Pulse",
-  "uses": 5,
-  "share": 0.294
+  "share": 0.125
  },
  {
   "id": "Max|Alomomola|Scald",
   "player": "Max",
   "pokemon": "Alomomola",
   "move": "Scald",
-  "uses": 5,
-  "share": 0.294
+  "uses": 16,
+  "share": 0.4
+ },
+ {
+  "id": "Max|Alomomola|Heal Pulse",
+  "player": "Max",
+  "pokemon": "Alomomola",
+  "move": "Heal Pulse",
+  "uses": 12,
+  "share": 0.3
  },
  {
   "id": "Max|Alomomola|Light Screen",
   "player": "Max",
   "pokemon": "Alomomola",
   "move": "Light Screen",
-  "uses": 3,
-  "share": 0.176
+  "uses": 6,
+  "share": 0.15
  },
  {
   "id": "Max|Alomomola|Helping Hand",
@@ -4813,7 +4901,7 @@
   "pokemon": "Alomomola",
   "move": "Helping Hand",
   "uses": 2,
-  "share": 0.118
+  "share": 0.05
  },
  {
   "id": "Max|Alomomola|Rain Dance",
@@ -4821,7 +4909,15 @@
   "pokemon": "Alomomola",
   "move": "Rain Dance",
   "uses": 2,
-  "share": 0.118
+  "share": 0.05
+ },
+ {
+  "id": "Max|Alomomola|Toxic",
+  "player": "Max",
+  "pokemon": "Alomomola",
+  "move": "Toxic",
+  "uses": 2,
+  "share": 0.05
  },
  {
   "id": "Max|Bronzong|Gyro Ball",
@@ -4829,7 +4925,31 @@
   "pokemon": "Bronzong",
   "move": "Gyro Ball",
   "uses": 30,
-  "share": 0.405
+  "share": 0.252
+ },
+ {
+  "id": "Max|Bronzong|Ancient Power",
+  "player": "Max",
+  "pokemon": "Bronzong",
+  "move": "Ancient Power",
+  "uses": 16,
+  "share": 0.134
+ },
+ {
+  "id": "Max|Bronzong|Calm Mind",
+  "player": "Max",
+  "pokemon": "Bronzong",
+  "move": "Calm Mind",
+  "uses": 16,
+  "share": 0.134
+ },
+ {
+  "id": "Max|Bronzong|Trick Room",
+  "player": "Max",
+  "pokemon": "Bronzong",
+  "move": "Trick Room",
+  "uses": 16,
+  "share": 0.134
  },
  {
   "id": "Max|Bronzong|Stealth Rock",
@@ -4837,15 +4957,15 @@
   "pokemon": "Bronzong",
   "move": "Stealth Rock",
   "uses": 11,
-  "share": 0.149
+  "share": 0.092
  },
  {
-  "id": "Max|Bronzong|Trick Room",
+  "id": "Max|Bronzong|Reflect",
   "player": "Max",
   "pokemon": "Bronzong",
-  "move": "Trick Room",
-  "uses": 11,
-  "share": 0.149
+  "move": "Reflect",
+  "uses": 9,
+  "share": 0.076
  },
  {
   "id": "Max|Bronzong|Light Screen",
@@ -4853,7 +4973,7 @@
   "pokemon": "Bronzong",
   "move": "Light Screen",
   "uses": 5,
-  "share": 0.068
+  "share": 0.042
  },
  {
   "id": "Max|Bronzong|Protect",
@@ -4861,15 +4981,15 @@
   "pokemon": "Bronzong",
   "move": "Protect",
   "uses": 5,
-  "share": 0.068
+  "share": 0.042
  },
  {
-  "id": "Max|Bronzong|Reflect",
+  "id": "Max|Bronzong|Struggle",
   "player": "Max",
   "pokemon": "Bronzong",
-  "move": "Reflect",
-  "uses": 5,
-  "share": 0.068
+  "move": "Struggle",
+  "uses": 4,
+  "share": 0.034
  },
  {
   "id": "Max|Bronzong|Sunny Day",
@@ -4877,7 +4997,7 @@
   "pokemon": "Bronzong",
   "move": "Sunny Day",
   "uses": 3,
-  "share": 0.041
+  "share": 0.025
  },
  {
   "id": "Max|Bronzong|Toxic",
@@ -4885,7 +5005,7 @@
   "pokemon": "Bronzong",
   "move": "Toxic",
   "uses": 2,
-  "share": 0.027
+  "share": 0.017
  },
  {
   "id": "Max|Bronzong|Explosion",
@@ -4893,7 +5013,7 @@
   "pokemon": "Bronzong",
   "move": "Explosion",
   "uses": 1,
-  "share": 0.014
+  "share": 0.008
  },
  {
   "id": "Max|Bronzong|Rain Dance",
@@ -4901,7 +5021,7 @@
   "pokemon": "Bronzong",
   "move": "Rain Dance",
   "uses": 1,
-  "share": 0.014
+  "share": 0.008
  },
  {
   "id": "Max|Camerupt|Eruption",
@@ -4932,8 +5052,8 @@
   "player": "Max",
   "pokemon": "Hariyama",
   "move": "Fake Out",
-  "uses": 10,
-  "share": 0.345
+  "uses": 15,
+  "share": 0.366
  },
  {
   "id": "Max|Hariyama|Detect",
@@ -4941,7 +5061,7 @@
   "pokemon": "Hariyama",
   "move": "Detect",
   "uses": 8,
-  "share": 0.276
+  "share": 0.195
  },
  {
   "id": "Max|Hariyama|Ice Punch",
@@ -4949,31 +5069,47 @@
   "pokemon": "Hariyama",
   "move": "Ice Punch",
   "uses": 7,
-  "share": 0.241
+  "share": 0.171
  },
  {
   "id": "Max|Hariyama|Close Combat",
   "player": "Max",
   "pokemon": "Hariyama",
   "move": "Close Combat",
-  "uses": 4,
-  "share": 0.138
+  "uses": 6,
+  "share": 0.146
+ },
+ {
+  "id": "Max|Hariyama|Bullet Punch",
+  "player": "Max",
+  "pokemon": "Hariyama",
+  "move": "Bullet Punch",
+  "uses": 5,
+  "share": 0.122
  },
  {
   "id": "Max|Ninetales|Heat Wave",
   "player": "Max",
   "pokemon": "Ninetales",
   "move": "Heat Wave",
-  "uses": 6,
-  "share": 0.286
+  "uses": 12,
+  "share": 0.364
  },
  {
   "id": "Max|Ninetales|Protect",
   "player": "Max",
   "pokemon": "Ninetales",
   "move": "Protect",
+  "uses": 6,
+  "share": 0.182
+ },
+ {
+  "id": "Max|Ninetales|Will-O-Wisp",
+  "player": "Max",
+  "pokemon": "Ninetales",
+  "move": "Will-O-Wisp",
   "uses": 5,
-  "share": 0.238
+  "share": 0.152
  },
  {
   "id": "Max|Ninetales|Calm Mind",
@@ -4981,23 +5117,15 @@
   "pokemon": "Ninetales",
   "move": "Calm Mind",
   "uses": 4,
-  "share": 0.19
+  "share": 0.121
  },
  {
   "id": "Max|Ninetales|Solar Beam",
   "player": "Max",
   "pokemon": "Ninetales",
   "move": "Solar Beam",
-  "uses": 2,
-  "share": 0.095
- },
- {
-  "id": "Max|Ninetales|Will-O-Wisp",
-  "player": "Max",
-  "pokemon": "Ninetales",
-  "move": "Will-O-Wisp",
-  "uses": 2,
-  "share": 0.095
+  "uses": 4,
+  "share": 0.121
  },
  {
   "id": "Max|Ninetales|Flamethrower",
@@ -5005,7 +5133,7 @@
   "pokemon": "Ninetales",
   "move": "Flamethrower",
   "uses": 1,
-  "share": 0.048
+  "share": 0.03
  },
  {
   "id": "Max|Ninetales|Overheat",
@@ -5013,7 +5141,7 @@
   "pokemon": "Ninetales",
   "move": "Overheat",
   "uses": 1,
-  "share": 0.048
+  "share": 0.03
  },
  {
   "id": "Max|Porygon2|Ice Beam",
@@ -5021,15 +5149,23 @@
   "pokemon": "Porygon2",
   "move": "Ice Beam",
   "uses": 26,
-  "share": 0.388
+  "share": 0.286
  },
  {
   "id": "Max|Porygon2|Recover",
   "player": "Max",
   "pokemon": "Porygon2",
   "move": "Recover",
+  "uses": 15,
+  "share": 0.165
+ },
+ {
+  "id": "Max|Porygon2|Return",
+  "player": "Max",
+  "pokemon": "Porygon2",
+  "move": "Return",
   "uses": 10,
-  "share": 0.149
+  "share": 0.11
  },
  {
   "id": "Max|Porygon2|Thunderbolt",
@@ -5037,7 +5173,7 @@
   "pokemon": "Porygon2",
   "move": "Thunderbolt",
   "uses": 9,
-  "share": 0.134
+  "share": 0.099
  },
  {
   "id": "Max|Porygon2|Trick Room",
@@ -5045,7 +5181,7 @@
   "pokemon": "Porygon2",
   "move": "Trick Room",
   "uses": 9,
-  "share": 0.134
+  "share": 0.099
  },
  {
   "id": "Max|Porygon2|Shadow Ball",
@@ -5053,7 +5189,15 @@
   "pokemon": "Porygon2",
   "move": "Shadow Ball",
   "uses": 6,
-  "share": 0.09
+  "share": 0.066
+ },
+ {
+  "id": "Max|Porygon2|Tri Attack",
+  "player": "Max",
+  "pokemon": "Porygon2",
+  "move": "Tri Attack",
+  "uses": 6,
+  "share": 0.066
  },
  {
   "id": "Max|Porygon2|Discharge",
@@ -5061,7 +5205,7 @@
   "pokemon": "Porygon2",
   "move": "Discharge",
   "uses": 3,
-  "share": 0.045
+  "share": 0.033
  },
  {
   "id": "Max|Porygon2|Hidden Power",
@@ -5069,7 +5213,15 @@
   "pokemon": "Porygon2",
   "move": "Hidden Power",
   "uses": 3,
-  "share": 0.045
+  "share": 0.033
+ },
+ {
+  "id": "Max|Porygon2|Psych Up",
+  "player": "Max",
+  "pokemon": "Porygon2",
+  "move": "Psych Up",
+  "uses": 3,
+  "share": 0.033
  },
  {
   "id": "Max|Porygon2|Rain Dance",
@@ -5077,7 +5229,7 @@
   "pokemon": "Porygon2",
   "move": "Rain Dance",
   "uses": 1,
-  "share": 0.015
+  "share": 0.011
  },
  {
   "id": "Max|Rampardos|Earthquake",
@@ -5085,7 +5237,23 @@
   "pokemon": "Rampardos",
   "move": "Earthquake",
   "uses": 5,
-  "share": 0.714
+  "share": 0.385
+ },
+ {
+  "id": "Max|Rampardos|Rock Slide",
+  "player": "Max",
+  "pokemon": "Rampardos",
+  "move": "Rock Slide",
+  "uses": 4,
+  "share": 0.308
+ },
+ {
+  "id": "Max|Rampardos|Head Smash",
+  "player": "Max",
+  "pokemon": "Rampardos",
+  "move": "Head Smash",
+  "uses": 3,
+  "share": 0.231
  },
  {
   "id": "Max|Rampardos|Protect",
@@ -5093,15 +5261,7 @@
   "pokemon": "Rampardos",
   "move": "Protect",
   "uses": 1,
-  "share": 0.143
- },
- {
-  "id": "Max|Rampardos|Rock Slide",
-  "player": "Max",
-  "pokemon": "Rampardos",
-  "move": "Rock Slide",
-  "uses": 1,
-  "share": 0.143
+  "share": 0.077
  },
  {
   "id": "Max|Shaymin|Giga Drain",
