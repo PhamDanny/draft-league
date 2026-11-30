@@ -953,8 +953,8 @@ dash.calc('playoffs', {
     const status = (n) => (n <= 2 ? 'Bye' : n <= 6 ? 'Wild card' : 'Out');
     // Clinches and eliminations: the worst and best place each player can finish whatever happens in the series still to play.
     // Every way the open series can go is tried. Series wins and head-to-head are exact in each one;
-    // a player still level after head-to-head counts as finishing below everyone level with them for the worst place,
-    // and above them for the best, since game win % and differential depend on game scores nobody knows yet.
+    // a player still level after head-to-head is placed by game win % only where every possible game score agrees,
+    // and otherwise counts as finishing below them for the worst place and above them for the best.
     const worst = {}, best = {};
     const open = sched.filter((r) => !r.winner);
     if (!open.length) {
@@ -968,12 +968,20 @@ dash.calc('playoffs', {
       played.forEach((r) => { if (beat[r.winner]) beat[r.winner][r.winner === r.player1 ? r.player2 : r.player1]++; });
       for (let m = 0; m < 1 << open.length; m++) {
         const sw = Object.fromEntries(names.map((p) => [p, by[p].series_wins]));
+        // Highest and lowest game win % each player can end on with these series results:
+        // a series won 2–0 or 2–1, a series lost 1–2 or 0–2 (just the deciding game if it is already 1–1).
+        const hi = Object.fromEntries(names.map((p) => [p, [by[p].wins, by[p].losses]]));
+        const lo = Object.fromEntries(names.map((p) => [p, [by[p].wins, by[p].losses]]));
+        const add = (x, p, w, l) => { x[p][0] += w; x[p][1] += l; };
         const extra = [];
         open.forEach((r, k) => {
           const [w, l] = m & (1 << k) ? [r.player1, r.player2] : [r.player2, r.player1];
           if (!(w in sw) || !(l in sw)) return;
           sw[w]++; beat[w][l]++; extra.push([w, l]);
+          if (r.score) { add(hi, w, 1, 0); add(lo, w, 1, 0); add(hi, l, 0, 1); add(lo, l, 0, 1); }
+          else { add(hi, w, 2, 0); add(lo, w, 2, 1); add(hi, l, 1, 2); add(lo, l, 0, 2); }
         });
+        const gwp = (x, p) => x[p][0] / (x[p][0] + x[p][1]);
         const groups = {};
         names.forEach((p) => { (groups[sw[p]] = groups[sw[p]] || []).push(p); });
         names.forEach((p) => {
@@ -983,8 +991,10 @@ dash.calc('playoffs', {
             const rec = (x) => g.reduce((a, q) => [a[0] + beat[x][q], a[1] + beat[q][x]], [0, 0]);
             const ok = g.every((x) => { const h = rec(x); return h[0] + h[1] === g.length - 1; });
             const pct = (x) => { const h = rec(x); return Math.round((h[0] / (h[0] + h[1])) * 1e9); };
-            n += g.filter((q) => q !== p && (!ok || pct(q) >= pct(p))).length;
-            if (ok) b += g.filter((q) => pct(q) > pct(p)).length;
+            // Players head-to-head can't separate: game win % decides only when the ranges don't overlap.
+            const even = (q) => q !== p && (!ok || pct(q) === pct(p));
+            n += g.filter((q) => q !== p && ok && pct(q) > pct(p)).length + g.filter((q) => even(q) && !(gwp(lo, p) > gwp(hi, q))).length;
+            b += g.filter((q) => q !== p && ok && pct(q) > pct(p)).length + g.filter((q) => even(q) && gwp(lo, q) > gwp(hi, p)).length;
           }
           if (n > worst[p]) worst[p] = n;
           if (b < best[p]) best[p] = b;
