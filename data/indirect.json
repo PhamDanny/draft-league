@@ -6,27 +6,27 @@
   "faints": 20
  },
  {
+  "source": "Stealth Rock",
+  "hits": 170,
+  "damage": 23.35,
+  "faints": 2
+ },
+ {
   "source": "Poison",
   "hits": 186,
   "damage": 23.23,
   "faints": 17
  },
  {
-  "source": "Stealth Rock",
-  "hits": 166,
-  "damage": 22.48,
-  "faints": 2
- },
- {
   "source": "Life Orb recoil",
-  "hits": 215,
-  "damage": 20.74,
+  "hits": 216,
+  "damage": 20.84,
   "faints": 8
  },
  {
   "source": "Burn",
-  "hits": 159,
-  "damage": 19.24,
+  "hits": 160,
+  "damage": 19.37,
   "faints": 12
  },
  {

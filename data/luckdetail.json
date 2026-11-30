@@ -510,22 +510,22 @@
   "player": "Connor",
   "event": "Crits you landed",
   "kind": "Critical hits",
-  "tries": 171,
+  "tries": 182,
   "happened": 10,
-  "expected": 11.06,
-  "luck": -1.06,
-  "score": -0.33
+  "expected": 11.75,
+  "luck": -1.75,
+  "score": -0.53
  },
  {
   "id": "Connor|crit|vic",
   "player": "Connor",
   "event": "Crits you took",
   "kind": "Critical hits",
-  "tries": 224,
-  "happened": 18,
-  "expected": 15.0,
-  "luck": -3.0,
-  "score": -0.8
+  "tries": 242,
+  "happened": 19,
+  "expected": 16.12,
+  "luck": -2.88,
+  "score": -0.74
  },
  {
   "id": "Connor|acc|ben",
@@ -543,33 +543,33 @@
   "player": "Connor",
   "event": "Opponent moves hitting you",
   "kind": "Accuracy",
-  "tries": 74,
-  "happened": 66,
-  "expected": 67.05,
-  "luck": 1.05,
-  "score": 0.42
+  "tries": 77,
+  "happened": 69,
+  "expected": 69.8,
+  "luck": 0.8,
+  "score": 0.31
  },
  {
   "id": "Connor|brn|ben",
   "player": "Connor",
   "event": "Burns you inflicted",
   "kind": "Burns",
-  "tries": 13,
+  "tries": 15,
   "happened": 3,
-  "expected": 2.7,
-  "luck": 0.3,
-  "score": 0.21
+  "expected": 3.1,
+  "luck": -0.1,
+  "score": -0.07
  },
  {
   "id": "Connor|brn|vic",
   "player": "Connor",
   "event": "Burns you took",
   "kind": "Burns",
-  "tries": 18,
+  "tries": 19,
   "happened": 4,
-  "expected": 4.8,
-  "luck": 0.8,
-  "score": 0.43
+  "expected": 4.9,
+  "luck": 0.9,
+  "score": 0.48
  },
  {
   "id": "Connor|frz|ben",
@@ -631,11 +631,11 @@
   "player": "Connor",
   "event": "Flinches you took",
   "kind": "Flinches",
-  "tries": 7,
+  "tries": 9,
   "happened": 2,
-  "expected": 1.8,
-  "luck": -0.2,
-  "score": -0.18
+  "expected": 2.3,
+  "luck": 0.3,
+  "score": 0.23
  },
  {
   "id": "Connor|drop|ben",
@@ -653,11 +653,11 @@
   "player": "Connor",
   "event": "Stat drops you took",
   "kind": "Stat drops",
-  "tries": 12,
+  "tries": 20,
   "happened": 1,
-  "expected": 2.6,
-  "luck": 1.6,
-  "score": 1.15
+  "expected": 3.4,
+  "luck": 2.4,
+  "score": 1.47
  },
  {
   "id": "Connor|conf|vic",
@@ -669,6 +669,17 @@
   "expected": 0.3,
   "luck": 0.3,
   "score": 0.65
+ },
+ {
+  "id": "Connor|fpar|ben",
+  "player": "Connor",
+  "event": "Opponent fully paralyzed",
+  "kind": "Full paralysis",
+  "tries": 3,
+  "happened": 2,
+  "expected": 0.75,
+  "luck": 1.25,
+  "score": 1.67
  },
  {
   "id": "Connor|fpar|vic",
@@ -1060,33 +1071,33 @@
   "player": "Dennis",
   "event": "Crits you landed",
   "kind": "Critical hits",
-  "tries": 178,
-  "happened": 15,
-  "expected": 11.12,
-  "luck": 3.88,
-  "score": 1.2
+  "tries": 196,
+  "happened": 16,
+  "expected": 12.25,
+  "luck": 3.75,
+  "score": 1.11
  },
  {
   "id": "Dennis|crit|vic",
   "player": "Dennis",
   "event": "Crits you took",
   "kind": "Critical hits",
-  "tries": 175,
+  "tries": 186,
   "happened": 12,
-  "expected": 11.06,
-  "luck": -0.94,
-  "score": -0.29
+  "expected": 11.75,
+  "luck": -0.25,
+  "score": -0.08
  },
  {
   "id": "Dennis|acc|ben",
   "player": "Dennis",
   "event": "Your moves hitting",
   "kind": "Accuracy",
-  "tries": 26,
-  "happened": 21,
-  "expected": 21.45,
-  "luck": -0.45,
-  "score": -0.24
+  "tries": 29,
+  "happened": 24,
+  "expected": 24.2,
+  "luck": -0.2,
+  "score": -0.1
  },
  {
   "id": "Dennis|acc|vic",
@@ -1104,22 +1115,22 @@
   "player": "Dennis",
   "event": "Burns you inflicted",
   "kind": "Burns",
-  "tries": 6,
+  "tries": 7,
   "happened": 0,
-  "expected": 1.0,
-  "luck": -1.0,
-  "score": -1.13
+  "expected": 1.1,
+  "luck": -1.1,
+  "score": -1.18
  },
  {
   "id": "Dennis|brn|vic",
   "player": "Dennis",
   "event": "Burns you took",
   "kind": "Burns",
-  "tries": 23,
+  "tries": 25,
   "happened": 3,
-  "expected": 5.1,
-  "luck": 2.1,
-  "score": 1.08
+  "expected": 5.5,
+  "luck": 2.5,
+  "score": 1.24
  },
  {
   "id": "Dennis|frz|ben",
@@ -1170,11 +1181,11 @@
   "player": "Dennis",
   "event": "Flinches you caused",
   "kind": "Flinches",
-  "tries": 3,
+  "tries": 5,
   "happened": 1,
-  "expected": 0.8,
-  "luck": 0.2,
-  "score": 0.26
+  "expected": 1.3,
+  "luck": -0.3,
+  "score": -0.31
  },
  {
   "id": "Dennis|flinch|vic",
@@ -1192,11 +1203,11 @@
   "player": "Dennis",
   "event": "Stat drops you caused",
   "kind": "Stat drops",
-  "tries": 33,
+  "tries": 41,
   "happened": 3,
-  "expected": 4.0,
-  "luck": -1.0,
-  "score": -0.54
+  "expected": 4.8,
+  "luck": -1.8,
+  "score": -0.88
  },
  {
   "id": "Dennis|drop|vic",
@@ -1225,11 +1236,11 @@
   "player": "Dennis",
   "event": "You fully paralyzed",
   "kind": "Full paralysis",
-  "tries": 1,
-  "happened": 0,
-  "expected": 0.25,
-  "luck": 0.25,
-  "score": 0.58
+  "tries": 4,
+  "happened": 2,
+  "expected": 1.0,
+  "luck": -1.0,
+  "score": -1.15
  },
  {
   "id": "Dennis|cself|vic",
