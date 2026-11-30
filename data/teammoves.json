@@ -1208,6 +1208,38 @@
   "share": 0.032
  },
  {
+  "id": "Connor|Beartic|Shadow Claw",
+  "player": "Connor",
+  "pokemon": "Beartic",
+  "move": "Shadow Claw",
+  "uses": 2,
+  "share": 0.4
+ },
+ {
+  "id": "Connor|Beartic|Icicle Crash",
+  "player": "Connor",
+  "pokemon": "Beartic",
+  "move": "Icicle Crash",
+  "uses": 1,
+  "share": 0.2
+ },
+ {
+  "id": "Connor|Beartic|Protect",
+  "player": "Connor",
+  "pokemon": "Beartic",
+  "move": "Protect",
+  "uses": 1,
+  "share": 0.2
+ },
+ {
+  "id": "Connor|Beartic|Swords Dance",
+  "player": "Connor",
+  "pokemon": "Beartic",
+  "move": "Swords Dance",
+  "uses": 1,
+  "share": 0.2
+ },
+ {
   "id": "Connor|Chansey|Toxic",
   "player": "Connor",
   "pokemon": "Chansey",
@@ -1261,7 +1293,15 @@
   "pokemon": "Dusclops",
   "move": "Seismic Toss",
   "uses": 17,
-  "share": 0.333
+  "share": 0.304
+ },
+ {
+  "id": "Connor|Dusclops|Will-O-Wisp",
+  "player": "Connor",
+  "pokemon": "Dusclops",
+  "move": "Will-O-Wisp",
+  "uses": 14,
+  "share": 0.25
  },
  {
   "id": "Connor|Dusclops|Trick Room",
@@ -1269,15 +1309,7 @@
   "pokemon": "Dusclops",
   "move": "Trick Room",
   "uses": 13,
-  "share": 0.255
- },
- {
-  "id": "Connor|Dusclops|Will-O-Wisp",
-  "player": "Connor",
-  "pokemon": "Dusclops",
-  "move": "Will-O-Wisp",
-  "uses": 9,
-  "share": 0.176
+  "share": 0.232
  },
  {
   "id": "Connor|Dusclops|Night Shade",
@@ -1285,7 +1317,7 @@
   "pokemon": "Dusclops",
   "move": "Night Shade",
   "uses": 6,
-  "share": 0.118
+  "share": 0.107
  },
  {
   "id": "Connor|Dusclops|Rest",
@@ -1293,7 +1325,7 @@
   "pokemon": "Dusclops",
   "move": "Rest",
   "uses": 2,
-  "share": 0.039
+  "share": 0.036
  },
  {
   "id": "Connor|Dusclops|Sunny Day",
@@ -1301,7 +1333,7 @@
   "pokemon": "Dusclops",
   "move": "Sunny Day",
   "uses": 2,
-  "share": 0.039
+  "share": 0.036
  },
  {
   "id": "Connor|Dusclops|Disable",
@@ -1309,7 +1341,7 @@
   "pokemon": "Dusclops",
   "move": "Disable",
   "uses": 1,
-  "share": 0.02
+  "share": 0.018
  },
  {
   "id": "Connor|Dusclops|Helping Hand",
@@ -1317,7 +1349,7 @@
   "pokemon": "Dusclops",
   "move": "Helping Hand",
   "uses": 1,
-  "share": 0.02
+  "share": 0.018
  },
  {
   "id": "Connor|Eelektross|Thunder",
@@ -1564,8 +1596,8 @@
   "player": "Connor",
   "pokemon": "Machamp",
   "move": "Dynamic Punch",
-  "uses": 15,
-  "share": 0.484
+  "uses": 21,
+  "share": 0.512
  },
  {
   "id": "Connor|Machamp|Close Combat",
@@ -1573,15 +1605,23 @@
   "pokemon": "Machamp",
   "move": "Close Combat",
   "uses": 8,
-  "share": 0.258
+  "share": 0.195
  },
  {
   "id": "Connor|Machamp|Stone Edge",
   "player": "Connor",
   "pokemon": "Machamp",
   "move": "Stone Edge",
+  "uses": 5,
+  "share": 0.122
+ },
+ {
+  "id": "Connor|Machamp|Substitute",
+  "player": "Connor",
+  "pokemon": "Machamp",
+  "move": "Substitute",
   "uses": 4,
-  "share": 0.129
+  "share": 0.098
  },
  {
   "id": "Connor|Machamp|Facade",
@@ -1589,15 +1629,15 @@
   "pokemon": "Machamp",
   "move": "Facade",
   "uses": 2,
-  "share": 0.065
+  "share": 0.049
  },
  {
-  "id": "Connor|Machamp|Substitute",
+  "id": "Connor|Machamp|Toxic",
   "player": "Connor",
   "pokemon": "Machamp",
-  "move": "Substitute",
-  "uses": 2,
-  "share": 0.065
+  "move": "Toxic",
+  "uses": 1,
+  "share": 0.024
  },
  {
   "id": "Connor|Magmar|Follow Me",
@@ -1668,8 +1708,8 @@
   "player": "Connor",
   "pokemon": "Rotom-Heat",
   "move": "Overheat",
-  "uses": 13,
-  "share": 0.433
+  "uses": 15,
+  "share": 0.469
  },
  {
   "id": "Connor|Rotom-Heat|Volt Switch",
@@ -1677,7 +1717,7 @@
   "pokemon": "Rotom-Heat",
   "move": "Volt Switch",
   "uses": 11,
-  "share": 0.367
+  "share": 0.344
  },
  {
   "id": "Connor|Rotom-Heat|Thunderbolt",
@@ -1685,7 +1725,7 @@
   "pokemon": "Rotom-Heat",
   "move": "Thunderbolt",
   "uses": 4,
-  "share": 0.133
+  "share": 0.125
  },
  {
   "id": "Connor|Rotom-Heat|Thunder",
@@ -1693,23 +1733,23 @@
   "pokemon": "Rotom-Heat",
   "move": "Thunder",
   "uses": 2,
-  "share": 0.067
+  "share": 0.062
  },
  {
   "id": "Connor|Scrafty|Drain Punch",
   "player": "Connor",
   "pokemon": "Scrafty",
   "move": "Drain Punch",
-  "uses": 20,
-  "share": 0.465
+  "uses": 22,
+  "share": 0.449
  },
  {
   "id": "Connor|Scrafty|Fake Out",
   "player": "Connor",
   "pokemon": "Scrafty",
   "move": "Fake Out",
-  "uses": 13,
-  "share": 0.302
+  "uses": 14,
+  "share": 0.286
  },
  {
   "id": "Connor|Scrafty|Head Smash",
@@ -1717,7 +1757,7 @@
   "pokemon": "Scrafty",
   "move": "Head Smash",
   "uses": 4,
-  "share": 0.093
+  "share": 0.082
  },
  {
   "id": "Connor|Scrafty|Detect",
@@ -1725,7 +1765,15 @@
   "pokemon": "Scrafty",
   "move": "Detect",
   "uses": 3,
-  "share": 0.07
+  "share": 0.061
+ },
+ {
+  "id": "Connor|Scrafty|Protect",
+  "player": "Connor",
+  "pokemon": "Scrafty",
+  "move": "Protect",
+  "uses": 3,
+  "share": 0.061
  },
  {
   "id": "Connor|Scrafty|Taunt",
@@ -1733,15 +1781,15 @@
   "pokemon": "Scrafty",
   "move": "Taunt",
   "uses": 2,
-  "share": 0.047
+  "share": 0.041
  },
  {
-  "id": "Connor|Scrafty|Protect",
+  "id": "Connor|Scrafty|Crunch",
   "player": "Connor",
   "pokemon": "Scrafty",
-  "move": "Protect",
+  "move": "Crunch",
   "uses": 1,
-  "share": 0.023
+  "share": 0.02
  },
  {
   "id": "Connor|Suicune|Scald",
@@ -2972,24 +3020,24 @@
   "player": "Dennis",
   "pokemon": "Cresselia",
   "move": "Psychic",
-  "uses": 27,
-  "share": 0.338
+  "uses": 29,
+  "share": 0.345
  },
  {
   "id": "Dennis|Cresselia|Moonlight",
   "player": "Dennis",
   "pokemon": "Cresselia",
   "move": "Moonlight",
-  "uses": 12,
-  "share": 0.15
+  "uses": 13,
+  "share": 0.155
  },
  {
   "id": "Dennis|Cresselia|Trick Room",
   "player": "Dennis",
   "pokemon": "Cresselia",
   "move": "Trick Room",
-  "uses": 11,
-  "share": 0.138
+  "uses": 12,
+  "share": 0.143
  },
  {
   "id": "Dennis|Cresselia|Ice Beam",
@@ -2997,7 +3045,7 @@
   "pokemon": "Cresselia",
   "move": "Ice Beam",
   "uses": 7,
-  "share": 0.087
+  "share": 0.083
  },
  {
   "id": "Dennis|Cresselia|Protect",
@@ -3005,7 +3053,7 @@
   "pokemon": "Cresselia",
   "move": "Protect",
   "uses": 7,
-  "share": 0.087
+  "share": 0.083
  },
  {
   "id": "Dennis|Cresselia|Energy Ball",
@@ -3013,7 +3061,7 @@
   "pokemon": "Cresselia",
   "move": "Energy Ball",
   "uses": 6,
-  "share": 0.075
+  "share": 0.071
  },
  {
   "id": "Dennis|Cresselia|Psyshock",
@@ -3021,7 +3069,7 @@
   "pokemon": "Cresselia",
   "move": "Psyshock",
   "uses": 5,
-  "share": 0.062
+  "share": 0.06
  },
  {
   "id": "Dennis|Cresselia|Icy Wind",
@@ -3029,7 +3077,7 @@
   "pokemon": "Cresselia",
   "move": "Icy Wind",
   "uses": 3,
-  "share": 0.037
+  "share": 0.036
  },
  {
   "id": "Dennis|Cresselia|Thunder Wave",
@@ -3037,31 +3085,31 @@
   "pokemon": "Cresselia",
   "move": "Thunder Wave",
   "uses": 2,
-  "share": 0.025
+  "share": 0.024
  },
  {
   "id": "Dennis|Darkrai|Dark Pulse",
   "player": "Dennis",
   "pokemon": "Darkrai",
   "move": "Dark Pulse",
-  "uses": 8,
-  "share": 0.364
+  "uses": 11,
+  "share": 0.407
  },
  {
   "id": "Dennis|Darkrai|Ice Beam",
   "player": "Dennis",
   "pokemon": "Darkrai",
   "move": "Ice Beam",
-  "uses": 4,
-  "share": 0.182
+  "uses": 5,
+  "share": 0.185
  },
  {
   "id": "Dennis|Darkrai|Protect",
   "player": "Dennis",
   "pokemon": "Darkrai",
   "move": "Protect",
-  "uses": 4,
-  "share": 0.182
+  "uses": 5,
+  "share": 0.185
  },
  {
   "id": "Dennis|Darkrai|Taunt",
@@ -3069,7 +3117,7 @@
   "pokemon": "Darkrai",
   "move": "Taunt",
   "uses": 4,
-  "share": 0.182
+  "share": 0.148
  },
  {
   "id": "Dennis|Darkrai|Focus Blast",
@@ -3077,7 +3125,7 @@
   "pokemon": "Darkrai",
   "move": "Focus Blast",
   "uses": 1,
-  "share": 0.045
+  "share": 0.037
  },
  {
   "id": "Dennis|Darkrai|Hidden Power",
@@ -3085,7 +3133,7 @@
   "pokemon": "Darkrai",
   "move": "Hidden Power",
   "uses": 1,
-  "share": 0.045
+  "share": 0.037
  },
  {
   "id": "Dennis|Dusknoir|Will-O-Wisp",
@@ -3140,24 +3188,24 @@
   "player": "Dennis",
   "pokemon": "Hitmontop",
   "move": "Fake Out",
-  "uses": 26,
-  "share": 0.491
+  "uses": 27,
+  "share": 0.466
  },
  {
   "id": "Dennis|Hitmontop|Close Combat",
   "player": "Dennis",
   "pokemon": "Hitmontop",
   "move": "Close Combat",
-  "uses": 11,
-  "share": 0.208
+  "uses": 13,
+  "share": 0.224
  },
  {
   "id": "Dennis|Hitmontop|Mach Punch",
   "player": "Dennis",
   "pokemon": "Hitmontop",
   "move": "Mach Punch",
-  "uses": 8,
-  "share": 0.151
+  "uses": 10,
+  "share": 0.172
  },
  {
   "id": "Dennis|Hitmontop|Wide Guard",
@@ -3165,7 +3213,7 @@
   "pokemon": "Hitmontop",
   "move": "Wide Guard",
   "uses": 7,
-  "share": 0.132
+  "share": 0.121
  },
  {
   "id": "Dennis|Hitmontop|Protect",
@@ -3173,7 +3221,7 @@
   "pokemon": "Hitmontop",
   "move": "Protect",
   "uses": 1,
-  "share": 0.019
+  "share": 0.017
  },
  {
   "id": "Dennis|Landorus|Earth Power",
@@ -3229,7 +3277,23 @@
   "pokemon": "Lanturn",
   "move": "Ice Beam",
   "uses": 6,
-  "share": 0.75
+  "share": 0.545
+ },
+ {
+  "id": "Dennis|Lanturn|Scald",
+  "player": "Dennis",
+  "pokemon": "Lanturn",
+  "move": "Scald",
+  "uses": 2,
+  "share": 0.182
+ },
+ {
+  "id": "Dennis|Lanturn|Protect",
+  "player": "Dennis",
+  "pokemon": "Lanturn",
+  "move": "Protect",
+  "uses": 1,
+  "share": 0.091
  },
  {
   "id": "Dennis|Lanturn|Thunder",
@@ -3237,7 +3301,7 @@
   "pokemon": "Lanturn",
   "move": "Thunder",
   "uses": 1,
-  "share": 0.125
+  "share": 0.091
  },
  {
   "id": "Dennis|Lanturn|Thunder Wave",
@@ -3245,7 +3309,7 @@
   "pokemon": "Lanturn",
   "move": "Thunder Wave",
   "uses": 1,
-  "share": 0.125
+  "share": 0.091
  },
  {
   "id": "Dennis|Moltres|Heat Wave",
@@ -3308,8 +3372,8 @@
   "player": "Dennis",
   "pokemon": "Snorlax",
   "move": "Earthquake",
-  "uses": 8,
-  "share": 0.32
+  "uses": 10,
+  "share": 0.345
  },
  {
   "id": "Dennis|Snorlax|Crunch",
@@ -3317,15 +3381,15 @@
   "pokemon": "Snorlax",
   "move": "Crunch",
   "uses": 7,
-  "share": 0.28
+  "share": 0.241
  },
  {
   "id": "Dennis|Snorlax|Protect",
   "player": "Dennis",
   "pokemon": "Snorlax",
   "move": "Protect",
-  "uses": 4,
-  "share": 0.16
+  "uses": 6,
+  "share": 0.207
  },
  {
   "id": "Dennis|Snorlax|Return",
@@ -3333,7 +3397,7 @@
   "pokemon": "Snorlax",
   "move": "Return",
   "uses": 4,
-  "share": 0.16
+  "share": 0.138
  },
  {
   "id": "Dennis|Snorlax|Focus Punch",
@@ -3341,7 +3405,7 @@
   "pokemon": "Snorlax",
   "move": "Focus Punch",
   "uses": 2,
-  "share": 0.08
+  "share": 0.069
  },
  {
   "id": "Dennis|Togetic|Helping Hand",
