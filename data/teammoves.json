@@ -444,16 +444,16 @@
   "player": "Bo",
   "pokemon": "Chandelure",
   "move": "Protect",
-  "uses": 11,
-  "share": 0.379
+  "uses": 14,
+  "share": 0.389
  },
  {
   "id": "Bo|Chandelure|Heat Wave",
   "player": "Bo",
   "pokemon": "Chandelure",
   "move": "Heat Wave",
-  "uses": 8,
-  "share": 0.276
+  "uses": 12,
+  "share": 0.333
  },
  {
   "id": "Bo|Chandelure|Shadow Ball",
@@ -461,7 +461,7 @@
   "pokemon": "Chandelure",
   "move": "Shadow Ball",
   "uses": 4,
-  "share": 0.138
+  "share": 0.111
  },
  {
   "id": "Bo|Chandelure|Trick Room",
@@ -469,7 +469,7 @@
   "pokemon": "Chandelure",
   "move": "Trick Room",
   "uses": 4,
-  "share": 0.138
+  "share": 0.111
  },
  {
   "id": "Bo|Chandelure|Energy Ball",
@@ -477,7 +477,7 @@
   "pokemon": "Chandelure",
   "move": "Energy Ball",
   "uses": 1,
-  "share": 0.034
+  "share": 0.028
  },
  {
   "id": "Bo|Chandelure|Hidden Power",
@@ -485,7 +485,7 @@
   "pokemon": "Chandelure",
   "move": "Hidden Power",
   "uses": 1,
-  "share": 0.034
+  "share": 0.028
  },
  {
   "id": "Bo|Darmanitan|Superpower",
@@ -533,7 +533,7 @@
   "pokemon": "Galvantula",
   "move": "Protect",
   "uses": 7,
-  "share": 0.304
+  "share": 0.28
  },
  {
   "id": "Bo|Galvantula|Thunderbolt",
@@ -541,7 +541,15 @@
   "pokemon": "Galvantula",
   "move": "Thunderbolt",
   "uses": 6,
-  "share": 0.261
+  "share": 0.24
+ },
+ {
+  "id": "Bo|Galvantula|Thunder",
+  "player": "Bo",
+  "pokemon": "Galvantula",
+  "move": "Thunder",
+  "uses": 4,
+  "share": 0.16
  },
  {
   "id": "Bo|Galvantula|Hidden Power",
@@ -549,7 +557,7 @@
   "pokemon": "Galvantula",
   "move": "Hidden Power",
   "uses": 3,
-  "share": 0.13
+  "share": 0.12
  },
  {
   "id": "Bo|Galvantula|Bug Buzz",
@@ -557,15 +565,7 @@
   "pokemon": "Galvantula",
   "move": "Bug Buzz",
   "uses": 2,
-  "share": 0.087
- },
- {
-  "id": "Bo|Galvantula|Thunder",
-  "player": "Bo",
-  "pokemon": "Galvantula",
-  "move": "Thunder",
-  "uses": 2,
-  "share": 0.087
+  "share": 0.08
  },
  {
   "id": "Bo|Galvantula|Volt Switch",
@@ -573,7 +573,7 @@
   "pokemon": "Galvantula",
   "move": "Volt Switch",
   "uses": 2,
-  "share": 0.087
+  "share": 0.08
  },
  {
   "id": "Bo|Galvantula|Thunder Wave",
@@ -581,7 +581,7 @@
   "pokemon": "Galvantula",
   "move": "Thunder Wave",
   "uses": 1,
-  "share": 0.043
+  "share": 0.04
  },
  {
   "id": "Bo|Haxorus|Dragon Claw",
@@ -620,16 +620,16 @@
   "player": "Bo",
   "pokemon": "Hydreigon",
   "move": "Draco Meteor",
-  "uses": 27,
-  "share": 0.562
+  "uses": 30,
+  "share": 0.577
  },
  {
   "id": "Bo|Hydreigon|Protect",
   "player": "Bo",
   "pokemon": "Hydreigon",
   "move": "Protect",
-  "uses": 15,
-  "share": 0.312
+  "uses": 16,
+  "share": 0.308
  },
  {
   "id": "Bo|Hydreigon|Flamethrower",
@@ -637,7 +637,7 @@
   "pokemon": "Hydreigon",
   "move": "Flamethrower",
   "uses": 3,
-  "share": 0.062
+  "share": 0.058
  },
  {
   "id": "Bo|Hydreigon|Dark Pulse",
@@ -645,7 +645,7 @@
   "pokemon": "Hydreigon",
   "move": "Dark Pulse",
   "uses": 2,
-  "share": 0.042
+  "share": 0.038
  },
  {
   "id": "Bo|Hydreigon|Hidden Power",
@@ -653,23 +653,23 @@
   "pokemon": "Hydreigon",
   "move": "Hidden Power",
   "uses": 1,
-  "share": 0.021
+  "share": 0.019
  },
  {
   "id": "Bo|Lucario|Close Combat",
   "player": "Bo",
   "pokemon": "Lucario",
   "move": "Close Combat",
-  "uses": 11,
-  "share": 0.44
+  "uses": 12,
+  "share": 0.414
  },
  {
   "id": "Bo|Lucario|Extreme Speed",
   "player": "Bo",
   "pokemon": "Lucario",
   "move": "Extreme Speed",
-  "uses": 6,
-  "share": 0.24
+  "uses": 8,
+  "share": 0.276
  },
  {
   "id": "Bo|Lucario|Crunch",
@@ -677,7 +677,7 @@
   "pokemon": "Lucario",
   "move": "Crunch",
   "uses": 3,
-  "share": 0.12
+  "share": 0.103
  },
  {
   "id": "Bo|Lucario|Detect",
@@ -685,7 +685,7 @@
   "pokemon": "Lucario",
   "move": "Detect",
   "uses": 3,
-  "share": 0.12
+  "share": 0.103
  },
  {
   "id": "Bo|Lucario|Swords Dance",
@@ -693,7 +693,23 @@
   "pokemon": "Lucario",
   "move": "Swords Dance",
   "uses": 2,
-  "share": 0.08
+  "share": 0.069
+ },
+ {
+  "id": "Bo|Lucario|Protect",
+  "player": "Bo",
+  "pokemon": "Lucario",
+  "move": "Protect",
+  "uses": 1,
+  "share": 0.034
+ },
+ {
+  "id": "Bo|Mandibuzz|Tailwind",
+  "player": "Bo",
+  "pokemon": "Mandibuzz",
+  "move": "Tailwind",
+  "uses": 13,
+  "share": 0.325
  },
  {
   "id": "Bo|Mandibuzz|Foul Play",
@@ -701,15 +717,7 @@
   "pokemon": "Mandibuzz",
   "move": "Foul Play",
   "uses": 12,
-  "share": 0.324
- },
- {
-  "id": "Bo|Mandibuzz|Tailwind",
-  "player": "Bo",
-  "pokemon": "Mandibuzz",
-  "move": "Tailwind",
-  "uses": 11,
-  "share": 0.297
+  "share": 0.3
  },
  {
   "id": "Bo|Mandibuzz|Toxic",
@@ -717,7 +725,7 @@
   "pokemon": "Mandibuzz",
   "move": "Toxic",
   "uses": 6,
-  "share": 0.162
+  "share": 0.15
  },
  {
   "id": "Bo|Mandibuzz|Roost",
@@ -725,23 +733,39 @@
   "pokemon": "Mandibuzz",
   "move": "Roost",
   "uses": 5,
-  "share": 0.135
+  "share": 0.125
  },
  {
   "id": "Bo|Mandibuzz|Taunt",
   "player": "Bo",
   "pokemon": "Mandibuzz",
   "move": "Taunt",
-  "uses": 3,
-  "share": 0.081
+  "uses": 4,
+  "share": 0.1
  },
  {
   "id": "Bo|Pikachu|Protect",
   "player": "Bo",
   "pokemon": "Pikachu",
   "move": "Protect",
-  "uses": 3,
-  "share": 1.0
+  "uses": 4,
+  "share": 0.667
+ },
+ {
+  "id": "Bo|Pikachu|Fake Out",
+  "player": "Bo",
+  "pokemon": "Pikachu",
+  "move": "Fake Out",
+  "uses": 1,
+  "share": 0.167
+ },
+ {
+  "id": "Bo|Pikachu|Hidden Power",
+  "player": "Bo",
+  "pokemon": "Pikachu",
+  "move": "Hidden Power",
+  "uses": 1,
+  "share": 0.167
  },
  {
   "id": "Bo|Seismitoad|Grass Knot",
@@ -749,15 +773,15 @@
   "pokemon": "Seismitoad",
   "move": "Grass Knot",
   "uses": 15,
-  "share": 0.417
+  "share": 0.385
  },
  {
   "id": "Bo|Seismitoad|Earth Power",
   "player": "Bo",
   "pokemon": "Seismitoad",
   "move": "Earth Power",
-  "uses": 8,
-  "share": 0.222
+  "uses": 10,
+  "share": 0.256
  },
  {
   "id": "Bo|Seismitoad|Hidden Power",
@@ -765,7 +789,15 @@
   "pokemon": "Seismitoad",
   "move": "Hidden Power",
   "uses": 5,
-  "share": 0.139
+  "share": 0.128
+ },
+ {
+  "id": "Bo|Seismitoad|Protect",
+  "player": "Bo",
+  "pokemon": "Seismitoad",
+  "move": "Protect",
+  "uses": 3,
+  "share": 0.077
  },
  {
   "id": "Bo|Seismitoad|Surf",
@@ -773,15 +805,7 @@
   "pokemon": "Seismitoad",
   "move": "Surf",
   "uses": 3,
-  "share": 0.083
- },
- {
-  "id": "Bo|Seismitoad|Protect",
-  "player": "Bo",
-  "pokemon": "Seismitoad",
-  "move": "Protect",
-  "uses": 2,
-  "share": 0.056
+  "share": 0.077
  },
  {
   "id": "Bo|Seismitoad|Scald",
@@ -789,7 +813,7 @@
   "pokemon": "Seismitoad",
   "move": "Scald",
   "uses": 2,
-  "share": 0.056
+  "share": 0.051
  },
  {
   "id": "Bo|Seismitoad|Stealth Rock",
@@ -797,7 +821,7 @@
   "pokemon": "Seismitoad",
   "move": "Stealth Rock",
   "uses": 1,
-  "share": 0.028
+  "share": 0.026
  },
  {
   "id": "Brayden|Celebi|Hidden Power",
@@ -2068,24 +2092,32 @@
   "player": "Danny",
   "pokemon": "Heatran",
   "move": "Heat Wave",
-  "uses": 27,
-  "share": 0.643
+  "uses": 31,
+  "share": 0.574
  },
  {
   "id": "Danny|Heatran|Protect",
   "player": "Danny",
   "pokemon": "Heatran",
   "move": "Protect",
-  "uses": 7,
-  "share": 0.167
+  "uses": 8,
+  "share": 0.148
  },
  {
   "id": "Danny|Heatran|Substitute",
   "player": "Danny",
   "pokemon": "Heatran",
   "move": "Substitute",
-  "uses": 6,
-  "share": 0.143
+  "uses": 8,
+  "share": 0.148
+ },
+ {
+  "id": "Danny|Heatran|Earth Power",
+  "player": "Danny",
+  "pokemon": "Heatran",
+  "move": "Earth Power",
+  "uses": 5,
+  "share": 0.093
  },
  {
   "id": "Danny|Heatran|Dark Pulse",
@@ -2093,7 +2125,7 @@
   "pokemon": "Heatran",
   "move": "Dark Pulse",
   "uses": 1,
-  "share": 0.024
+  "share": 0.019
  },
  {
   "id": "Danny|Heatran|Hidden Power",
@@ -2101,7 +2133,7 @@
   "pokemon": "Heatran",
   "move": "Hidden Power",
   "uses": 1,
-  "share": 0.024
+  "share": 0.019
  },
  {
   "id": "Danny|Hitmonlee|Fake Out",
@@ -2148,16 +2180,24 @@
   "player": "Danny",
   "pokemon": "Kyurem-Black",
   "move": "Ice Beam",
-  "uses": 7,
-  "share": 0.194
+  "uses": 12,
+  "share": 0.245
  },
  {
   "id": "Danny|Kyurem-Black|Protect",
   "player": "Danny",
   "pokemon": "Kyurem-Black",
   "move": "Protect",
-  "uses": 7,
-  "share": 0.194
+  "uses": 11,
+  "share": 0.224
+ },
+ {
+  "id": "Danny|Kyurem-Black|Earth Power",
+  "player": "Danny",
+  "pokemon": "Kyurem-Black",
+  "move": "Earth Power",
+  "uses": 6,
+  "share": 0.122
  },
  {
   "id": "Danny|Kyurem-Black|Outrage",
@@ -2165,7 +2205,7 @@
   "pokemon": "Kyurem-Black",
   "move": "Outrage",
   "uses": 6,
-  "share": 0.167
+  "share": 0.122
  },
  {
   "id": "Danny|Kyurem-Black|Dragon Claw",
@@ -2173,7 +2213,7 @@
   "pokemon": "Kyurem-Black",
   "move": "Dragon Claw",
   "uses": 4,
-  "share": 0.111
+  "share": 0.082
  },
  {
   "id": "Danny|Kyurem-Black|Fusion Bolt",
@@ -2181,15 +2221,7 @@
   "pokemon": "Kyurem-Black",
   "move": "Fusion Bolt",
   "uses": 4,
-  "share": 0.111
- },
- {
-  "id": "Danny|Kyurem-Black|Earth Power",
-  "player": "Danny",
-  "pokemon": "Kyurem-Black",
-  "move": "Earth Power",
-  "uses": 3,
-  "share": 0.083
+  "share": 0.082
  },
  {
   "id": "Danny|Kyurem-Black|Hidden Power",
@@ -2197,7 +2229,7 @@
   "pokemon": "Kyurem-Black",
   "move": "Hidden Power",
   "uses": 3,
-  "share": 0.083
+  "share": 0.061
  },
  {
   "id": "Danny|Kyurem-Black|Draco Meteor",
@@ -2205,15 +2237,23 @@
   "pokemon": "Kyurem-Black",
   "move": "Draco Meteor",
   "uses": 2,
-  "share": 0.056
+  "share": 0.041
+ },
+ {
+  "id": "Danny|Kyurem-Black|Substitute",
+  "player": "Danny",
+  "pokemon": "Kyurem-Black",
+  "move": "Substitute",
+  "uses": 1,
+  "share": 0.02
  },
  {
   "id": "Danny|Latias|Draco Meteor",
   "player": "Danny",
   "pokemon": "Latias",
   "move": "Draco Meteor",
-  "uses": 10,
-  "share": 0.222
+  "uses": 12,
+  "share": 0.255
  },
  {
   "id": "Danny|Latias|Hidden Power",
@@ -2221,7 +2261,7 @@
   "pokemon": "Latias",
   "move": "Hidden Power",
   "uses": 6,
-  "share": 0.133
+  "share": 0.128
  },
  {
   "id": "Danny|Latias|Reflect",
@@ -2229,7 +2269,7 @@
   "pokemon": "Latias",
   "move": "Reflect",
   "uses": 5,
-  "share": 0.111
+  "share": 0.106
  },
  {
   "id": "Danny|Latias|Sunny Day",
@@ -2237,7 +2277,7 @@
   "pokemon": "Latias",
   "move": "Sunny Day",
   "uses": 5,
-  "share": 0.111
+  "share": 0.106
  },
  {
   "id": "Danny|Latias|Ice Beam",
@@ -2245,7 +2285,7 @@
   "pokemon": "Latias",
   "move": "Ice Beam",
   "uses": 4,
-  "share": 0.089
+  "share": 0.085
  },
  {
   "id": "Danny|Latias|Light Screen",
@@ -2253,7 +2293,7 @@
   "pokemon": "Latias",
   "move": "Light Screen",
   "uses": 3,
-  "share": 0.067
+  "share": 0.064
  },
  {
   "id": "Danny|Latias|Protect",
@@ -2261,7 +2301,7 @@
   "pokemon": "Latias",
   "move": "Protect",
   "uses": 3,
-  "share": 0.067
+  "share": 0.064
  },
  {
   "id": "Danny|Latias|Psychic",
@@ -2269,7 +2309,7 @@
   "pokemon": "Latias",
   "move": "Psychic",
   "uses": 2,
-  "share": 0.044
+  "share": 0.043
  },
  {
   "id": "Danny|Latias|Safeguard",
@@ -2277,7 +2317,7 @@
   "pokemon": "Latias",
   "move": "Safeguard",
   "uses": 2,
-  "share": 0.044
+  "share": 0.043
  },
  {
   "id": "Danny|Latias|Tailwind",
@@ -2285,7 +2325,7 @@
   "pokemon": "Latias",
   "move": "Tailwind",
   "uses": 2,
-  "share": 0.044
+  "share": 0.043
  },
  {
   "id": "Danny|Latias|Energy Ball",
@@ -2293,7 +2333,7 @@
   "pokemon": "Latias",
   "move": "Energy Ball",
   "uses": 1,
-  "share": 0.022
+  "share": 0.021
  },
  {
   "id": "Danny|Latias|Psyshock",
@@ -2301,7 +2341,7 @@
   "pokemon": "Latias",
   "move": "Psyshock",
   "uses": 1,
-  "share": 0.022
+  "share": 0.021
  },
  {
   "id": "Danny|Latias|Roar",
@@ -2309,7 +2349,7 @@
   "pokemon": "Latias",
   "move": "Roar",
   "uses": 1,
-  "share": 0.022
+  "share": 0.021
  },
  {
   "id": "Danny|Manaphy|Scald",
@@ -2420,8 +2460,8 @@
   "player": "Danny",
   "pokemon": "Staraptor",
   "move": "Final Gambit",
-  "uses": 7,
-  "share": 0.636
+  "uses": 8,
+  "share": 0.667
  },
  {
   "id": "Danny|Staraptor|Brave Bird",
@@ -2429,7 +2469,7 @@
   "pokemon": "Staraptor",
   "move": "Brave Bird",
   "uses": 2,
-  "share": 0.182
+  "share": 0.167
  },
  {
   "id": "Danny|Staraptor|Tailwind",
@@ -2437,7 +2477,7 @@
   "pokemon": "Staraptor",
   "move": "Tailwind",
   "uses": 1,
-  "share": 0.091
+  "share": 0.083
  },
  {
   "id": "Danny|Staraptor|U-turn",
@@ -2445,15 +2485,23 @@
   "pokemon": "Staraptor",
   "move": "U-turn",
   "uses": 1,
-  "share": 0.091
+  "share": 0.083
  },
  {
   "id": "Danny|Thundurus|Thunderbolt",
   "player": "Danny",
   "pokemon": "Thundurus",
   "move": "Thunderbolt",
-  "uses": 15,
-  "share": 0.306
+  "uses": 19,
+  "share": 0.322
+ },
+ {
+  "id": "Danny|Thundurus|Thunder Wave",
+  "player": "Danny",
+  "pokemon": "Thundurus",
+  "move": "Thunder Wave",
+  "uses": 12,
+  "share": 0.203
  },
  {
   "id": "Danny|Thundurus|Taunt",
@@ -2461,15 +2509,7 @@
   "pokemon": "Thundurus",
   "move": "Taunt",
   "uses": 9,
-  "share": 0.184
- },
- {
-  "id": "Danny|Thundurus|Thunder Wave",
-  "player": "Danny",
-  "pokemon": "Thundurus",
-  "move": "Thunder Wave",
-  "uses": 9,
-  "share": 0.184
+  "share": 0.153
  },
  {
   "id": "Danny|Thundurus|Hidden Power",
@@ -2477,7 +2517,7 @@
   "pokemon": "Thundurus",
   "move": "Hidden Power",
   "uses": 4,
-  "share": 0.082
+  "share": 0.068
  },
  {
   "id": "Danny|Thundurus|Protect",
@@ -2485,7 +2525,15 @@
   "pokemon": "Thundurus",
   "move": "Protect",
   "uses": 4,
-  "share": 0.082
+  "share": 0.068
+ },
+ {
+  "id": "Danny|Thundurus|Grass Knot",
+  "player": "Danny",
+  "pokemon": "Thundurus",
+  "move": "Grass Knot",
+  "uses": 3,
+  "share": 0.051
  },
  {
   "id": "Danny|Thundurus|Superpower",
@@ -2493,7 +2541,7 @@
   "pokemon": "Thundurus",
   "move": "Superpower",
   "uses": 3,
-  "share": 0.061
+  "share": 0.051
  },
  {
   "id": "Danny|Thundurus|Crunch",
@@ -2501,7 +2549,7 @@
   "pokemon": "Thundurus",
   "move": "Crunch",
   "uses": 2,
-  "share": 0.041
+  "share": 0.034
  },
  {
   "id": "Danny|Thundurus|Rain Dance",
@@ -2509,7 +2557,7 @@
   "pokemon": "Thundurus",
   "move": "Rain Dance",
   "uses": 2,
-  "share": 0.041
+  "share": 0.034
  },
  {
   "id": "Danny|Thundurus|Wild Charge",
@@ -2517,7 +2565,7 @@
   "pokemon": "Thundurus",
   "move": "Wild Charge",
   "uses": 1,
-  "share": 0.02
+  "share": 0.017
  },
  {
   "id": "Danny|Virizion|Leaf Blade",

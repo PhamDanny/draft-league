@@ -1,11 +1,19 @@
 [
  {
   "move": "Protect",
-  "uses": 495,
+  "uses": 507,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
   "kos_per_10_uses": null
+ },
+ {
+  "move": "Ice Beam",
+  "uses": 149,
+  "kos": 45,
+  "damage": 55.42,
+  "damage_per_use": 0.37,
+  "kos_per_10_uses": 3.02
  },
  {
   "move": "Scald",
@@ -16,20 +24,12 @@
   "kos_per_10_uses": 1.78
  },
  {
-  "move": "Ice Beam",
-  "uses": 144,
-  "kos": 42,
-  "damage": 54.11,
-  "damage_per_use": 0.38,
-  "kos_per_10_uses": 2.92
- },
- {
   "move": "Fake Out",
-  "uses": 121,
+  "uses": 122,
   "kos": 6,
   "damage": 10.03,
   "damage_per_use": 0.08,
-  "kos_per_10_uses": 0.5
+  "kos_per_10_uses": 0.49
  },
  {
   "move": "Earthquake",
@@ -41,11 +41,11 @@
  },
  {
   "move": "Thunderbolt",
-  "uses": 97,
-  "kos": 38,
-  "damage": 41.67,
+  "uses": 101,
+  "kos": 40,
+  "damage": 43.3,
   "damage_per_use": 0.43,
-  "kos_per_10_uses": 3.92
+  "kos_per_10_uses": 3.96
  },
  {
   "move": "Toxic",
@@ -56,20 +56,20 @@
   "kos_per_10_uses": null
  },
  {
+  "move": "Hidden Power",
+  "uses": 88,
+  "kos": 35,
+  "damage": 35.7,
+  "damage_per_use": 0.41,
+  "kos_per_10_uses": 3.98
+ },
+ {
   "move": "Psychic",
   "uses": 88,
   "kos": 21,
   "damage": 24.04,
   "damage_per_use": 0.27,
   "kos_per_10_uses": 2.39
- },
- {
-  "move": "Hidden Power",
-  "uses": 87,
-  "kos": 35,
-  "damage": 35.7,
-  "damage_per_use": 0.41,
-  "kos_per_10_uses": 4.02
  },
  {
   "move": "Rock Slide",
@@ -81,11 +81,19 @@
  },
  {
   "move": "Taunt",
-  "uses": 76,
+  "uses": 77,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
   "kos_per_10_uses": null
+ },
+ {
+  "move": "Heat Wave",
+  "uses": 76,
+  "kos": 31,
+  "damage": 35.97,
+  "damage_per_use": 0.47,
+  "kos_per_10_uses": 4.08
  },
  {
   "move": "Trick Room",
@@ -97,30 +105,30 @@
  },
  {
   "move": "Draco Meteor",
-  "uses": 68,
-  "kos": 32,
-  "damage": 32.35,
+  "uses": 73,
+  "kos": 34,
+  "damage": 34.74,
   "damage_per_use": 0.48,
-  "kos_per_10_uses": 4.71
- },
- {
-  "move": "Heat Wave",
-  "uses": 68,
-  "kos": 29,
-  "damage": 30.86,
-  "damage_per_use": 0.45,
-  "kos_per_10_uses": 4.26
+  "kos_per_10_uses": 4.66
  },
  {
   "move": "Close Combat",
-  "uses": 59,
+  "uses": 60,
   "kos": 26,
   "damage": 29.6,
-  "damage_per_use": 0.5,
-  "kos_per_10_uses": 4.41
+  "damage_per_use": 0.49,
+  "kos_per_10_uses": 4.33
  },
  {
   "move": "Helping Hand",
+  "uses": 55,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "Tailwind",
   "uses": 55,
   "kos": 0,
   "damage": 0.0,
@@ -134,14 +142,6 @@
   "damage": 13.68,
   "damage_per_use": 0.26,
   "kos_per_10_uses": 1.7
- },
- {
-  "move": "Tailwind",
-  "uses": 53,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
  },
  {
   "move": "Follow Me",
@@ -158,6 +158,14 @@
   "damage": 12.13,
   "damage_per_use": 0.24,
   "kos_per_10_uses": 1.4
+ },
+ {
+  "move": "Earth Power",
+  "uses": 49,
+  "kos": 17,
+  "damage": 17.45,
+  "damage_per_use": 0.36,
+  "kos_per_10_uses": 3.47
  },
  {
   "move": "Giga Drain",
@@ -200,20 +208,20 @@
   "kos_per_10_uses": 2.2
  },
  {
+  "move": "Grass Knot",
+  "uses": 40,
+  "kos": 9,
+  "damage": 13.91,
+  "damage_per_use": 0.35,
+  "kos_per_10_uses": 2.25
+ },
+ {
   "move": "Superpower",
   "uses": 40,
   "kos": 14,
   "damage": 16.06,
   "damage_per_use": 0.4,
   "kos_per_10_uses": 3.5
- },
- {
-  "move": "Earth Power",
-  "uses": 39,
-  "kos": 16,
-  "damage": 15.69,
-  "damage_per_use": 0.4,
-  "kos_per_10_uses": 4.1
  },
  {
   "move": "Rage Powder",
@@ -256,16 +264,16 @@
   "kos_per_10_uses": 2.43
  },
  {
-  "move": "Grass Knot",
-  "uses": 37,
-  "kos": 7,
-  "damage": 12.6,
-  "damage_per_use": 0.34,
-  "kos_per_10_uses": 1.89
- },
- {
   "move": "Stealth Rock",
   "uses": 37,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "Thunder Wave",
+  "uses": 35,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
@@ -288,7 +296,7 @@
   "kos_per_10_uses": 0.62
  },
  {
-  "move": "Thunder Wave",
+  "move": "Substitute",
   "uses": 32,
   "kos": 0,
   "damage": 0.0,
@@ -302,14 +310,6 @@
   "damage": 9.66,
   "damage_per_use": 0.32,
   "kos_per_10_uses": 1.0
- },
- {
-  "move": "Substitute",
-  "uses": 29,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
  },
  {
   "move": "Hurricane",
@@ -528,6 +528,14 @@
   "kos_per_10_uses": null
  },
  {
+  "move": "Thunder",
+  "uses": 17,
+  "kos": 4,
+  "damage": 4.64,
+  "damage_per_use": 0.27,
+  "kos_per_10_uses": 2.35
+ },
+ {
   "move": "Air Slash",
   "uses": 16,
   "kos": 1,
@@ -582,14 +590,6 @@
   "damage": 4.75,
   "damage_per_use": 0.32,
   "kos_per_10_uses": 3.33
- },
- {
-  "move": "Thunder",
-  "uses": 15,
-  "kos": 4,
-  "damage": 4.19,
-  "damage_per_use": 0.28,
-  "kos_per_10_uses": 2.67
  },
  {
   "move": "Explosion",
@@ -664,6 +664,14 @@
   "kos_per_10_uses": 4.29
  },
  {
+  "move": "Extreme Speed",
+  "uses": 13,
+  "kos": 2,
+  "damage": 2.3,
+  "damage_per_use": 0.18,
+  "kos_per_10_uses": 1.54
+ },
+ {
   "move": "Flare Blitz",
   "uses": 13,
   "kos": 3,
@@ -718,14 +726,6 @@
   "damage": 2.96,
   "damage_per_use": 0.27,
   "kos_per_10_uses": 0.0
- },
- {
-  "move": "Extreme Speed",
-  "uses": 11,
-  "kos": 2,
-  "damage": 1.82,
-  "damage_per_use": 0.17,
-  "kos_per_10_uses": 1.82
  },
  {
   "move": "Outrage",
@@ -808,6 +808,14 @@
   "kos_per_10_uses": 1.25
  },
  {
+  "move": "Final Gambit",
+  "uses": 8,
+  "kos": 6,
+  "damage": 7.35,
+  "damage_per_use": 0.92,
+  "kos_per_10_uses": 7.5
+ },
+ {
   "move": "Focus Blast",
   "uses": 8,
   "kos": 4,
@@ -822,14 +830,6 @@
   "damage": 1.16,
   "damage_per_use": 0.17,
   "kos_per_10_uses": 0.0
- },
- {
-  "move": "Final Gambit",
-  "uses": 7,
-  "kos": 5,
-  "damage": 6.35,
-  "damage_per_use": 0.91,
-  "kos_per_10_uses": 7.14
  },
  {
   "move": "Head Smash",
