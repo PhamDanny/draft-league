@@ -1860,5 +1860,43 @@
   "crits1": 1,
   "crits2": 1,
   "events": 38
+ },
+ {
+  "id": "2725374946",
+  "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725374946",
+  "week": 9,
+  "game": 1,
+  "matchup": "Dzzy vs Max",
+  "player1": "Dzzy",
+  "player2": "Max",
+  "winner": "Max",
+  "turns": 17,
+  "luckier": "Dzzy",
+  "edge": 1.18,
+  "edge_score": 0.53,
+  "swing": "",
+  "luckier_won": "No",
+  "crits1": 1,
+  "crits2": 0,
+  "events": 54
+ },
+ {
+  "id": "2725378537",
+  "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725378537",
+  "week": 9,
+  "game": 2,
+  "matchup": "Dzzy vs Max",
+  "player1": "Dzzy",
+  "player2": "Max",
+  "winner": "Max",
+  "turns": 18,
+  "luckier": "Dzzy",
+  "edge": 3.26,
+  "edge_score": 1.69,
+  "swing": "",
+  "luckier_won": "No",
+  "crits1": 2,
+  "crits2": 2,
+  "events": 42
  }
 ]

@@ -3765,7 +3765,7 @@
   "pokemon": "Amoonguss",
   "move": "Giga Drain",
   "uses": 25,
-  "share": 0.424
+  "share": 0.403
  },
  {
   "id": "Dzzy|Amoonguss|Rage Powder",
@@ -3773,7 +3773,7 @@
   "pokemon": "Amoonguss",
   "move": "Rage Powder",
   "uses": 21,
-  "share": 0.356
+  "share": 0.339
  },
  {
   "id": "Dzzy|Amoonguss|Spore",
@@ -3781,7 +3781,7 @@
   "pokemon": "Amoonguss",
   "move": "Spore",
   "uses": 10,
-  "share": 0.169
+  "share": 0.161
  },
  {
   "id": "Dzzy|Amoonguss|Protect",
@@ -3789,7 +3789,23 @@
   "pokemon": "Amoonguss",
   "move": "Protect",
   "uses": 3,
-  "share": 0.051
+  "share": 0.048
+ },
+ {
+  "id": "Dzzy|Amoonguss|Rollout",
+  "player": "Dzzy",
+  "pokemon": "Amoonguss",
+  "move": "Rollout",
+  "uses": 2,
+  "share": 0.032
+ },
+ {
+  "id": "Dzzy|Amoonguss|Defense Curl",
+  "player": "Dzzy",
+  "pokemon": "Amoonguss",
+  "move": "Defense Curl",
+  "uses": 1,
+  "share": 0.016
  },
  {
   "id": "Dzzy|Bisharp|Low Kick",
@@ -3797,7 +3813,7 @@
   "pokemon": "Bisharp",
   "move": "Low Kick",
   "uses": 5,
-  "share": 0.263
+  "share": 0.217
  },
  {
   "id": "Dzzy|Bisharp|Brick Break",
@@ -3805,7 +3821,15 @@
   "pokemon": "Bisharp",
   "move": "Brick Break",
   "uses": 4,
-  "share": 0.211
+  "share": 0.174
+ },
+ {
+  "id": "Dzzy|Bisharp|Night Slash",
+  "player": "Dzzy",
+  "pokemon": "Bisharp",
+  "move": "Night Slash",
+  "uses": 4,
+  "share": 0.174
  },
  {
   "id": "Dzzy|Bisharp|Protect",
@@ -3813,7 +3837,7 @@
   "pokemon": "Bisharp",
   "move": "Protect",
   "uses": 4,
-  "share": 0.211
+  "share": 0.174
  },
  {
   "id": "Dzzy|Bisharp|Sucker Punch",
@@ -3821,15 +3845,15 @@
   "pokemon": "Bisharp",
   "move": "Sucker Punch",
   "uses": 4,
-  "share": 0.211
+  "share": 0.174
  },
  {
-  "id": "Dzzy|Bisharp|Night Slash",
+  "id": "Dzzy|Bisharp|Fling",
   "player": "Dzzy",
   "pokemon": "Bisharp",
-  "move": "Night Slash",
+  "move": "Fling",
   "uses": 1,
-  "share": 0.053
+  "share": 0.043
  },
  {
   "id": "Dzzy|Bisharp|Swords Dance",
@@ -3837,7 +3861,7 @@
   "pokemon": "Bisharp",
   "move": "Swords Dance",
   "uses": 1,
-  "share": 0.053
+  "share": 0.043
  },
  {
   "id": "Dzzy|Boldore|Protect",
@@ -3845,7 +3869,15 @@
   "pokemon": "Boldore",
   "move": "Protect",
   "uses": 4,
-  "share": 0.25
+  "share": 0.211
+ },
+ {
+  "id": "Dzzy|Boldore|Curse",
+  "player": "Dzzy",
+  "pokemon": "Boldore",
+  "move": "Curse",
+  "uses": 3,
+  "share": 0.158
  },
  {
   "id": "Dzzy|Boldore|Explosion",
@@ -3853,7 +3885,7 @@
   "pokemon": "Boldore",
   "move": "Explosion",
   "uses": 3,
-  "share": 0.188
+  "share": 0.158
  },
  {
   "id": "Dzzy|Boldore|Stone Edge",
@@ -3861,7 +3893,7 @@
   "pokemon": "Boldore",
   "move": "Stone Edge",
   "uses": 3,
-  "share": 0.188
+  "share": 0.158
  },
  {
   "id": "Dzzy|Boldore|Stealth Rock",
@@ -3869,15 +3901,7 @@
   "pokemon": "Boldore",
   "move": "Stealth Rock",
   "uses": 2,
-  "share": 0.125
- },
- {
-  "id": "Dzzy|Boldore|Curse",
-  "player": "Dzzy",
-  "pokemon": "Boldore",
-  "move": "Curse",
-  "uses": 1,
-  "share": 0.062
+  "share": 0.105
  },
  {
   "id": "Dzzy|Boldore|Iron Defense",
@@ -3885,7 +3909,15 @@
   "pokemon": "Boldore",
   "move": "Iron Defense",
   "uses": 1,
-  "share": 0.062
+  "share": 0.053
+ },
+ {
+  "id": "Dzzy|Boldore|Return",
+  "player": "Dzzy",
+  "pokemon": "Boldore",
+  "move": "Return",
+  "uses": 1,
+  "share": 0.053
  },
  {
   "id": "Dzzy|Boldore|Rock Slide",
@@ -3893,7 +3925,7 @@
   "pokemon": "Boldore",
   "move": "Rock Slide",
   "uses": 1,
-  "share": 0.062
+  "share": 0.053
  },
  {
   "id": "Dzzy|Boldore|Toxic",
@@ -3901,7 +3933,7 @@
   "pokemon": "Boldore",
   "move": "Toxic",
   "uses": 1,
-  "share": 0.062
+  "share": 0.053
  },
  {
   "id": "Dzzy|Clefairy|Seismic Toss",
@@ -3909,7 +3941,7 @@
   "pokemon": "Clefairy",
   "move": "Seismic Toss",
   "uses": 16,
-  "share": 0.457
+  "share": 0.356
  },
  {
   "id": "Dzzy|Clefairy|Follow Me",
@@ -3917,7 +3949,15 @@
   "pokemon": "Clefairy",
   "move": "Follow Me",
   "uses": 8,
-  "share": 0.229
+  "share": 0.178
+ },
+ {
+  "id": "Dzzy|Clefairy|Metronome",
+  "player": "Dzzy",
+  "pokemon": "Clefairy",
+  "move": "Metronome",
+  "uses": 5,
+  "share": 0.111
  },
  {
   "id": "Dzzy|Clefairy|Helping Hand",
@@ -3925,7 +3965,7 @@
   "pokemon": "Clefairy",
   "move": "Helping Hand",
   "uses": 4,
-  "share": 0.114
+  "share": 0.089
  },
  {
   "id": "Dzzy|Clefairy|Magic Coat",
@@ -3933,7 +3973,7 @@
   "pokemon": "Clefairy",
   "move": "Magic Coat",
   "uses": 2,
-  "share": 0.057
+  "share": 0.044
  },
  {
   "id": "Dzzy|Clefairy|Protect",
@@ -3941,7 +3981,7 @@
   "pokemon": "Clefairy",
   "move": "Protect",
   "uses": 2,
-  "share": 0.057
+  "share": 0.044
  },
  {
   "id": "Dzzy|Clefairy|Stealth Rock",
@@ -3949,7 +3989,47 @@
   "pokemon": "Clefairy",
   "move": "Stealth Rock",
   "uses": 2,
-  "share": 0.057
+  "share": 0.044
+ },
+ {
+  "id": "Dzzy|Clefairy|Bite",
+  "player": "Dzzy",
+  "pokemon": "Clefairy",
+  "move": "Bite",
+  "uses": 1,
+  "share": 0.022
+ },
+ {
+  "id": "Dzzy|Clefairy|Double Hit",
+  "player": "Dzzy",
+  "pokemon": "Clefairy",
+  "move": "Double Hit",
+  "uses": 1,
+  "share": 0.022
+ },
+ {
+  "id": "Dzzy|Clefairy|Electroweb",
+  "player": "Dzzy",
+  "pokemon": "Clefairy",
+  "move": "Electroweb",
+  "uses": 1,
+  "share": 0.022
+ },
+ {
+  "id": "Dzzy|Clefairy|Fissure",
+  "player": "Dzzy",
+  "pokemon": "Clefairy",
+  "move": "Fissure",
+  "uses": 1,
+  "share": 0.022
+ },
+ {
+  "id": "Dzzy|Clefairy|Shift Gear",
+  "player": "Dzzy",
+  "pokemon": "Clefairy",
+  "move": "Shift Gear",
+  "uses": 1,
+  "share": 0.022
  },
  {
   "id": "Dzzy|Clefairy|Taunt",
@@ -3957,23 +4037,23 @@
   "pokemon": "Clefairy",
   "move": "Taunt",
   "uses": 1,
-  "share": 0.029
+  "share": 0.022
  },
  {
   "id": "Dzzy|Drifblim|Air Cutter",
   "player": "Dzzy",
   "pokemon": "Drifblim",
   "move": "Air Cutter",
-  "uses": 8,
-  "share": 0.364
+  "uses": 10,
+  "share": 0.4
  },
  {
   "id": "Dzzy|Drifblim|Protect",
   "player": "Dzzy",
   "pokemon": "Drifblim",
   "move": "Protect",
-  "uses": 5,
-  "share": 0.227
+  "uses": 6,
+  "share": 0.24
  },
  {
   "id": "Dzzy|Drifblim|Will-O-Wisp",
@@ -3981,7 +4061,7 @@
   "pokemon": "Drifblim",
   "move": "Will-O-Wisp",
   "uses": 4,
-  "share": 0.182
+  "share": 0.16
  },
  {
   "id": "Dzzy|Drifblim|Acrobatics",
@@ -3989,7 +4069,7 @@
   "pokemon": "Drifblim",
   "move": "Acrobatics",
   "uses": 2,
-  "share": 0.091
+  "share": 0.08
  },
  {
   "id": "Dzzy|Drifblim|Explosion",
@@ -3997,7 +4077,7 @@
   "pokemon": "Drifblim",
   "move": "Explosion",
   "uses": 1,
-  "share": 0.045
+  "share": 0.04
  },
  {
   "id": "Dzzy|Drifblim|Haze",
@@ -4005,7 +4085,7 @@
   "pokemon": "Drifblim",
   "move": "Haze",
   "uses": 1,
-  "share": 0.045
+  "share": 0.04
  },
  {
   "id": "Dzzy|Drifblim|Shadow Ball",
@@ -4013,7 +4093,7 @@
   "pokemon": "Drifblim",
   "move": "Shadow Ball",
   "uses": 1,
-  "share": 0.045
+  "share": 0.04
  },
  {
   "id": "Dzzy|Jellicent|Night Shade",
@@ -4021,7 +4101,7 @@
   "pokemon": "Jellicent",
   "move": "Night Shade",
   "uses": 14,
-  "share": 0.311
+  "share": 0.292
  },
  {
   "id": "Dzzy|Jellicent|Will-O-Wisp",
@@ -4029,7 +4109,7 @@
   "pokemon": "Jellicent",
   "move": "Will-O-Wisp",
   "uses": 13,
-  "share": 0.289
+  "share": 0.271
  },
  {
   "id": "Dzzy|Jellicent|Scald",
@@ -4037,7 +4117,7 @@
   "pokemon": "Jellicent",
   "move": "Scald",
   "uses": 10,
-  "share": 0.222
+  "share": 0.208
  },
  {
   "id": "Dzzy|Jellicent|Protect",
@@ -4045,7 +4125,7 @@
   "pokemon": "Jellicent",
   "move": "Protect",
   "uses": 3,
-  "share": 0.067
+  "share": 0.062
  },
  {
   "id": "Dzzy|Jellicent|Recover",
@@ -4053,7 +4133,15 @@
   "pokemon": "Jellicent",
   "move": "Recover",
   "uses": 3,
-  "share": 0.067
+  "share": 0.062
+ },
+ {
+  "id": "Dzzy|Jellicent|Shadow Ball",
+  "player": "Dzzy",
+  "pokemon": "Jellicent",
+  "move": "Shadow Ball",
+  "uses": 3,
+  "share": 0.062
  },
  {
   "id": "Dzzy|Jellicent|Trick Room",
@@ -4061,15 +4149,15 @@
   "pokemon": "Jellicent",
   "move": "Trick Room",
   "uses": 2,
-  "share": 0.044
+  "share": 0.042
  },
  {
   "id": "Dzzy|Krookodile|Beat Up",
   "player": "Dzzy",
   "pokemon": "Krookodile",
   "move": "Beat Up",
-  "uses": 10,
-  "share": 0.714
+  "uses": 13,
+  "share": 0.765
  },
  {
   "id": "Dzzy|Krookodile|Earthquake",
@@ -4077,7 +4165,7 @@
   "pokemon": "Krookodile",
   "move": "Earthquake",
   "uses": 2,
-  "share": 0.143
+  "share": 0.118
  },
  {
   "id": "Dzzy|Krookodile|Low Kick",
@@ -4085,7 +4173,7 @@
   "pokemon": "Krookodile",
   "move": "Low Kick",
   "uses": 1,
-  "share": 0.071
+  "share": 0.059
  },
  {
   "id": "Dzzy|Krookodile|Rock Slide",
@@ -4093,7 +4181,7 @@
   "pokemon": "Krookodile",
   "move": "Rock Slide",
   "uses": 1,
-  "share": 0.071
+  "share": 0.059
  },
  {
   "id": "Dzzy|Kyurem|Dragon Pulse",
@@ -4101,7 +4189,7 @@
   "pokemon": "Kyurem",
   "move": "Dragon Pulse",
   "uses": 15,
-  "share": 0.349
+  "share": 0.312
  },
  {
   "id": "Dzzy|Kyurem|Ice Beam",
@@ -4109,7 +4197,23 @@
   "pokemon": "Kyurem",
   "move": "Ice Beam",
   "uses": 12,
-  "share": 0.279
+  "share": 0.25
+ },
+ {
+  "id": "Dzzy|Kyurem|Substitute",
+  "player": "Dzzy",
+  "pokemon": "Kyurem",
+  "move": "Substitute",
+  "uses": 4,
+  "share": 0.083
+ },
+ {
+  "id": "Dzzy|Kyurem|Ancient Power",
+  "player": "Dzzy",
+  "pokemon": "Kyurem",
+  "move": "Ancient Power",
+  "uses": 3,
+  "share": 0.062
  },
  {
   "id": "Dzzy|Kyurem|Draco Meteor",
@@ -4117,7 +4221,7 @@
   "pokemon": "Kyurem",
   "move": "Draco Meteor",
   "uses": 3,
-  "share": 0.07
+  "share": 0.062
  },
  {
   "id": "Dzzy|Kyurem|Earth Power",
@@ -4125,23 +4229,15 @@
   "pokemon": "Kyurem",
   "move": "Earth Power",
   "uses": 3,
-  "share": 0.07
+  "share": 0.062
  },
  {
-  "id": "Dzzy|Kyurem|Substitute",
+  "id": "Dzzy|Kyurem|Round",
   "player": "Dzzy",
   "pokemon": "Kyurem",
-  "move": "Substitute",
+  "move": "Round",
   "uses": 3,
-  "share": 0.07
- },
- {
-  "id": "Dzzy|Kyurem|Ancient Power",
-  "player": "Dzzy",
-  "pokemon": "Kyurem",
-  "move": "Ancient Power",
-  "uses": 2,
-  "share": 0.047
+  "share": 0.062
  },
  {
   "id": "Dzzy|Kyurem|Hidden Power",
@@ -4149,7 +4245,7 @@
   "pokemon": "Kyurem",
   "move": "Hidden Power",
   "uses": 2,
-  "share": 0.047
+  "share": 0.042
  },
  {
   "id": "Dzzy|Kyurem|Protect",
@@ -4157,7 +4253,7 @@
   "pokemon": "Kyurem",
   "move": "Protect",
   "uses": 2,
-  "share": 0.047
+  "share": 0.042
  },
  {
   "id": "Dzzy|Kyurem|Roost",
@@ -4165,7 +4261,7 @@
   "pokemon": "Kyurem",
   "move": "Roost",
   "uses": 1,
-  "share": 0.023
+  "share": 0.021
  },
  {
   "id": "Dzzy|Lickilicky|Body Slam",
@@ -4173,7 +4269,7 @@
   "pokemon": "Lickilicky",
   "move": "Body Slam",
   "uses": 17,
-  "share": 0.309
+  "share": 0.298
  },
  {
   "id": "Dzzy|Lickilicky|Rest",
@@ -4181,7 +4277,7 @@
   "pokemon": "Lickilicky",
   "move": "Rest",
   "uses": 9,
-  "share": 0.164
+  "share": 0.158
  },
  {
   "id": "Dzzy|Lickilicky|Sleep Talk",
@@ -4189,7 +4285,7 @@
   "pokemon": "Lickilicky",
   "move": "Sleep Talk",
   "uses": 9,
-  "share": 0.164
+  "share": 0.158
  },
  {
   "id": "Dzzy|Lickilicky|Explosion",
@@ -4197,7 +4293,7 @@
   "pokemon": "Lickilicky",
   "move": "Explosion",
   "uses": 5,
-  "share": 0.091
+  "share": 0.088
  },
  {
   "id": "Dzzy|Lickilicky|Amnesia",
@@ -4205,7 +4301,7 @@
   "pokemon": "Lickilicky",
   "move": "Amnesia",
   "uses": 4,
-  "share": 0.073
+  "share": 0.07
  },
  {
   "id": "Dzzy|Lickilicky|Power Whip",
@@ -4213,7 +4309,7 @@
   "pokemon": "Lickilicky",
   "move": "Power Whip",
   "uses": 4,
-  "share": 0.073
+  "share": 0.07
  },
  {
   "id": "Dzzy|Lickilicky|Protect",
@@ -4221,7 +4317,15 @@
   "pokemon": "Lickilicky",
   "move": "Protect",
   "uses": 4,
-  "share": 0.073
+  "share": 0.07
+ },
+ {
+  "id": "Dzzy|Lickilicky|Belly Drum",
+  "player": "Dzzy",
+  "pokemon": "Lickilicky",
+  "move": "Belly Drum",
+  "uses": 1,
+  "share": 0.018
  },
  {
   "id": "Dzzy|Lickilicky|Brick Break",
@@ -4240,6 +4344,14 @@
   "share": 0.018
  },
  {
+  "id": "Dzzy|Lickilicky|Return",
+  "player": "Dzzy",
+  "pokemon": "Lickilicky",
+  "move": "Return",
+  "uses": 1,
+  "share": 0.018
+ },
+ {
   "id": "Dzzy|Lickilicky|Swords Dance",
   "player": "Dzzy",
   "pokemon": "Lickilicky",
@@ -4253,7 +4365,15 @@
   "pokemon": "Manectric",
   "move": "Flamethrower",
   "uses": 6,
-  "share": 0.375
+  "share": 0.273
+ },
+ {
+  "id": "Dzzy|Manectric|Thunderbolt",
+  "player": "Dzzy",
+  "pokemon": "Manectric",
+  "move": "Thunderbolt",
+  "uses": 4,
+  "share": 0.182
  },
  {
   "id": "Dzzy|Manectric|Volt Switch",
@@ -4261,15 +4381,15 @@
   "pokemon": "Manectric",
   "move": "Volt Switch",
   "uses": 4,
-  "share": 0.25
+  "share": 0.182
  },
  {
-  "id": "Dzzy|Manectric|Thunderbolt",
+  "id": "Dzzy|Manectric|Switcheroo",
   "player": "Dzzy",
   "pokemon": "Manectric",
-  "move": "Thunderbolt",
+  "move": "Switcheroo",
   "uses": 3,
-  "share": 0.188
+  "share": 0.136
  },
  {
   "id": "Dzzy|Manectric|Hidden Power",
@@ -4277,7 +4397,15 @@
   "pokemon": "Manectric",
   "move": "Hidden Power",
   "uses": 2,
-  "share": 0.125
+  "share": 0.091
+ },
+ {
+  "id": "Dzzy|Manectric|Magnet Rise",
+  "player": "Dzzy",
+  "pokemon": "Manectric",
+  "move": "Magnet Rise",
+  "uses": 1,
+  "share": 0.045
  },
  {
   "id": "Dzzy|Manectric|Protect",
@@ -4285,7 +4413,23 @@
   "pokemon": "Manectric",
   "move": "Protect",
   "uses": 1,
-  "share": 0.062
+  "share": 0.045
+ },
+ {
+  "id": "Dzzy|Manectric|Round",
+  "player": "Dzzy",
+  "pokemon": "Manectric",
+  "move": "Round",
+  "uses": 1,
+  "share": 0.045
+ },
+ {
+  "id": "Dzzy|Mew|Metronome",
+  "player": "Dzzy",
+  "pokemon": "Mew",
+  "move": "Metronome",
+  "uses": 6,
+  "share": 0.154
  },
  {
   "id": "Dzzy|Mew|Frost Breath",
@@ -4293,7 +4437,7 @@
   "pokemon": "Mew",
   "move": "Frost Breath",
   "uses": 5,
-  "share": 0.217
+  "share": 0.128
  },
  {
   "id": "Dzzy|Mew|Psychic",
@@ -4301,7 +4445,7 @@
   "pokemon": "Mew",
   "move": "Psychic",
   "uses": 5,
-  "share": 0.217
+  "share": 0.128
  },
  {
   "id": "Dzzy|Mew|Ice Beam",
@@ -4309,7 +4453,15 @@
   "pokemon": "Mew",
   "move": "Ice Beam",
   "uses": 4,
-  "share": 0.174
+  "share": 0.103
+ },
+ {
+  "id": "Dzzy|Mew|Amnesia",
+  "player": "Dzzy",
+  "pokemon": "Mew",
+  "move": "Amnesia",
+  "uses": 2,
+  "share": 0.051
  },
  {
   "id": "Dzzy|Mew|Explosion",
@@ -4317,7 +4469,39 @@
   "pokemon": "Mew",
   "move": "Explosion",
   "uses": 2,
-  "share": 0.087
+  "share": 0.051
+ },
+ {
+  "id": "Dzzy|Mew|Block",
+  "player": "Dzzy",
+  "pokemon": "Mew",
+  "move": "Block",
+  "uses": 1,
+  "share": 0.026
+ },
+ {
+  "id": "Dzzy|Mew|Bug Buzz",
+  "player": "Dzzy",
+  "pokemon": "Mew",
+  "move": "Bug Buzz",
+  "uses": 1,
+  "share": 0.026
+ },
+ {
+  "id": "Dzzy|Mew|Clear Smog",
+  "player": "Dzzy",
+  "pokemon": "Mew",
+  "move": "Clear Smog",
+  "uses": 1,
+  "share": 0.026
+ },
+ {
+  "id": "Dzzy|Mew|Confusion",
+  "player": "Dzzy",
+  "pokemon": "Mew",
+  "move": "Confusion",
+  "uses": 1,
+  "share": 0.026
  },
  {
   "id": "Dzzy|Mew|Helping Hand",
@@ -4325,7 +4509,15 @@
   "pokemon": "Mew",
   "move": "Helping Hand",
   "uses": 1,
-  "share": 0.043
+  "share": 0.026
+ },
+ {
+  "id": "Dzzy|Mew|Icicle Crash",
+  "player": "Dzzy",
+  "pokemon": "Mew",
+  "move": "Icicle Crash",
+  "uses": 1,
+  "share": 0.026
  },
  {
   "id": "Dzzy|Mew|Protect",
@@ -4333,7 +4525,23 @@
   "pokemon": "Mew",
   "move": "Protect",
   "uses": 1,
-  "share": 0.043
+  "share": 0.026
+ },
+ {
+  "id": "Dzzy|Mew|Roost",
+  "player": "Dzzy",
+  "pokemon": "Mew",
+  "move": "Roost",
+  "uses": 1,
+  "share": 0.026
+ },
+ {
+  "id": "Dzzy|Mew|Skill Swap",
+  "player": "Dzzy",
+  "pokemon": "Mew",
+  "move": "Skill Swap",
+  "uses": 1,
+  "share": 0.026
  },
  {
   "id": "Dzzy|Mew|Stealth Rock",
@@ -4341,7 +4549,7 @@
   "pokemon": "Mew",
   "move": "Stealth Rock",
   "uses": 1,
-  "share": 0.043
+  "share": 0.026
  },
  {
   "id": "Dzzy|Mew|Thunder Wave",
@@ -4349,7 +4557,7 @@
   "pokemon": "Mew",
   "move": "Thunder Wave",
   "uses": 1,
-  "share": 0.043
+  "share": 0.026
  },
  {
   "id": "Dzzy|Mew|Toxic",
@@ -4357,7 +4565,7 @@
   "pokemon": "Mew",
   "move": "Toxic",
   "uses": 1,
-  "share": 0.043
+  "share": 0.026
  },
  {
   "id": "Dzzy|Mew|Trick",
@@ -4365,7 +4573,7 @@
   "pokemon": "Mew",
   "move": "Trick",
   "uses": 1,
-  "share": 0.043
+  "share": 0.026
  },
  {
   "id": "Dzzy|Mew|Trick Room",
@@ -4373,7 +4581,15 @@
   "pokemon": "Mew",
   "move": "Trick Room",
   "uses": 1,
-  "share": 0.043
+  "share": 0.026
+ },
+ {
+  "id": "Dzzy|Mew|Vacuum Wave",
+  "player": "Dzzy",
+  "pokemon": "Mew",
+  "move": "Vacuum Wave",
+  "uses": 1,
+  "share": 0.026
  },
  {
   "id": "Dzzy|Terrakion|Close Combat",
@@ -4381,7 +4597,7 @@
   "pokemon": "Terrakion",
   "move": "Close Combat",
   "uses": 10,
-  "share": 0.37
+  "share": 0.286
  },
  {
   "id": "Dzzy|Terrakion|Rock Slide",
@@ -4389,7 +4605,7 @@
   "pokemon": "Terrakion",
   "move": "Rock Slide",
   "uses": 8,
-  "share": 0.296
+  "share": 0.229
  },
  {
   "id": "Dzzy|Terrakion|Protect",
@@ -4397,7 +4613,23 @@
   "pokemon": "Terrakion",
   "move": "Protect",
   "uses": 4,
-  "share": 0.148
+  "share": 0.114
+ },
+ {
+  "id": "Dzzy|Terrakion|Round",
+  "player": "Dzzy",
+  "pokemon": "Terrakion",
+  "move": "Round",
+  "uses": 4,
+  "share": 0.114
+ },
+ {
+  "id": "Dzzy|Terrakion|Calm Mind",
+  "player": "Dzzy",
+  "pokemon": "Terrakion",
+  "move": "Calm Mind",
+  "uses": 2,
+  "share": 0.057
  },
  {
   "id": "Dzzy|Terrakion|Earthquake",
@@ -4405,7 +4637,7 @@
   "pokemon": "Terrakion",
   "move": "Earthquake",
   "uses": 2,
-  "share": 0.074
+  "share": 0.057
  },
  {
   "id": "Dzzy|Terrakion|Stone Edge",
@@ -4413,7 +4645,15 @@
   "pokemon": "Terrakion",
   "move": "Stone Edge",
   "uses": 2,
-  "share": 0.074
+  "share": 0.057
+ },
+ {
+  "id": "Dzzy|Terrakion|Focus Blast",
+  "player": "Dzzy",
+  "pokemon": "Terrakion",
+  "move": "Focus Blast",
+  "uses": 1,
+  "share": 0.029
  },
  {
   "id": "Dzzy|Terrakion|Quick Guard",
@@ -4421,7 +4661,15 @@
   "pokemon": "Terrakion",
   "move": "Quick Guard",
   "uses": 1,
-  "share": 0.037
+  "share": 0.029
+ },
+ {
+  "id": "Dzzy|Terrakion|Substitute",
+  "player": "Dzzy",
+  "pokemon": "Terrakion",
+  "move": "Substitute",
+  "uses": 1,
+  "share": 0.029
  },
  {
   "id": "Ethan|Alakazam|Protect",
@@ -5157,7 +5405,7 @@
   "pokemon": "Alomomola",
   "move": "Scald",
   "uses": 16,
-  "share": 0.4
+  "share": 0.327
  },
  {
   "id": "Max|Alomomola|Heal Pulse",
@@ -5165,7 +5413,15 @@
   "pokemon": "Alomomola",
   "move": "Heal Pulse",
   "uses": 12,
-  "share": 0.3
+  "share": 0.245
+ },
+ {
+  "id": "Max|Alomomola|Helping Hand",
+  "player": "Max",
+  "pokemon": "Alomomola",
+  "move": "Helping Hand",
+  "uses": 8,
+  "share": 0.163
  },
  {
   "id": "Max|Alomomola|Light Screen",
@@ -5173,15 +5429,15 @@
   "pokemon": "Alomomola",
   "move": "Light Screen",
   "uses": 6,
-  "share": 0.15
+  "share": 0.122
  },
  {
-  "id": "Max|Alomomola|Helping Hand",
+  "id": "Max|Alomomola|Knock Off",
   "player": "Max",
   "pokemon": "Alomomola",
-  "move": "Helping Hand",
+  "move": "Knock Off",
   "uses": 2,
-  "share": 0.05
+  "share": 0.041
  },
  {
   "id": "Max|Alomomola|Rain Dance",
@@ -5189,7 +5445,7 @@
   "pokemon": "Alomomola",
   "move": "Rain Dance",
   "uses": 2,
-  "share": 0.05
+  "share": 0.041
  },
  {
   "id": "Max|Alomomola|Toxic",
@@ -5197,7 +5453,15 @@
   "pokemon": "Alomomola",
   "move": "Toxic",
   "uses": 2,
-  "share": 0.05
+  "share": 0.041
+ },
+ {
+  "id": "Max|Alomomola|Protect",
+  "player": "Max",
+  "pokemon": "Alomomola",
+  "move": "Protect",
+  "uses": 1,
+  "share": 0.02
  },
  {
   "id": "Max|Bronzong|Gyro Ball",
@@ -5205,7 +5469,7 @@
   "pokemon": "Bronzong",
   "move": "Gyro Ball",
   "uses": 30,
-  "share": 0.252
+  "share": 0.238
  },
  {
   "id": "Max|Bronzong|Ancient Power",
@@ -5213,7 +5477,7 @@
   "pokemon": "Bronzong",
   "move": "Ancient Power",
   "uses": 16,
-  "share": 0.134
+  "share": 0.127
  },
  {
   "id": "Max|Bronzong|Calm Mind",
@@ -5221,7 +5485,7 @@
   "pokemon": "Bronzong",
   "move": "Calm Mind",
   "uses": 16,
-  "share": 0.134
+  "share": 0.127
  },
  {
   "id": "Max|Bronzong|Trick Room",
@@ -5229,7 +5493,7 @@
   "pokemon": "Bronzong",
   "move": "Trick Room",
   "uses": 16,
-  "share": 0.134
+  "share": 0.127
  },
  {
   "id": "Max|Bronzong|Stealth Rock",
@@ -5237,7 +5501,7 @@
   "pokemon": "Bronzong",
   "move": "Stealth Rock",
   "uses": 11,
-  "share": 0.092
+  "share": 0.087
  },
  {
   "id": "Max|Bronzong|Reflect",
@@ -5245,7 +5509,7 @@
   "pokemon": "Bronzong",
   "move": "Reflect",
   "uses": 9,
-  "share": 0.076
+  "share": 0.071
  },
  {
   "id": "Max|Bronzong|Light Screen",
@@ -5253,7 +5517,7 @@
   "pokemon": "Bronzong",
   "move": "Light Screen",
   "uses": 5,
-  "share": 0.042
+  "share": 0.04
  },
  {
   "id": "Max|Bronzong|Protect",
@@ -5261,7 +5525,15 @@
   "pokemon": "Bronzong",
   "move": "Protect",
   "uses": 5,
-  "share": 0.042
+  "share": 0.04
+ },
+ {
+  "id": "Max|Bronzong|Rock Slide",
+  "player": "Max",
+  "pokemon": "Bronzong",
+  "move": "Rock Slide",
+  "uses": 5,
+  "share": 0.04
  },
  {
   "id": "Max|Bronzong|Struggle",
@@ -5269,7 +5541,7 @@
   "pokemon": "Bronzong",
   "move": "Struggle",
   "uses": 4,
-  "share": 0.034
+  "share": 0.032
  },
  {
   "id": "Max|Bronzong|Sunny Day",
@@ -5277,7 +5549,7 @@
   "pokemon": "Bronzong",
   "move": "Sunny Day",
   "uses": 3,
-  "share": 0.025
+  "share": 0.024
  },
  {
   "id": "Max|Bronzong|Toxic",
@@ -5285,13 +5557,21 @@
   "pokemon": "Bronzong",
   "move": "Toxic",
   "uses": 2,
-  "share": 0.017
+  "share": 0.016
  },
  {
   "id": "Max|Bronzong|Explosion",
   "player": "Max",
   "pokemon": "Bronzong",
   "move": "Explosion",
+  "uses": 1,
+  "share": 0.008
+ },
+ {
+  "id": "Max|Bronzong|Iron Head",
+  "player": "Max",
+  "pokemon": "Bronzong",
+  "move": "Iron Head",
   "uses": 1,
   "share": 0.008
  },
@@ -5304,12 +5584,20 @@
   "share": 0.008
  },
  {
+  "id": "Max|Bronzong|Sandstorm",
+  "player": "Max",
+  "pokemon": "Bronzong",
+  "move": "Sandstorm",
+  "uses": 1,
+  "share": 0.008
+ },
+ {
   "id": "Max|Camerupt|Eruption",
   "player": "Max",
   "pokemon": "Camerupt",
   "move": "Eruption",
   "uses": 9,
-  "share": 0.643
+  "share": 0.562
  },
  {
   "id": "Max|Camerupt|Protect",
@@ -5317,7 +5605,7 @@
   "pokemon": "Camerupt",
   "move": "Protect",
   "uses": 3,
-  "share": 0.214
+  "share": 0.188
  },
  {
   "id": "Max|Camerupt|Earth Power",
@@ -5325,7 +5613,23 @@
   "pokemon": "Camerupt",
   "move": "Earth Power",
   "uses": 2,
-  "share": 0.143
+  "share": 0.125
+ },
+ {
+  "id": "Max|Camerupt|Explosion",
+  "player": "Max",
+  "pokemon": "Camerupt",
+  "move": "Explosion",
+  "uses": 1,
+  "share": 0.062
+ },
+ {
+  "id": "Max|Camerupt|Lava Plume",
+  "player": "Max",
+  "pokemon": "Camerupt",
+  "move": "Lava Plume",
+  "uses": 1,
+  "share": 0.062
  },
  {
   "id": "Max|Hariyama|Fake Out",
@@ -5333,7 +5637,7 @@
   "pokemon": "Hariyama",
   "move": "Fake Out",
   "uses": 15,
-  "share": 0.366
+  "share": 0.357
  },
  {
   "id": "Max|Hariyama|Detect",
@@ -5341,7 +5645,7 @@
   "pokemon": "Hariyama",
   "move": "Detect",
   "uses": 8,
-  "share": 0.195
+  "share": 0.19
  },
  {
   "id": "Max|Hariyama|Ice Punch",
@@ -5349,7 +5653,7 @@
   "pokemon": "Hariyama",
   "move": "Ice Punch",
   "uses": 7,
-  "share": 0.171
+  "share": 0.167
  },
  {
   "id": "Max|Hariyama|Close Combat",
@@ -5357,7 +5661,7 @@
   "pokemon": "Hariyama",
   "move": "Close Combat",
   "uses": 6,
-  "share": 0.146
+  "share": 0.143
  },
  {
   "id": "Max|Hariyama|Bullet Punch",
@@ -5365,15 +5669,23 @@
   "pokemon": "Hariyama",
   "move": "Bullet Punch",
   "uses": 5,
-  "share": 0.122
+  "share": 0.119
+ },
+ {
+  "id": "Max|Hariyama|Force Palm",
+  "player": "Max",
+  "pokemon": "Hariyama",
+  "move": "Force Palm",
+  "uses": 1,
+  "share": 0.024
  },
  {
   "id": "Max|Ninetales|Heat Wave",
   "player": "Max",
   "pokemon": "Ninetales",
   "move": "Heat Wave",
-  "uses": 12,
-  "share": 0.364
+  "uses": 13,
+  "share": 0.325
  },
  {
   "id": "Max|Ninetales|Protect",
@@ -5381,7 +5693,7 @@
   "pokemon": "Ninetales",
   "move": "Protect",
   "uses": 6,
-  "share": 0.182
+  "share": 0.15
  },
  {
   "id": "Max|Ninetales|Will-O-Wisp",
@@ -5389,7 +5701,7 @@
   "pokemon": "Ninetales",
   "move": "Will-O-Wisp",
   "uses": 5,
-  "share": 0.152
+  "share": 0.125
  },
  {
   "id": "Max|Ninetales|Calm Mind",
@@ -5397,7 +5709,7 @@
   "pokemon": "Ninetales",
   "move": "Calm Mind",
   "uses": 4,
-  "share": 0.121
+  "share": 0.1
  },
  {
   "id": "Max|Ninetales|Solar Beam",
@@ -5405,7 +5717,31 @@
   "pokemon": "Ninetales",
   "move": "Solar Beam",
   "uses": 4,
-  "share": 0.121
+  "share": 0.1
+ },
+ {
+  "id": "Max|Ninetales|Hypnosis",
+  "player": "Max",
+  "pokemon": "Ninetales",
+  "move": "Hypnosis",
+  "uses": 3,
+  "share": 0.075
+ },
+ {
+  "id": "Max|Ninetales|Hex",
+  "player": "Max",
+  "pokemon": "Ninetales",
+  "move": "Hex",
+  "uses": 2,
+  "share": 0.05
+ },
+ {
+  "id": "Max|Ninetales|Dream Eater",
+  "player": "Max",
+  "pokemon": "Ninetales",
+  "move": "Dream Eater",
+  "uses": 1,
+  "share": 0.025
  },
  {
   "id": "Max|Ninetales|Flamethrower",
@@ -5413,7 +5749,7 @@
   "pokemon": "Ninetales",
   "move": "Flamethrower",
   "uses": 1,
-  "share": 0.03
+  "share": 0.025
  },
  {
   "id": "Max|Ninetales|Overheat",
@@ -5421,7 +5757,7 @@
   "pokemon": "Ninetales",
   "move": "Overheat",
   "uses": 1,
-  "share": 0.03
+  "share": 0.025
  },
  {
   "id": "Max|Porygon2|Ice Beam",
@@ -5429,7 +5765,7 @@
   "pokemon": "Porygon2",
   "move": "Ice Beam",
   "uses": 26,
-  "share": 0.286
+  "share": 0.263
  },
  {
   "id": "Max|Porygon2|Recover",
@@ -5437,7 +5773,15 @@
   "pokemon": "Porygon2",
   "move": "Recover",
   "uses": 15,
-  "share": 0.165
+  "share": 0.152
+ },
+ {
+  "id": "Max|Porygon2|Shadow Ball",
+  "player": "Max",
+  "pokemon": "Porygon2",
+  "move": "Shadow Ball",
+  "uses": 11,
+  "share": 0.111
  },
  {
   "id": "Max|Porygon2|Return",
@@ -5445,7 +5789,7 @@
   "pokemon": "Porygon2",
   "move": "Return",
   "uses": 10,
-  "share": 0.11
+  "share": 0.101
  },
  {
   "id": "Max|Porygon2|Thunderbolt",
@@ -5453,7 +5797,7 @@
   "pokemon": "Porygon2",
   "move": "Thunderbolt",
   "uses": 9,
-  "share": 0.099
+  "share": 0.091
  },
  {
   "id": "Max|Porygon2|Trick Room",
@@ -5461,15 +5805,7 @@
   "pokemon": "Porygon2",
   "move": "Trick Room",
   "uses": 9,
-  "share": 0.099
- },
- {
-  "id": "Max|Porygon2|Shadow Ball",
-  "player": "Max",
-  "pokemon": "Porygon2",
-  "move": "Shadow Ball",
-  "uses": 6,
-  "share": 0.066
+  "share": 0.091
  },
  {
   "id": "Max|Porygon2|Tri Attack",
@@ -5477,7 +5813,7 @@
   "pokemon": "Porygon2",
   "move": "Tri Attack",
   "uses": 6,
-  "share": 0.066
+  "share": 0.061
  },
  {
   "id": "Max|Porygon2|Discharge",
@@ -5485,7 +5821,7 @@
   "pokemon": "Porygon2",
   "move": "Discharge",
   "uses": 3,
-  "share": 0.033
+  "share": 0.03
  },
  {
   "id": "Max|Porygon2|Hidden Power",
@@ -5493,7 +5829,15 @@
   "pokemon": "Porygon2",
   "move": "Hidden Power",
   "uses": 3,
-  "share": 0.033
+  "share": 0.03
+ },
+ {
+  "id": "Max|Porygon2|Hyper Beam",
+  "player": "Max",
+  "pokemon": "Porygon2",
+  "move": "Hyper Beam",
+  "uses": 3,
+  "share": 0.03
  },
  {
   "id": "Max|Porygon2|Psych Up",
@@ -5501,7 +5845,7 @@
   "pokemon": "Porygon2",
   "move": "Psych Up",
   "uses": 3,
-  "share": 0.033
+  "share": 0.03
  },
  {
   "id": "Max|Porygon2|Rain Dance",
@@ -5509,7 +5853,7 @@
   "pokemon": "Porygon2",
   "move": "Rain Dance",
   "uses": 1,
-  "share": 0.011
+  "share": 0.01
  },
  {
   "id": "Max|Rampardos|Earthquake",
@@ -5517,7 +5861,7 @@
   "pokemon": "Rampardos",
   "move": "Earthquake",
   "uses": 5,
-  "share": 0.385
+  "share": 0.312
  },
  {
   "id": "Max|Rampardos|Rock Slide",
@@ -5525,7 +5869,15 @@
   "pokemon": "Rampardos",
   "move": "Rock Slide",
   "uses": 4,
-  "share": 0.308
+  "share": 0.25
+ },
+ {
+  "id": "Max|Rampardos|Blizzard",
+  "player": "Max",
+  "pokemon": "Rampardos",
+  "move": "Blizzard",
+  "uses": 3,
+  "share": 0.188
  },
  {
   "id": "Max|Rampardos|Head Smash",
@@ -5533,7 +5885,7 @@
   "pokemon": "Rampardos",
   "move": "Head Smash",
   "uses": 3,
-  "share": 0.231
+  "share": 0.188
  },
  {
   "id": "Max|Rampardos|Protect",
@@ -5541,7 +5893,7 @@
   "pokemon": "Rampardos",
   "move": "Protect",
   "uses": 1,
-  "share": 0.077
+  "share": 0.062
  },
  {
   "id": "Max|Shaymin|Giga Drain",
@@ -5549,7 +5901,15 @@
   "pokemon": "Shaymin",
   "move": "Giga Drain",
   "uses": 13,
-  "share": 0.277
+  "share": 0.255
+ },
+ {
+  "id": "Max|Shaymin|Leech Seed",
+  "player": "Max",
+  "pokemon": "Shaymin",
+  "move": "Leech Seed",
+  "uses": 11,
+  "share": 0.216
  },
  {
   "id": "Max|Shaymin|Protect",
@@ -5557,7 +5917,7 @@
   "pokemon": "Shaymin",
   "move": "Protect",
   "uses": 11,
-  "share": 0.234
+  "share": 0.216
  },
  {
   "id": "Max|Shaymin|Air Slash",
@@ -5565,15 +5925,7 @@
   "pokemon": "Shaymin",
   "move": "Air Slash",
   "uses": 8,
-  "share": 0.17
- },
- {
-  "id": "Max|Shaymin|Leech Seed",
-  "player": "Max",
-  "pokemon": "Shaymin",
-  "move": "Leech Seed",
-  "uses": 7,
-  "share": 0.149
+  "share": 0.157
  },
  {
   "id": "Max|Shaymin|Seed Flare",
@@ -5581,7 +5933,7 @@
   "pokemon": "Shaymin",
   "move": "Seed Flare",
   "uses": 6,
-  "share": 0.128
+  "share": 0.118
  },
  {
   "id": "Max|Shaymin|Psychic",
@@ -5589,7 +5941,7 @@
   "pokemon": "Shaymin",
   "move": "Psychic",
   "uses": 2,
-  "share": 0.043
+  "share": 0.039
  },
  {
   "id": "Max|Swampert|Earth Power",
@@ -5597,7 +5949,7 @@
   "pokemon": "Swampert",
   "move": "Earth Power",
   "uses": 9,
-  "share": 0.237
+  "share": 0.22
  },
  {
   "id": "Max|Swampert|Earthquake",
@@ -5605,7 +5957,7 @@
   "pokemon": "Swampert",
   "move": "Earthquake",
   "uses": 9,
-  "share": 0.237
+  "share": 0.22
  },
  {
   "id": "Max|Swampert|Scald",
@@ -5613,7 +5965,7 @@
   "pokemon": "Swampert",
   "move": "Scald",
   "uses": 8,
-  "share": 0.211
+  "share": 0.195
  },
  {
   "id": "Max|Swampert|Protect",
@@ -5621,7 +5973,7 @@
   "pokemon": "Swampert",
   "move": "Protect",
   "uses": 6,
-  "share": 0.158
+  "share": 0.146
  },
  {
   "id": "Max|Swampert|Ice Beam",
@@ -5629,7 +5981,15 @@
   "pokemon": "Swampert",
   "move": "Ice Beam",
   "uses": 3,
-  "share": 0.079
+  "share": 0.073
+ },
+ {
+  "id": "Max|Swampert|Rest",
+  "player": "Max",
+  "pokemon": "Swampert",
+  "move": "Rest",
+  "uses": 1,
+  "share": 0.024
  },
  {
   "id": "Max|Swampert|Stealth Rock",
@@ -5637,7 +5997,15 @@
   "pokemon": "Swampert",
   "move": "Stealth Rock",
   "uses": 1,
-  "share": 0.026
+  "share": 0.024
+ },
+ {
+  "id": "Max|Swampert|Toxic",
+  "player": "Max",
+  "pokemon": "Swampert",
+  "move": "Toxic",
+  "uses": 1,
+  "share": 0.024
  },
  {
   "id": "Max|Swampert|Waterfall",
@@ -5645,7 +6013,15 @@
   "pokemon": "Swampert",
   "move": "Waterfall",
   "uses": 1,
-  "share": 0.026
+  "share": 0.024
+ },
+ {
+  "id": "Max|Swampert|Whirlpool",
+  "player": "Max",
+  "pokemon": "Swampert",
+  "move": "Whirlpool",
+  "uses": 1,
+  "share": 0.024
  },
  {
   "id": "Max|Swampert|Yawn",
@@ -5653,7 +6029,15 @@
   "pokemon": "Swampert",
   "move": "Yawn",
   "uses": 1,
-  "share": 0.026
+  "share": 0.024
+ },
+ {
+  "id": "Max|Vileplume|Drain Punch",
+  "player": "Max",
+  "pokemon": "Vileplume",
+  "move": "Drain Punch",
+  "uses": 4,
+  "share": 0.4
  },
  {
   "id": "Max|Vileplume|Protect",
@@ -5661,7 +6045,7 @@
   "pokemon": "Vileplume",
   "move": "Protect",
   "uses": 2,
-  "share": 0.4
+  "share": 0.2
  },
  {
   "id": "Max|Vileplume|Solar Beam",
@@ -5669,7 +6053,7 @@
   "pokemon": "Vileplume",
   "move": "Solar Beam",
   "uses": 2,
-  "share": 0.4
+  "share": 0.2
  },
  {
   "id": "Max|Vileplume|Moonlight",
@@ -5677,7 +6061,15 @@
   "pokemon": "Vileplume",
   "move": "Moonlight",
   "uses": 1,
-  "share": 0.2
+  "share": 0.1
+ },
+ {
+  "id": "Max|Vileplume|Sleep Powder",
+  "player": "Max",
+  "pokemon": "Vileplume",
+  "move": "Sleep Powder",
+  "uses": 1,
+  "share": 0.1
  },
  {
   "id": "Max|Volcarona|Flamethrower",
@@ -5685,7 +6077,7 @@
   "pokemon": "Volcarona",
   "move": "Flamethrower",
   "uses": 4,
-  "share": 0.25
+  "share": 0.182
  },
  {
   "id": "Max|Volcarona|Giga Drain",
@@ -5693,7 +6085,15 @@
   "pokemon": "Volcarona",
   "move": "Giga Drain",
   "uses": 4,
-  "share": 0.25
+  "share": 0.182
+ },
+ {
+  "id": "Max|Volcarona|Struggle Bug",
+  "player": "Max",
+  "pokemon": "Volcarona",
+  "move": "Struggle Bug",
+  "uses": 4,
+  "share": 0.182
  },
  {
   "id": "Max|Volcarona|Protect",
@@ -5701,7 +6101,7 @@
   "pokemon": "Volcarona",
   "move": "Protect",
   "uses": 3,
-  "share": 0.188
+  "share": 0.136
  },
  {
   "id": "Max|Volcarona|Bug Buzz",
@@ -5709,7 +6109,15 @@
   "pokemon": "Volcarona",
   "move": "Bug Buzz",
   "uses": 2,
-  "share": 0.125
+  "share": 0.091
+ },
+ {
+  "id": "Max|Volcarona|Will-O-Wisp",
+  "player": "Max",
+  "pokemon": "Volcarona",
+  "move": "Will-O-Wisp",
+  "uses": 2,
+  "share": 0.091
  },
  {
   "id": "Max|Volcarona|Heat Wave",
@@ -5717,7 +6125,7 @@
   "pokemon": "Volcarona",
   "move": "Heat Wave",
   "uses": 1,
-  "share": 0.062
+  "share": 0.045
  },
  {
   "id": "Max|Volcarona|Rage Powder",
@@ -5725,7 +6133,7 @@
   "pokemon": "Volcarona",
   "move": "Rage Powder",
   "uses": 1,
-  "share": 0.062
+  "share": 0.045
  },
  {
   "id": "Max|Volcarona|Solar Beam",
@@ -5733,7 +6141,7 @@
   "pokemon": "Volcarona",
   "move": "Solar Beam",
   "uses": 1,
-  "share": 0.062
+  "share": 0.045
  },
  {
   "id": "Max|Wartortle|Follow Me",
@@ -5741,7 +6149,7 @@
   "pokemon": "Wartortle",
   "move": "Follow Me",
   "uses": 16,
-  "share": 0.356
+  "share": 0.34
  },
  {
   "id": "Max|Wartortle|Scald",
@@ -5749,15 +6157,15 @@
   "pokemon": "Wartortle",
   "move": "Scald",
   "uses": 12,
-  "share": 0.267
+  "share": 0.255
  },
  {
   "id": "Max|Wartortle|Fake Out",
   "player": "Max",
   "pokemon": "Wartortle",
   "move": "Fake Out",
-  "uses": 6,
-  "share": 0.133
+  "uses": 7,
+  "share": 0.149
  },
  {
   "id": "Max|Wartortle|Protect",
@@ -5765,7 +6173,7 @@
   "pokemon": "Wartortle",
   "move": "Protect",
   "uses": 4,
-  "share": 0.089
+  "share": 0.085
  },
  {
   "id": "Max|Wartortle|Toxic",
@@ -5773,7 +6181,7 @@
   "pokemon": "Wartortle",
   "move": "Toxic",
   "uses": 4,
-  "share": 0.089
+  "share": 0.085
  },
  {
   "id": "Max|Wartortle|Iron Defense",
@@ -5781,6 +6189,14 @@
   "pokemon": "Wartortle",
   "move": "Iron Defense",
   "uses": 3,
-  "share": 0.067
+  "share": 0.064
+ },
+ {
+  "id": "Max|Wartortle|Haze",
+  "player": "Max",
+  "pokemon": "Wartortle",
+  "move": "Haze",
+  "uses": 1,
+  "share": 0.021
  }
 ]

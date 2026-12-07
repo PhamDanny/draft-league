@@ -1,7 +1,7 @@
 [
  {
   "move": "Protect",
-  "uses": 507,
+  "uses": 509,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
@@ -25,9 +25,9 @@
  },
  {
   "move": "Fake Out",
-  "uses": 122,
+  "uses": 123,
   "kos": 6,
-  "damage": 10.03,
+  "damage": 10.08,
   "damage_per_use": 0.08,
   "kos_per_10_uses": 0.49
  },
@@ -41,15 +41,15 @@
  },
  {
   "move": "Thunderbolt",
-  "uses": 101,
+  "uses": 102,
   "kos": 40,
   "damage": 43.3,
-  "damage_per_use": 0.43,
-  "kos_per_10_uses": 3.96
+  "damage_per_use": 0.42,
+  "kos_per_10_uses": 3.92
  },
  {
   "move": "Toxic",
-  "uses": 90,
+  "uses": 91,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
@@ -73,11 +73,19 @@
  },
  {
   "move": "Rock Slide",
-  "uses": 80,
+  "uses": 85,
   "kos": 28,
-  "damage": 30.55,
-  "damage_per_use": 0.38,
-  "kos_per_10_uses": 3.5
+  "damage": 31.26,
+  "damage_per_use": 0.37,
+  "kos_per_10_uses": 3.29
+ },
+ {
+  "move": "Heat Wave",
+  "uses": 77,
+  "kos": 32,
+  "damage": 36.41,
+  "damage_per_use": 0.47,
+  "kos_per_10_uses": 4.16
  },
  {
   "move": "Taunt",
@@ -86,14 +94,6 @@
   "damage": 0.0,
   "damage_per_use": null,
   "kos_per_10_uses": null
- },
- {
-  "move": "Heat Wave",
-  "uses": 76,
-  "kos": 31,
-  "damage": 35.97,
-  "damage_per_use": 0.47,
-  "kos_per_10_uses": 4.08
  },
  {
   "move": "Trick Room",
@@ -112,20 +112,20 @@
   "kos_per_10_uses": 4.66
  },
  {
+  "move": "Helping Hand",
+  "uses": 61,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
   "move": "Close Combat",
   "uses": 60,
   "kos": 26,
   "damage": 29.6,
   "damage_per_use": 0.49,
   "kos_per_10_uses": 4.33
- },
- {
-  "move": "Helping Hand",
-  "uses": 55,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
  },
  {
   "move": "Tailwind",
@@ -160,6 +160,14 @@
   "kos_per_10_uses": 1.4
  },
  {
+  "move": "Calm Mind",
+  "uses": 49,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
   "move": "Earth Power",
   "uses": 49,
   "kos": 17,
@@ -176,8 +184,8 @@
   "kos_per_10_uses": 2.04
  },
  {
-  "move": "Calm Mind",
-  "uses": 47,
+  "move": "Will-O-Wisp",
+  "uses": 49,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
@@ -192,12 +200,12 @@
   "kos_per_10_uses": 2.34
  },
  {
-  "move": "Will-O-Wisp",
-  "uses": 47,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
+  "move": "Drain Punch",
+  "uses": 42,
+  "kos": 7,
+  "damage": 11.96,
+  "damage_per_use": 0.28,
+  "kos_per_10_uses": 1.67
  },
  {
   "move": "Flamethrower",
@@ -240,14 +248,6 @@
   "kos_per_10_uses": 1.28
  },
  {
-  "move": "Drain Punch",
-  "uses": 38,
-  "kos": 7,
-  "damage": 11.07,
-  "damage_per_use": 0.29,
-  "kos_per_10_uses": 1.84
- },
- {
   "move": "Recover",
   "uses": 38,
   "kos": 0,
@@ -262,6 +262,14 @@
   "damage": 13.28,
   "damage_per_use": 0.36,
   "kos_per_10_uses": 2.43
+ },
+ {
+  "move": "Leech Seed",
+  "uses": 37,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
  },
  {
   "move": "Stealth Rock",
@@ -280,8 +288,8 @@
   "kos_per_10_uses": null
  },
  {
-  "move": "Leech Seed",
-  "uses": 33,
+  "move": "Substitute",
+  "uses": 34,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
@@ -296,20 +304,28 @@
   "kos_per_10_uses": 0.62
  },
  {
-  "move": "Substitute",
-  "uses": 32,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
- },
- {
   "move": "U-turn",
   "uses": 30,
   "kos": 3,
   "damage": 9.66,
   "damage_per_use": 0.32,
   "kos_per_10_uses": 1.0
+ },
+ {
+  "move": "Knock Off",
+  "uses": 29,
+  "kos": 1,
+  "damage": 1.21,
+  "damage_per_use": 0.04,
+  "kos_per_10_uses": 0.34
+ },
+ {
+  "move": "Return",
+  "uses": 29,
+  "kos": 10,
+  "damage": 10.37,
+  "damage_per_use": 0.36,
+  "kos_per_10_uses": 3.45
  },
  {
   "move": "Hurricane",
@@ -334,22 +350,6 @@
   "damage": 0.0,
   "damage_per_use": null,
   "kos_per_10_uses": null
- },
- {
-  "move": "Knock Off",
-  "uses": 27,
-  "kos": 1,
-  "damage": 1.1,
-  "damage_per_use": 0.04,
-  "kos_per_10_uses": 0.37
- },
- {
-  "move": "Return",
-  "uses": 27,
-  "kos": 9,
-  "damage": 8.95,
-  "damage_per_use": 0.33,
-  "kos_per_10_uses": 3.33
  },
  {
   "move": "Night Shade",
@@ -432,12 +432,28 @@
   "kos_per_10_uses": null
  },
  {
+  "move": "Shadow Ball",
+  "uses": 20,
+  "kos": 5,
+  "damage": 5.83,
+  "damage_per_use": 0.29,
+  "kos_per_10_uses": 2.5
+ },
+ {
   "move": "Weather Ball",
   "uses": 20,
   "kos": 10,
   "damage": 9.97,
   "damage_per_use": 0.5,
   "kos_per_10_uses": 5.0
+ },
+ {
+  "move": "Ancient Power",
+  "uses": 19,
+  "kos": 4,
+  "damage": 4.54,
+  "damage_per_use": 0.24,
+  "kos_per_10_uses": 2.11
  },
  {
   "move": "Power Whip",
@@ -454,14 +470,6 @@
   "damage": 7.57,
   "damage_per_use": 0.4,
   "kos_per_10_uses": 3.68
- },
- {
-  "move": "Ancient Power",
-  "uses": 18,
-  "kos": 4,
-  "damage": 4.41,
-  "damage_per_use": 0.24,
-  "kos_per_10_uses": 2.22
  },
  {
   "move": "Dark Pulse",
@@ -488,6 +496,14 @@
   "kos_per_10_uses": 0.56
  },
  {
+  "move": "Rest",
+  "uses": 18,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
   "move": "Wide Guard",
   "uses": 18,
   "kos": 0,
@@ -512,20 +528,20 @@
   "kos_per_10_uses": 2.35
  },
  {
+  "move": "Iron Head",
+  "uses": 17,
+  "kos": 4,
+  "damage": 6.41,
+  "damage_per_use": 0.38,
+  "kos_per_10_uses": 2.35
+ },
+ {
   "move": "Leaf Blade",
   "uses": 17,
   "kos": 4,
   "damage": 7.08,
   "damage_per_use": 0.42,
   "kos_per_10_uses": 2.35
- },
- {
-  "move": "Rest",
-  "uses": 17,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
  },
  {
   "move": "Thunder",
@@ -544,14 +560,6 @@
   "kos_per_10_uses": 0.62
  },
  {
-  "move": "Iron Head",
-  "uses": 16,
-  "kos": 3,
-  "damage": 5.66,
-  "damage_per_use": 0.35,
-  "kos_per_10_uses": 1.88
- },
- {
   "move": "Meteor Mash",
   "uses": 16,
   "kos": 3,
@@ -566,6 +574,14 @@
   "damage": 4.97,
   "damage_per_use": 0.31,
   "kos_per_10_uses": 1.25
+ },
+ {
+  "move": "Explosion",
+  "uses": 15,
+  "kos": 7,
+  "damage": 12.87,
+  "damage_per_use": 0.86,
+  "kos_per_10_uses": 4.67
  },
  {
   "move": "Megahorn",
@@ -590,14 +606,6 @@
   "damage": 4.75,
   "damage_per_use": 0.32,
   "kos_per_10_uses": 3.33
- },
- {
-  "move": "Explosion",
-  "uses": 14,
-  "kos": 6,
-  "damage": 11.42,
-  "damage_per_use": 0.82,
-  "kos_per_10_uses": 4.29
  },
  {
   "move": "Heal Bell",
@@ -664,6 +672,14 @@
   "kos_per_10_uses": 4.29
  },
  {
+  "move": "Beat Up",
+  "uses": 13,
+  "kos": 1,
+  "damage": 3.4,
+  "damage_per_use": 0.26,
+  "kos_per_10_uses": 0.77
+ },
+ {
   "move": "Extreme Speed",
   "uses": 13,
   "kos": 2,
@@ -704,14 +720,6 @@
   "kos_per_10_uses": 0.83
  },
  {
-  "move": "Shadow Ball",
-  "uses": 12,
-  "kos": 3,
-  "damage": 3.7,
-  "damage_per_use": 0.31,
-  "kos_per_10_uses": 2.5
- },
- {
   "move": "Swords Dance",
   "uses": 12,
   "kos": 0,
@@ -728,6 +736,14 @@
   "kos_per_10_uses": 0.0
  },
  {
+  "move": "Metronome",
+  "uses": 11,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
   "move": "Outrage",
   "uses": 11,
   "kos": 6,
@@ -736,12 +752,12 @@
   "kos_per_10_uses": 5.45
  },
  {
-  "move": "Beat Up",
+  "move": "Air Cutter",
   "uses": 10,
-  "kos": 1,
-  "damage": 2.49,
-  "damage_per_use": 0.25,
-  "kos_per_10_uses": 1.0
+  "kos": 3,
+  "damage": 5.02,
+  "damage_per_use": 0.5,
+  "kos_per_10_uses": 3.0
  },
  {
   "move": "Disable",
@@ -760,6 +776,14 @@
   "kos_per_10_uses": 2.0
  },
  {
+  "move": "Roost",
+  "uses": 10,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
   "move": "Spore",
   "uses": 10,
   "kos": 0,
@@ -776,20 +800,20 @@
   "kos_per_10_uses": 6.67
  },
  {
+  "move": "Focus Blast",
+  "uses": 9,
+  "kos": 4,
+  "damage": 3.54,
+  "damage_per_use": 0.39,
+  "kos_per_10_uses": 4.44
+ },
+ {
   "move": "Leaf Storm",
   "uses": 9,
   "kos": 3,
   "damage": 3.38,
   "damage_per_use": 0.38,
   "kos_per_10_uses": 3.33
- },
- {
-  "move": "Roost",
-  "uses": 9,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
  },
  {
   "move": "Sleep Talk",
@@ -800,14 +824,6 @@
   "kos_per_10_uses": null
  },
  {
-  "move": "Air Cutter",
-  "uses": 8,
-  "kos": 1,
-  "damage": 4.0,
-  "damage_per_use": 0.5,
-  "kos_per_10_uses": 1.25
- },
- {
   "move": "Final Gambit",
   "uses": 8,
   "kos": 6,
@@ -816,12 +832,12 @@
   "kos_per_10_uses": 7.5
  },
  {
-  "move": "Focus Blast",
+  "move": "Round",
   "uses": 8,
-  "kos": 4,
-  "damage": 3.54,
-  "damage_per_use": 0.44,
-  "kos_per_10_uses": 5.0
+  "kos": 1,
+  "damage": 1.52,
+  "damage_per_use": 0.19,
+  "kos_per_10_uses": 1.25
  },
  {
   "move": "Aura Sphere",
@@ -872,6 +888,22 @@
   "kos_per_10_uses": 4.29
  },
  {
+  "move": "Whirlpool",
+  "uses": 7,
+  "kos": 0,
+  "damage": 0.39,
+  "damage_per_use": 0.06,
+  "kos_per_10_uses": 0.0
+ },
+ {
+  "move": "Amnesia",
+  "uses": 6,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
   "move": "Seed Flare",
   "uses": 6,
   "kos": 2,
@@ -888,16 +920,24 @@
   "kos_per_10_uses": 1.67
  },
  {
-  "move": "Whirlpool",
-  "uses": 6,
-  "kos": 0,
-  "damage": 0.25,
-  "damage_per_use": 0.04,
-  "kos_per_10_uses": 0.0
- },
- {
   "move": "Yawn",
   "uses": 6,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "Bug Buzz",
+  "uses": 5,
+  "kos": 2,
+  "damage": 2.68,
+  "damage_per_use": 0.54,
+  "kos_per_10_uses": 4.0
+ },
+ {
+  "move": "Curse",
+  "uses": 5,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
@@ -936,14 +976,6 @@
   "kos_per_10_uses": 4.0
  },
  {
-  "move": "Amnesia",
-  "uses": 4,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
- },
- {
   "move": "Bug Bite",
   "uses": 4,
   "kos": 3,
@@ -952,12 +984,12 @@
   "kos_per_10_uses": 7.5
  },
  {
-  "move": "Bug Buzz",
+  "move": "Clear Smog",
   "uses": 4,
-  "kos": 2,
-  "damage": 2.48,
-  "damage_per_use": 0.62,
-  "kos_per_10_uses": 5.0
+  "kos": 0,
+  "damage": 0.24,
+  "damage_per_use": 0.06,
+  "kos_per_10_uses": 0.0
  },
  {
   "move": "Fire Punch",
@@ -976,12 +1008,36 @@
   "kos_per_10_uses": 2.5
  },
  {
+  "move": "Haze",
+  "uses": 4,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "Icicle Crash",
+  "uses": 4,
+  "kos": 1,
+  "damage": 1.64,
+  "damage_per_use": 0.41,
+  "kos_per_10_uses": 2.5
+ },
+ {
   "move": "Iron Defense",
   "uses": 4,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
   "kos_per_10_uses": null
+ },
+ {
+  "move": "Night Slash",
+  "uses": 4,
+  "kos": 1,
+  "damage": 2.21,
+  "damage_per_use": 0.55,
+  "kos_per_10_uses": 2.5
  },
  {
   "move": "Psych Up",
@@ -1008,6 +1064,14 @@
   "kos_per_10_uses": 0.0
  },
  {
+  "move": "Struggle Bug",
+  "uses": 4,
+  "kos": 1,
+  "damage": 0.61,
+  "damage_per_use": 0.15,
+  "kos_per_10_uses": 2.5
+ },
+ {
   "move": "Surf",
   "uses": 4,
   "kos": 2,
@@ -1032,12 +1096,12 @@
   "kos_per_10_uses": 0.0
  },
  {
-  "move": "Clear Smog",
+  "move": "Blizzard",
   "uses": 3,
-  "kos": 0,
-  "damage": 0.17,
-  "damage_per_use": 0.06,
-  "kos_per_10_uses": 0.0
+  "kos": 2,
+  "damage": 1.63,
+  "damage_per_use": 0.54,
+  "kos_per_10_uses": 6.67
  },
  {
   "move": "Coil",
@@ -1054,14 +1118,6 @@
   "damage": 0.79,
   "damage_per_use": 0.26,
   "kos_per_10_uses": 0.0
- },
- {
-  "move": "Curse",
-  "uses": 3,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
  },
  {
   "move": "Discharge",
@@ -1088,14 +1144,6 @@
   "kos_per_10_uses": 6.67
  },
  {
-  "move": "Haze",
-  "uses": 3,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
- },
- {
   "move": "Hone Claws",
   "uses": 3,
   "kos": 0,
@@ -1104,12 +1152,20 @@
   "kos_per_10_uses": null
  },
  {
-  "move": "Icicle Crash",
+  "move": "Hyper Beam",
   "uses": 3,
   "kos": 1,
-  "damage": 1.53,
-  "damage_per_use": 0.51,
+  "damage": 0.39,
+  "damage_per_use": 0.13,
   "kos_per_10_uses": 3.33
+ },
+ {
+  "move": "Hypnosis",
+  "uses": 3,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
  },
  {
   "move": "Quick Guard",
@@ -1136,8 +1192,40 @@
   "kos_per_10_uses": 0.0
  },
  {
+  "move": "Sleep Powder",
+  "uses": 3,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "Switcheroo",
+  "uses": 3,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
   "move": "Trick",
   "uses": 3,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "Belly Drum",
+  "uses": 2,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "Defense Curl",
+  "uses": 2,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
@@ -1176,12 +1264,28 @@
   "kos_per_10_uses": 0.0
  },
  {
+  "move": "Hex",
+  "uses": 2,
+  "kos": 0,
+  "damage": 0.58,
+  "damage_per_use": 0.29,
+  "kos_per_10_uses": 0.0
+ },
+ {
   "move": "Muddy Water",
   "uses": 2,
   "kos": 1,
   "damage": 0.55,
   "damage_per_use": 0.28,
   "kos_per_10_uses": 5.0
+ },
+ {
+  "move": "Rollout",
+  "uses": 2,
+  "kos": 0,
+  "damage": 0.99,
+  "damage_per_use": 0.49,
+  "kos_per_10_uses": 0.0
  },
  {
   "move": "Safeguard",
@@ -1193,14 +1297,6 @@
  },
  {
   "move": "Slack Off",
-  "uses": 2,
-  "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
- },
- {
-  "move": "Sleep Powder",
   "uses": 2,
   "kos": 0,
   "damage": 0.0,
@@ -1240,7 +1336,15 @@
   "kos_per_10_uses": 10.0
  },
  {
-  "move": "Belly Drum",
+  "move": "Bite",
+  "uses": 1,
+  "kos": 0,
+  "damage": 0.05,
+  "damage_per_use": 0.05,
+  "kos_per_10_uses": 0.0
+ },
+ {
+  "move": "Blaze Kick",
   "uses": 1,
   "kos": 0,
   "damage": 0.0,
@@ -1248,7 +1352,7 @@
   "kos_per_10_uses": null
  },
  {
-  "move": "Blaze Kick",
+  "move": "Block",
   "uses": 1,
   "kos": 0,
   "damage": 0.0,
@@ -1264,12 +1368,20 @@
   "kos_per_10_uses": null
  },
  {
-  "move": "Defense Curl",
+  "move": "Confusion",
+  "uses": 1,
+  "kos": 1,
+  "damage": 0.38,
+  "damage_per_use": 0.38,
+  "kos_per_10_uses": 10.0
+ },
+ {
+  "move": "Double Hit",
   "uses": 1,
   "kos": 0,
-  "damage": 0.0,
-  "damage_per_use": null,
-  "kos_per_10_uses": null
+  "damage": 0.08,
+  "damage_per_use": 0.08,
+  "kos_per_10_uses": 0.0
  },
  {
   "move": "Dragon Dance",
@@ -1280,12 +1392,52 @@
   "kos_per_10_uses": null
  },
  {
+  "move": "Dream Eater",
+  "uses": 1,
+  "kos": 0,
+  "damage": 0.7,
+  "damage_per_use": 0.7,
+  "kos_per_10_uses": 0.0
+ },
+ {
+  "move": "Electroweb",
+  "uses": 1,
+  "kos": 0,
+  "damage": 0.06,
+  "damage_per_use": 0.06,
+  "kos_per_10_uses": 0.0
+ },
+ {
+  "move": "Fissure",
+  "uses": 1,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "Fling",
+  "uses": 1,
+  "kos": 1,
+  "damage": 1.0,
+  "damage_per_use": 1.0,
+  "kos_per_10_uses": 10.0
+ },
+ {
   "move": "Focus Energy",
   "uses": 1,
   "kos": 0,
   "damage": 0.0,
   "damage_per_use": null,
   "kos_per_10_uses": null
+ },
+ {
+  "move": "Force Palm",
+  "uses": 1,
+  "kos": 1,
+  "damage": 0.27,
+  "damage_per_use": 0.27,
+  "kos_per_10_uses": 10.0
  },
  {
   "move": "Gravity",
@@ -1312,12 +1464,20 @@
   "kos_per_10_uses": null
  },
  {
-  "move": "Night Slash",
+  "move": "Lava Plume",
   "uses": 1,
-  "kos": 1,
-  "damage": 0.56,
-  "damage_per_use": 0.56,
-  "kos_per_10_uses": 10.0
+  "kos": 0,
+  "damage": 0.57,
+  "damage_per_use": 0.57,
+  "kos_per_10_uses": 0.0
+ },
+ {
+  "move": "Magnet Rise",
+  "uses": 1,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
  },
  {
   "move": "Rock Wrecker",
@@ -1326,5 +1486,37 @@
   "damage": 0.8,
   "damage_per_use": 0.8,
   "kos_per_10_uses": 10.0
+ },
+ {
+  "move": "Sandstorm",
+  "uses": 1,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "Shift Gear",
+  "uses": 1,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "Skill Swap",
+  "uses": 1,
+  "kos": 0,
+  "damage": 0.0,
+  "damage_per_use": null,
+  "kos_per_10_uses": null
+ },
+ {
+  "move": "Vacuum Wave",
+  "uses": 1,
+  "kos": 0,
+  "damage": 0.1,
+  "damage_per_use": 0.1,
+  "kos_per_10_uses": 0.0
  }
 ]

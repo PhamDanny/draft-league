@@ -108,6 +108,24 @@
   "crits_against_exp": 11.3
  },
  {
+  "player": "Dzzy",
+  "score": -0.29,
+  "verdict": "About average",
+  "net": -2.27,
+  "events": 701,
+  "crit_net": -0.12,
+  "acc_net": 2.5,
+  "status_net": -3.4,
+  "flinch_net": 0.6,
+  "lost_net": -2.95,
+  "minor_net": 1.1,
+  "driver": "mostly burns, freezes and paralysis (-3.4)",
+  "crits_for": 15,
+  "crits_for_exp": 13.9,
+  "crits_against": 16,
+  "crits_against_exp": 14.8
+ },
+ {
   "player": "Dennis",
   "score": -0.54,
   "verdict": "About average",
@@ -124,24 +142,6 @@
   "crits_for_exp": 12.2,
   "crits_against": 12,
   "crits_against_exp": 11.8
- },
- {
-  "player": "Dzzy",
-  "score": -0.93,
-  "verdict": "About average",
-  "net": -6.71,
-  "events": 605,
-  "crit_net": -1.81,
-  "acc_net": 0.85,
-  "status_net": -3.1,
-  "flinch_net": 0.6,
-  "lost_net": -2.95,
-  "minor_net": -0.3,
-  "driver": "mostly burns, freezes and paralysis (-3.1)",
-  "crits_for": 12,
-  "crits_for_exp": 12.2,
-  "crits_against": 14,
-  "crits_against_exp": 12.4
  },
  {
   "player": "Bo",
@@ -163,20 +163,20 @@
  },
  {
   "player": "Max",
-  "score": -1.59,
-  "verdict": "Unlucky",
-  "net": -13.04,
-  "events": 825,
-  "crit_net": -6.19,
-  "acc_net": 0.15,
-  "status_net": -6.4,
+  "score": -2.0,
+  "verdict": "Very unlucky",
+  "net": -17.48,
+  "events": 921,
+  "crit_net": -7.88,
+  "acc_net": -1.5,
+  "status_net": -6.1,
   "flinch_net": 0.2,
   "lost_net": -0.5,
-  "minor_net": -0.3,
-  "driver": "mostly burns, freezes and paralysis (-6.4)",
-  "crits_for": 12,
-  "crits_for_exp": 15.6,
-  "crits_against": 20,
-  "crits_against_exp": 17.4
+  "minor_net": -1.7,
+  "driver": "mostly crits (-7.9)",
+  "crits_for": 14,
+  "crits_for_exp": 17.9,
+  "crits_against": 23,
+  "crits_against_exp": 19.0
  }
 ]
