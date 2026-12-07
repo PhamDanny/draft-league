@@ -367,66 +367,66 @@
   "player": "Brayden",
   "event": "Crits you landed",
   "kind": "Critical hits",
-  "tries": 237,
-  "happened": 18,
-  "expected": 14.81,
-  "luck": 3.19,
-  "score": 0.86
+  "tries": 250,
+  "happened": 20,
+  "expected": 15.62,
+  "luck": 4.38,
+  "score": 1.14
  },
  {
   "id": "Brayden|crit|vic",
   "player": "Brayden",
   "event": "Crits you took",
   "kind": "Critical hits",
-  "tries": 168,
-  "happened": 7,
-  "expected": 10.69,
-  "luck": 3.69,
-  "score": 1.17
+  "tries": 202,
+  "happened": 10,
+  "expected": 12.81,
+  "luck": 2.81,
+  "score": 0.81
  },
  {
   "id": "Brayden|acc|ben",
   "player": "Brayden",
   "event": "Your moves hitting",
   "kind": "Accuracy",
-  "tries": 51,
-  "happened": 48,
-  "expected": 46.2,
-  "luck": 1.8,
-  "score": 0.87
+  "tries": 58,
+  "happened": 54,
+  "expected": 52.5,
+  "luck": 1.5,
+  "score": 0.67
  },
  {
   "id": "Brayden|acc|vic",
   "player": "Brayden",
   "event": "Opponent moves hitting you",
   "kind": "Accuracy",
-  "tries": 55,
-  "happened": 44,
-  "expected": 47.05,
-  "luck": 3.05,
-  "score": 1.19
+  "tries": 57,
+  "happened": 46,
+  "expected": 48.35,
+  "luck": 2.35,
+  "score": 0.89
  },
  {
   "id": "Brayden|brn|ben",
   "player": "Brayden",
   "event": "Burns you inflicted",
   "kind": "Burns",
-  "tries": 17,
+  "tries": 18,
   "happened": 3,
-  "expected": 4.1,
-  "luck": -1.1,
-  "score": -0.64
+  "expected": 4.4,
+  "luck": -1.4,
+  "score": -0.79
  },
  {
   "id": "Brayden|brn|vic",
   "player": "Brayden",
   "event": "Burns you took",
   "kind": "Burns",
-  "tries": 6,
-  "happened": 1,
-  "expected": 1.0,
-  "luck": -0.0,
-  "score": -0.0
+  "tries": 9,
+  "happened": 2,
+  "expected": 1.9,
+  "luck": -0.1,
+  "score": -0.08
  },
  {
   "id": "Brayden|frz|ben",
@@ -444,11 +444,11 @@
   "player": "Brayden",
   "event": "Freezes you took",
   "kind": "Freezes",
-  "tries": 28,
-  "happened": 2,
-  "expected": 2.8,
-  "luck": 0.8,
-  "score": 0.5
+  "tries": 31,
+  "happened": 3,
+  "expected": 3.1,
+  "luck": 0.1,
+  "score": 0.06
  },
  {
   "id": "Brayden|par|ben",
@@ -466,11 +466,11 @@
   "player": "Brayden",
   "event": "Paralysis you took",
   "kind": "Paralysis",
-  "tries": 3,
+  "tries": 4,
   "happened": 0,
-  "expected": 0.3,
-  "luck": 0.3,
-  "score": 0.58
+  "expected": 0.4,
+  "luck": 0.4,
+  "score": 0.67
  },
  {
   "id": "Brayden|flinch|ben",
@@ -517,15 +517,48 @@
   "score": 0.29
  },
  {
+  "id": "Brayden|conf|vic",
+  "player": "Brayden",
+  "event": "Confusion you took",
+  "kind": "Confusion",
+  "tries": 2,
+  "happened": 1,
+  "expected": 0.6,
+  "luck": -0.4,
+  "score": -0.62
+ },
+ {
+  "id": "Brayden|fpar|ben",
+  "player": "Brayden",
+  "event": "Opponent fully paralyzed",
+  "kind": "Full paralysis",
+  "tries": 6,
+  "happened": 1,
+  "expected": 1.5,
+  "luck": -0.5,
+  "score": -0.47
+ },
+ {
+  "id": "Brayden|cself|vic",
+  "player": "Brayden",
+  "event": "You hit yourself in confusion",
+  "kind": "Confusion self-hits",
+  "tries": 2,
+  "happened": 1,
+  "expected": 1.0,
+  "luck": 0.0,
+  "score": 0.0
+ },
+ {
   "id": "Brayden|thaw|ben",
   "player": "Brayden",
   "event": "Your Pokémon thawing out",
   "kind": "Thawing",
-  "tries": 2,
-  "happened": 2,
-  "expected": 0.4,
-  "luck": 1.6,
-  "score": 2.83
+  "tries": 3,
+  "happened": 3,
+  "expected": 0.6,
+  "luck": 2.4,
+  "score": 3.46
  },
  {
   "id": "Brayden|thaw|vic",
@@ -917,77 +950,77 @@
   "player": "David Kim",
   "event": "Crits you landed",
   "kind": "Critical hits",
-  "tries": 255,
-  "happened": 14,
-  "expected": 16.31,
-  "luck": -2.31,
-  "score": -0.59
+  "tries": 289,
+  "happened": 17,
+  "expected": 18.44,
+  "luck": -1.44,
+  "score": -0.35
  },
  {
   "id": "David Kim|crit|vic",
   "player": "David Kim",
   "event": "Crits you took",
   "kind": "Critical hits",
-  "tries": 248,
-  "happened": 10,
-  "expected": 15.56,
-  "luck": 5.56,
-  "score": 1.46
+  "tries": 261,
+  "happened": 12,
+  "expected": 16.38,
+  "luck": 4.38,
+  "score": 1.12
  },
  {
   "id": "David Kim|acc|ben",
   "player": "David Kim",
   "event": "Your moves hitting",
   "kind": "Accuracy",
-  "tries": 108,
-  "happened": 93,
-  "expected": 97.0,
-  "luck": -4.0,
-  "score": -1.28
+  "tries": 110,
+  "happened": 95,
+  "expected": 98.3,
+  "luck": -3.3,
+  "score": -1.04
  },
  {
   "id": "David Kim|acc|vic",
   "player": "David Kim",
   "event": "Opponent moves hitting you",
   "kind": "Accuracy",
-  "tries": 61,
-  "happened": 54,
-  "expected": 53.8,
-  "luck": -0.2,
-  "score": -0.08
+  "tries": 68,
+  "happened": 60,
+  "expected": 60.1,
+  "luck": 0.1,
+  "score": 0.04
  },
  {
   "id": "David Kim|brn|ben",
   "player": "David Kim",
   "event": "Burns you inflicted",
   "kind": "Burns",
-  "tries": 14,
-  "happened": 6,
-  "expected": 4.2,
-  "luck": 1.8,
-  "score": 1.05
+  "tries": 17,
+  "happened": 7,
+  "expected": 5.1,
+  "luck": 1.9,
+  "score": 1.01
  },
  {
   "id": "David Kim|brn|vic",
   "player": "David Kim",
   "event": "Burns you took",
   "kind": "Burns",
-  "tries": 16,
+  "tries": 17,
   "happened": 1,
-  "expected": 2.0,
-  "luck": 1.0,
-  "score": 0.77
+  "expected": 2.3,
+  "luck": 1.3,
+  "score": 0.95
  },
  {
   "id": "David Kim|frz|ben",
   "player": "David Kim",
   "event": "Freezes you inflicted",
   "kind": "Freezes",
-  "tries": 3,
-  "happened": 0,
-  "expected": 0.3,
-  "luck": -0.3,
-  "score": -0.58
+  "tries": 6,
+  "happened": 1,
+  "expected": 0.6,
+  "luck": 0.4,
+  "score": 0.54
  },
  {
   "id": "David Kim|frz|vic",
@@ -1005,11 +1038,11 @@
   "player": "David Kim",
   "event": "Paralysis you inflicted",
   "kind": "Paralysis",
-  "tries": 4,
+  "tries": 5,
   "happened": 2,
-  "expected": 0.8,
-  "luck": 1.2,
-  "score": 1.55
+  "expected": 0.9,
+  "luck": 1.1,
+  "score": 1.32
  },
  {
   "id": "David Kim|par|vic",
@@ -1071,11 +1104,11 @@
   "player": "David Kim",
   "event": "Confusion you caused",
   "kind": "Confusion",
-  "tries": 7,
-  "happened": 2,
-  "expected": 2.1,
-  "luck": -0.1,
-  "score": -0.08
+  "tries": 9,
+  "happened": 3,
+  "expected": 2.7,
+  "luck": 0.3,
+  "score": 0.22
  },
  {
   "id": "David Kim|fpar|ben",
@@ -1093,22 +1126,33 @@
   "player": "David Kim",
   "event": "You fully paralyzed",
   "kind": "Full paralysis",
-  "tries": 61,
-  "happened": 14,
-  "expected": 15.25,
-  "luck": 1.25,
-  "score": 0.37
+  "tries": 67,
+  "happened": 15,
+  "expected": 16.75,
+  "luck": 1.75,
+  "score": 0.49
  },
  {
   "id": "David Kim|cself|ben",
   "player": "David Kim",
   "event": "Opponent hit itself in confusion",
   "kind": "Confusion self-hits",
-  "tries": 2,
-  "happened": 1,
-  "expected": 1.0,
+  "tries": 4,
+  "happened": 2,
+  "expected": 2.0,
   "luck": 0.0,
   "score": 0.0
+ },
+ {
+  "id": "David Kim|thaw|vic",
+  "player": "David Kim",
+  "event": "Opponent's Pokémon thawing out",
+  "kind": "Thawing",
+  "tries": 1,
+  "happened": 1,
+  "expected": 0.2,
+  "luck": -0.8,
+  "score": -2.0
  },
  {
   "id": "Dennis|crit|ben",

@@ -805,7 +805,7 @@
   "pokemon": "Celebi",
   "move": "Hidden Power",
   "uses": 13,
-  "share": 0.394
+  "share": 0.371
  },
  {
   "id": "Brayden|Celebi|Calm Mind",
@@ -813,7 +813,7 @@
   "pokemon": "Celebi",
   "move": "Calm Mind",
   "uses": 8,
-  "share": 0.242
+  "share": 0.229
  },
  {
   "id": "Brayden|Celebi|Psychic",
@@ -821,7 +821,7 @@
   "pokemon": "Celebi",
   "move": "Psychic",
   "uses": 6,
-  "share": 0.182
+  "share": 0.171
  },
  {
   "id": "Brayden|Celebi|Rest",
@@ -829,15 +829,15 @@
   "pokemon": "Celebi",
   "move": "Rest",
   "uses": 5,
-  "share": 0.152
+  "share": 0.143
  },
  {
   "id": "Brayden|Celebi|Leaf Storm",
   "player": "Brayden",
   "pokemon": "Celebi",
   "move": "Leaf Storm",
-  "uses": 1,
-  "share": 0.03
+  "uses": 3,
+  "share": 0.086
  },
  {
   "id": "Brayden|Entei|Flamethrower",
@@ -845,7 +845,7 @@
   "pokemon": "Entei",
   "move": "Flamethrower",
   "uses": 5,
-  "share": 0.455
+  "share": 0.385
  },
  {
   "id": "Brayden|Entei|Calm Mind",
@@ -853,7 +853,7 @@
   "pokemon": "Entei",
   "move": "Calm Mind",
   "uses": 3,
-  "share": 0.273
+  "share": 0.231
  },
  {
   "id": "Brayden|Entei|Substitute",
@@ -861,7 +861,15 @@
   "pokemon": "Entei",
   "move": "Substitute",
   "uses": 3,
-  "share": 0.273
+  "share": 0.231
+ },
+ {
+  "id": "Brayden|Entei|Protect",
+  "player": "Brayden",
+  "pokemon": "Entei",
+  "move": "Protect",
+  "uses": 2,
+  "share": 0.154
  },
  {
   "id": "Brayden|Excadrill|Protect",
@@ -896,20 +904,36 @@
   "share": 0.167
  },
  {
+  "id": "Brayden|Gligar|Earthquake",
+  "player": "Brayden",
+  "pokemon": "Gligar",
+  "move": "Earthquake",
+  "uses": 3,
+  "share": 0.6
+ },
+ {
+  "id": "Brayden|Gligar|Taunt",
+  "player": "Brayden",
+  "pokemon": "Gligar",
+  "move": "Taunt",
+  "uses": 2,
+  "share": 0.4
+ },
+ {
   "id": "Brayden|Hippowdon|Crunch",
   "player": "Brayden",
   "pokemon": "Hippowdon",
   "move": "Crunch",
   "uses": 26,
-  "share": 0.464
+  "share": 0.433
  },
  {
   "id": "Brayden|Hippowdon|Earthquake",
   "player": "Brayden",
   "pokemon": "Hippowdon",
   "move": "Earthquake",
-  "uses": 12,
-  "share": 0.214
+  "uses": 13,
+  "share": 0.217
  },
  {
   "id": "Brayden|Hippowdon|Ice Fang",
@@ -917,15 +941,23 @@
   "pokemon": "Hippowdon",
   "move": "Ice Fang",
   "uses": 10,
-  "share": 0.179
+  "share": 0.167
  },
  {
   "id": "Brayden|Hippowdon|Protect",
   "player": "Brayden",
   "pokemon": "Hippowdon",
   "move": "Protect",
-  "uses": 7,
-  "share": 0.125
+  "uses": 8,
+  "share": 0.133
+ },
+ {
+  "id": "Brayden|Hippowdon|Superpower",
+  "player": "Brayden",
+  "pokemon": "Hippowdon",
+  "move": "Superpower",
+  "uses": 2,
+  "share": 0.033
  },
  {
   "id": "Brayden|Hippowdon|Slack Off",
@@ -933,7 +965,7 @@
   "pokemon": "Hippowdon",
   "move": "Slack Off",
   "uses": 1,
-  "share": 0.018
+  "share": 0.017
  },
  {
   "id": "Brayden|Honchkrow|Sucker Punch",
@@ -1028,8 +1060,24 @@
   "player": "Brayden",
   "pokemon": "Milotic",
   "move": "Scald",
-  "uses": 18,
-  "share": 0.34
+  "uses": 21,
+  "share": 0.288
+ },
+ {
+  "id": "Brayden|Milotic|Recover",
+  "player": "Brayden",
+  "pokemon": "Milotic",
+  "move": "Recover",
+  "uses": 17,
+  "share": 0.233
+ },
+ {
+  "id": "Brayden|Milotic|Toxic",
+  "player": "Brayden",
+  "pokemon": "Milotic",
+  "move": "Toxic",
+  "uses": 12,
+  "share": 0.164
  },
  {
   "id": "Brayden|Milotic|Ice Beam",
@@ -1037,23 +1085,15 @@
   "pokemon": "Milotic",
   "move": "Ice Beam",
   "uses": 11,
-  "share": 0.208
+  "share": 0.151
  },
  {
-  "id": "Brayden|Milotic|Recover",
+  "id": "Brayden|Milotic|Protect",
   "player": "Brayden",
   "pokemon": "Milotic",
-  "move": "Recover",
-  "uses": 9,
-  "share": 0.17
- },
- {
-  "id": "Brayden|Milotic|Toxic",
-  "player": "Brayden",
-  "pokemon": "Milotic",
-  "move": "Toxic",
-  "uses": 7,
-  "share": 0.132
+  "move": "Protect",
+  "uses": 5,
+  "share": 0.068
  },
  {
   "id": "Brayden|Milotic|Magic Coat",
@@ -1061,7 +1101,7 @@
   "pokemon": "Milotic",
   "move": "Magic Coat",
   "uses": 3,
-  "share": 0.057
+  "share": 0.041
  },
  {
   "id": "Brayden|Milotic|Whirlpool",
@@ -1069,7 +1109,7 @@
   "pokemon": "Milotic",
   "move": "Whirlpool",
   "uses": 2,
-  "share": 0.038
+  "share": 0.027
  },
  {
   "id": "Brayden|Milotic|Haze",
@@ -1077,15 +1117,7 @@
   "pokemon": "Milotic",
   "move": "Haze",
   "uses": 1,
-  "share": 0.019
- },
- {
-  "id": "Brayden|Milotic|Protect",
-  "player": "Brayden",
-  "pokemon": "Milotic",
-  "move": "Protect",
-  "uses": 1,
-  "share": 0.019
+  "share": 0.014
  },
  {
   "id": "Brayden|Milotic|Taunt",
@@ -1093,7 +1125,7 @@
   "pokemon": "Milotic",
   "move": "Taunt",
   "uses": 1,
-  "share": 0.019
+  "share": 0.014
  },
  {
   "id": "Brayden|Salamence|Draco Meteor",
@@ -1101,7 +1133,7 @@
   "pokemon": "Salamence",
   "move": "Draco Meteor",
   "uses": 5,
-  "share": 0.417
+  "share": 0.385
  },
  {
   "id": "Brayden|Salamence|Flamethrower",
@@ -1109,7 +1141,7 @@
   "pokemon": "Salamence",
   "move": "Flamethrower",
   "uses": 2,
-  "share": 0.167
+  "share": 0.154
  },
  {
   "id": "Brayden|Salamence|Earthquake",
@@ -1117,7 +1149,7 @@
   "pokemon": "Salamence",
   "move": "Earthquake",
   "uses": 1,
-  "share": 0.083
+  "share": 0.077
  },
  {
   "id": "Brayden|Salamence|Heat Wave",
@@ -1125,7 +1157,7 @@
   "pokemon": "Salamence",
   "move": "Heat Wave",
   "uses": 1,
-  "share": 0.083
+  "share": 0.077
  },
  {
   "id": "Brayden|Salamence|Hydro Pump",
@@ -1133,7 +1165,7 @@
   "pokemon": "Salamence",
   "move": "Hydro Pump",
   "uses": 1,
-  "share": 0.083
+  "share": 0.077
  },
  {
   "id": "Brayden|Salamence|Outrage",
@@ -1141,7 +1173,7 @@
   "pokemon": "Salamence",
   "move": "Outrage",
   "uses": 1,
-  "share": 0.083
+  "share": 0.077
  },
  {
   "id": "Brayden|Salamence|Protect",
@@ -1149,7 +1181,15 @@
   "pokemon": "Salamence",
   "move": "Protect",
   "uses": 1,
-  "share": 0.083
+  "share": 0.077
+ },
+ {
+  "id": "Brayden|Salamence|Tailwind",
+  "player": "Brayden",
+  "pokemon": "Salamence",
+  "move": "Tailwind",
+  "uses": 1,
+  "share": 0.077
  },
  {
   "id": "Brayden|Thundurus-Therian|Thunderbolt",
@@ -1181,15 +1221,15 @@
   "pokemon": "Uxie",
   "move": "Psychic",
   "uses": 17,
-  "share": 0.274
+  "share": 0.262
  },
  {
   "id": "Brayden|Uxie|Protect",
   "player": "Brayden",
   "pokemon": "Uxie",
   "move": "Protect",
-  "uses": 12,
-  "share": 0.194
+  "uses": 13,
+  "share": 0.2
  },
  {
   "id": "Brayden|Uxie|Helping Hand",
@@ -1197,7 +1237,7 @@
   "pokemon": "Uxie",
   "move": "Helping Hand",
   "uses": 10,
-  "share": 0.161
+  "share": 0.154
  },
  {
   "id": "Brayden|Uxie|Heal Bell",
@@ -1205,7 +1245,7 @@
   "pokemon": "Uxie",
   "move": "Heal Bell",
   "uses": 7,
-  "share": 0.113
+  "share": 0.108
  },
  {
   "id": "Brayden|Uxie|Imprison",
@@ -1213,7 +1253,7 @@
   "pokemon": "Uxie",
   "move": "Imprison",
   "uses": 5,
-  "share": 0.081
+  "share": 0.077
  },
  {
   "id": "Brayden|Uxie|Yawn",
@@ -1221,7 +1261,7 @@
   "pokemon": "Uxie",
   "move": "Yawn",
   "uses": 5,
-  "share": 0.081
+  "share": 0.077
  },
  {
   "id": "Brayden|Uxie|Light Screen",
@@ -1229,7 +1269,7 @@
   "pokemon": "Uxie",
   "move": "Light Screen",
   "uses": 4,
-  "share": 0.065
+  "share": 0.062
  },
  {
   "id": "Brayden|Uxie|Trick Room",
@@ -1237,7 +1277,39 @@
   "pokemon": "Uxie",
   "move": "Trick Room",
   "uses": 2,
-  "share": 0.032
+  "share": 0.031
+ },
+ {
+  "id": "Brayden|Uxie|Sunny Day",
+  "player": "Brayden",
+  "pokemon": "Uxie",
+  "move": "Sunny Day",
+  "uses": 1,
+  "share": 0.015
+ },
+ {
+  "id": "Brayden|Uxie|Thunder Wave",
+  "player": "Brayden",
+  "pokemon": "Uxie",
+  "move": "Thunder Wave",
+  "uses": 1,
+  "share": 0.015
+ },
+ {
+  "id": "Brayden|Vulpix|Overheat",
+  "player": "Brayden",
+  "pokemon": "Vulpix",
+  "move": "Overheat",
+  "uses": 2,
+  "share": 0.667
+ },
+ {
+  "id": "Brayden|Vulpix|Protect",
+  "player": "Brayden",
+  "pokemon": "Vulpix",
+  "move": "Protect",
+  "uses": 1,
+  "share": 0.333
  },
  {
   "id": "Connor|Beartic|Shadow Claw",
@@ -2493,7 +2565,7 @@
   "pokemon": "Blastoise",
   "move": "Fake Out",
   "uses": 20,
-  "share": 0.333
+  "share": 0.323
  },
  {
   "id": "David Kim|Blastoise|Follow Me",
@@ -2501,7 +2573,7 @@
   "pokemon": "Blastoise",
   "move": "Follow Me",
   "uses": 15,
-  "share": 0.25
+  "share": 0.242
  },
  {
   "id": "David Kim|Blastoise|Scald",
@@ -2509,7 +2581,7 @@
   "pokemon": "Blastoise",
   "move": "Scald",
   "uses": 9,
-  "share": 0.15
+  "share": 0.145
  },
  {
   "id": "David Kim|Blastoise|Protect",
@@ -2517,7 +2589,7 @@
   "pokemon": "Blastoise",
   "move": "Protect",
   "uses": 5,
-  "share": 0.083
+  "share": 0.081
  },
  {
   "id": "David Kim|Blastoise|Water Spout",
@@ -2525,7 +2597,7 @@
   "pokemon": "Blastoise",
   "move": "Water Spout",
   "uses": 5,
-  "share": 0.083
+  "share": 0.081
  },
  {
   "id": "David Kim|Blastoise|Whirlpool",
@@ -2533,15 +2605,15 @@
   "pokemon": "Blastoise",
   "move": "Whirlpool",
   "uses": 4,
-  "share": 0.067
+  "share": 0.065
  },
  {
   "id": "David Kim|Blastoise|Hidden Power",
   "player": "David Kim",
   "pokemon": "Blastoise",
   "move": "Hidden Power",
-  "uses": 1,
-  "share": 0.017
+  "uses": 3,
+  "share": 0.048
  },
  {
   "id": "David Kim|Blastoise|Roar",
@@ -2549,7 +2621,7 @@
   "pokemon": "Blastoise",
   "move": "Roar",
   "uses": 1,
-  "share": 0.017
+  "share": 0.016
  },
  {
   "id": "David Kim|Escavalier|Megahorn",
@@ -2581,7 +2653,7 @@
   "pokemon": "Ferrothorn",
   "move": "Leech Seed",
   "uses": 21,
-  "share": 0.174
+  "share": 0.171
  },
  {
   "id": "David Kim|Ferrothorn|Gyro Ball",
@@ -2589,15 +2661,15 @@
   "pokemon": "Ferrothorn",
   "move": "Gyro Ball",
   "uses": 17,
-  "share": 0.14
+  "share": 0.138
  },
  {
   "id": "David Kim|Ferrothorn|Protect",
   "player": "David Kim",
   "pokemon": "Ferrothorn",
   "move": "Protect",
-  "uses": 16,
-  "share": 0.132
+  "uses": 17,
+  "share": 0.138
  },
  {
   "id": "David Kim|Ferrothorn|Power Whip",
@@ -2605,7 +2677,7 @@
   "pokemon": "Ferrothorn",
   "move": "Power Whip",
   "uses": 15,
-  "share": 0.124
+  "share": 0.122
  },
  {
   "id": "David Kim|Ferrothorn|Iron Head",
@@ -2613,15 +2685,15 @@
   "pokemon": "Ferrothorn",
   "move": "Iron Head",
   "uses": 12,
-  "share": 0.099
+  "share": 0.098
  },
  {
   "id": "David Kim|Ferrothorn|Seed Bomb",
   "player": "David Kim",
   "pokemon": "Ferrothorn",
   "move": "Seed Bomb",
-  "uses": 11,
-  "share": 0.091
+  "uses": 12,
+  "share": 0.098
  },
  {
   "id": "David Kim|Ferrothorn|Toxic",
@@ -2629,7 +2701,7 @@
   "pokemon": "Ferrothorn",
   "move": "Toxic",
   "uses": 11,
-  "share": 0.091
+  "share": 0.089
  },
  {
   "id": "David Kim|Ferrothorn|Knock Off",
@@ -2637,7 +2709,7 @@
   "pokemon": "Ferrothorn",
   "move": "Knock Off",
   "uses": 8,
-  "share": 0.066
+  "share": 0.065
  },
  {
   "id": "David Kim|Ferrothorn|Substitute",
@@ -2653,7 +2725,7 @@
   "pokemon": "Ferrothorn",
   "move": "Hone Claws",
   "uses": 3,
-  "share": 0.025
+  "share": 0.024
  },
  {
   "id": "David Kim|Ferrothorn|Stealth Rock",
@@ -2661,15 +2733,23 @@
   "pokemon": "Ferrothorn",
   "move": "Stealth Rock",
   "uses": 2,
-  "share": 0.017
+  "share": 0.016
+ },
+ {
+  "id": "David Kim|Kingdra|Dragon Pulse",
+  "player": "David Kim",
+  "pokemon": "Kingdra",
+  "move": "Dragon Pulse",
+  "uses": 21,
+  "share": 0.35
  },
  {
   "id": "David Kim|Kingdra|Protect",
   "player": "David Kim",
   "pokemon": "Kingdra",
   "move": "Protect",
-  "uses": 10,
-  "share": 0.233
+  "uses": 13,
+  "share": 0.217
  },
  {
   "id": "David Kim|Kingdra|Draco Meteor",
@@ -2677,23 +2757,15 @@
   "pokemon": "Kingdra",
   "move": "Draco Meteor",
   "uses": 9,
-  "share": 0.209
- },
- {
-  "id": "David Kim|Kingdra|Dragon Pulse",
-  "player": "David Kim",
-  "pokemon": "Kingdra",
-  "move": "Dragon Pulse",
-  "uses": 9,
-  "share": 0.209
+  "share": 0.15
  },
  {
   "id": "David Kim|Kingdra|Ice Beam",
   "player": "David Kim",
   "pokemon": "Kingdra",
   "move": "Ice Beam",
-  "uses": 6,
-  "share": 0.14
+  "uses": 8,
+  "share": 0.133
  },
  {
   "id": "David Kim|Kingdra|Hydro Pump",
@@ -2701,7 +2773,7 @@
   "pokemon": "Kingdra",
   "move": "Hydro Pump",
   "uses": 2,
-  "share": 0.047
+  "share": 0.033
  },
  {
   "id": "David Kim|Kingdra|Muddy Water",
@@ -2709,7 +2781,7 @@
   "pokemon": "Kingdra",
   "move": "Muddy Water",
   "uses": 2,
-  "share": 0.047
+  "share": 0.033
  },
  {
   "id": "David Kim|Kingdra|Outrage",
@@ -2717,7 +2789,7 @@
   "pokemon": "Kingdra",
   "move": "Outrage",
   "uses": 2,
-  "share": 0.047
+  "share": 0.033
  },
  {
   "id": "David Kim|Kingdra|Dragon Dance",
@@ -2725,7 +2797,7 @@
   "pokemon": "Kingdra",
   "move": "Dragon Dance",
   "uses": 1,
-  "share": 0.023
+  "share": 0.017
  },
  {
   "id": "David Kim|Kingdra|Focus Energy",
@@ -2733,7 +2805,7 @@
   "pokemon": "Kingdra",
   "move": "Focus Energy",
   "uses": 1,
-  "share": 0.023
+  "share": 0.017
  },
  {
   "id": "David Kim|Kingdra|Waterfall",
@@ -2741,7 +2813,31 @@
   "pokemon": "Kingdra",
   "move": "Waterfall",
   "uses": 1,
-  "share": 0.023
+  "share": 0.017
+ },
+ {
+  "id": "David Kim|Lapras|Ice Beam",
+  "player": "David Kim",
+  "pokemon": "Lapras",
+  "move": "Ice Beam",
+  "uses": 4,
+  "share": 0.5
+ },
+ {
+  "id": "David Kim|Lapras|Hydro Pump",
+  "player": "David Kim",
+  "pokemon": "Lapras",
+  "move": "Hydro Pump",
+  "uses": 2,
+  "share": 0.25
+ },
+ {
+  "id": "David Kim|Lapras|Rain Dance",
+  "player": "David Kim",
+  "pokemon": "Lapras",
+  "move": "Rain Dance",
+  "uses": 2,
+  "share": 0.25
  },
  {
   "id": "David Kim|Magneton|Hidden Power",
@@ -2780,8 +2876,16 @@
   "player": "David Kim",
   "pokemon": "Politoed",
   "move": "Protect",
-  "uses": 28,
-  "share": 0.364
+  "uses": 29,
+  "share": 0.341
+ },
+ {
+  "id": "David Kim|Politoed|Scald",
+  "player": "David Kim",
+  "pokemon": "Politoed",
+  "move": "Scald",
+  "uses": 19,
+  "share": 0.224
  },
  {
   "id": "David Kim|Politoed|Icy Wind",
@@ -2789,23 +2893,15 @@
   "pokemon": "Politoed",
   "move": "Icy Wind",
   "uses": 15,
-  "share": 0.195
- },
- {
-  "id": "David Kim|Politoed|Scald",
-  "player": "David Kim",
-  "pokemon": "Politoed",
-  "move": "Scald",
-  "uses": 14,
-  "share": 0.182
+  "share": 0.176
  },
  {
   "id": "David Kim|Politoed|Helping Hand",
   "player": "David Kim",
   "pokemon": "Politoed",
   "move": "Helping Hand",
-  "uses": 11,
-  "share": 0.143
+  "uses": 13,
+  "share": 0.153
  },
  {
   "id": "David Kim|Politoed|Toxic",
@@ -2813,7 +2909,7 @@
   "pokemon": "Politoed",
   "move": "Toxic",
   "uses": 4,
-  "share": 0.052
+  "share": 0.047
  },
  {
   "id": "David Kim|Politoed|Ice Beam",
@@ -2821,7 +2917,7 @@
   "pokemon": "Politoed",
   "move": "Ice Beam",
   "uses": 2,
-  "share": 0.026
+  "share": 0.024
  },
  {
   "id": "David Kim|Politoed|Belly Drum",
@@ -2829,7 +2925,7 @@
   "pokemon": "Politoed",
   "move": "Belly Drum",
   "uses": 1,
-  "share": 0.013
+  "share": 0.012
  },
  {
   "id": "David Kim|Politoed|Encore",
@@ -2837,7 +2933,7 @@
   "pokemon": "Politoed",
   "move": "Encore",
   "uses": 1,
-  "share": 0.013
+  "share": 0.012
  },
  {
   "id": "David Kim|Politoed|Waterfall",
@@ -2845,7 +2941,7 @@
   "pokemon": "Politoed",
   "move": "Waterfall",
   "uses": 1,
-  "share": 0.013
+  "share": 0.012
  },
  {
   "id": "David Kim|Quagsire|Protect",
@@ -2853,7 +2949,7 @@
   "pokemon": "Quagsire",
   "move": "Protect",
   "uses": 2,
-  "share": 0.333
+  "share": 0.286
  },
  {
   "id": "David Kim|Quagsire|Toxic",
@@ -2861,7 +2957,7 @@
   "pokemon": "Quagsire",
   "move": "Toxic",
   "uses": 2,
-  "share": 0.333
+  "share": 0.286
  },
  {
   "id": "David Kim|Quagsire|Curse",
@@ -2869,7 +2965,15 @@
   "pokemon": "Quagsire",
   "move": "Curse",
   "uses": 1,
-  "share": 0.167
+  "share": 0.143
+ },
+ {
+  "id": "David Kim|Quagsire|Defense Curl",
+  "player": "David Kim",
+  "pokemon": "Quagsire",
+  "move": "Defense Curl",
+  "uses": 1,
+  "share": 0.143
  },
  {
   "id": "David Kim|Quagsire|Waterfall",
@@ -2877,15 +2981,15 @@
   "pokemon": "Quagsire",
   "move": "Waterfall",
   "uses": 1,
-  "share": 0.167
+  "share": 0.143
  },
  {
   "id": "David Kim|Raikou|Weather Ball",
   "player": "David Kim",
   "pokemon": "Raikou",
   "move": "Weather Ball",
-  "uses": 18,
-  "share": 0.391
+  "uses": 20,
+  "share": 0.37
  },
  {
   "id": "David Kim|Raikou|Aura Sphere",
@@ -2893,7 +2997,7 @@
   "pokemon": "Raikou",
   "move": "Aura Sphere",
   "uses": 7,
-  "share": 0.152
+  "share": 0.13
  },
  {
   "id": "David Kim|Raikou|Protect",
@@ -2901,7 +3005,7 @@
   "pokemon": "Raikou",
   "move": "Protect",
   "uses": 7,
-  "share": 0.152
+  "share": 0.13
  },
  {
   "id": "David Kim|Raikou|Hidden Power",
@@ -2909,15 +3013,23 @@
   "pokemon": "Raikou",
   "move": "Hidden Power",
   "uses": 6,
-  "share": 0.13
+  "share": 0.111
  },
  {
   "id": "David Kim|Raikou|Thunderbolt",
   "player": "David Kim",
   "pokemon": "Raikou",
   "move": "Thunderbolt",
+  "uses": 6,
+  "share": 0.111
+ },
+ {
+  "id": "David Kim|Raikou|Volt Switch",
+  "player": "David Kim",
+  "pokemon": "Raikou",
+  "move": "Volt Switch",
   "uses": 4,
-  "share": 0.087
+  "share": 0.074
  },
  {
   "id": "David Kim|Raikou|Thunder",
@@ -2925,7 +3037,7 @@
   "pokemon": "Raikou",
   "move": "Thunder",
   "uses": 2,
-  "share": 0.043
+  "share": 0.037
  },
  {
   "id": "David Kim|Raikou|Light Screen",
@@ -2933,7 +3045,7 @@
   "pokemon": "Raikou",
   "move": "Light Screen",
   "uses": 1,
-  "share": 0.022
+  "share": 0.019
  },
  {
   "id": "David Kim|Raikou|Shadow Ball",
@@ -2941,7 +3053,7 @@
   "pokemon": "Raikou",
   "move": "Shadow Ball",
   "uses": 1,
-  "share": 0.022
+  "share": 0.019
  },
  {
   "id": "David Kim|Rhyperior|Rock Wrecker",
@@ -3028,8 +3140,8 @@
   "player": "David Kim",
   "pokemon": "Tornadus",
   "move": "Hurricane",
-  "uses": 17,
-  "share": 0.27
+  "uses": 23,
+  "share": 0.315
  },
  {
   "id": "David Kim|Tornadus|Acrobatics",
@@ -3037,15 +3149,15 @@
   "pokemon": "Tornadus",
   "move": "Acrobatics",
   "uses": 16,
-  "share": 0.254
+  "share": 0.219
  },
  {
   "id": "David Kim|Tornadus|Tailwind",
   "player": "David Kim",
   "pokemon": "Tornadus",
   "move": "Tailwind",
-  "uses": 8,
-  "share": 0.127
+  "uses": 10,
+  "share": 0.137
  },
  {
   "id": "David Kim|Tornadus|Taunt",
@@ -3053,7 +3165,7 @@
   "pokemon": "Tornadus",
   "move": "Taunt",
   "uses": 8,
-  "share": 0.127
+  "share": 0.11
  },
  {
   "id": "David Kim|Tornadus|Protect",
@@ -3061,7 +3173,7 @@
   "pokemon": "Tornadus",
   "move": "Protect",
   "uses": 6,
-  "share": 0.095
+  "share": 0.082
  },
  {
   "id": "David Kim|Tornadus|Grass Knot",
@@ -3069,7 +3181,7 @@
   "pokemon": "Tornadus",
   "move": "Grass Knot",
   "uses": 4,
-  "share": 0.063
+  "share": 0.055
  },
  {
   "id": "David Kim|Tornadus|Dark Pulse",
@@ -3077,15 +3189,15 @@
   "pokemon": "Tornadus",
   "move": "Dark Pulse",
   "uses": 3,
-  "share": 0.048
+  "share": 0.041
  },
  {
   "id": "David Kim|Tornadus|Rain Dance",
   "player": "David Kim",
   "pokemon": "Tornadus",
   "move": "Rain Dance",
-  "uses": 1,
-  "share": 0.016
+  "uses": 3,
+  "share": 0.041
  },
  {
   "id": "Dennis|Cresselia|Psychic",

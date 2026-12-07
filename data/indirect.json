@@ -1,33 +1,33 @@
 [
  {
   "source": "Sandstorm",
-  "hits": 538,
-  "damage": 32.26,
-  "faints": 20
+  "hits": 544,
+  "damage": 32.62,
+  "faints": 21
  },
  {
   "source": "Burn",
-  "hits": 211,
-  "damage": 25.58,
+  "hits": 215,
+  "damage": 26.08,
   "faints": 13
  },
  {
   "source": "Poison",
-  "hits": 200,
-  "damage": 24.79,
-  "faints": 19
+  "hits": 206,
+  "damage": 25.37,
+  "faints": 20
+ },
+ {
+  "source": "Life Orb recoil",
+  "hits": 244,
+  "damage": 23.51,
+  "faints": 11
  },
  {
   "source": "Stealth Rock",
   "hits": 170,
   "damage": 23.35,
   "faints": 2
- },
- {
-  "source": "Life Orb recoil",
-  "hits": 232,
-  "damage": 22.43,
-  "faints": 10
  },
  {
   "source": "Leech Seed",
@@ -43,8 +43,8 @@
  },
  {
   "source": "Iron Barbs",
-  "hits": 10,
-  "damage": 1.23,
+  "hits": 11,
+  "damage": 1.36,
   "faints": 0
  },
  {
@@ -61,8 +61,8 @@
  },
  {
   "source": "Confusion",
-  "hits": 8,
-  "damage": 0.41,
+  "hits": 9,
+  "damage": 0.46,
   "faints": 0
  },
  {

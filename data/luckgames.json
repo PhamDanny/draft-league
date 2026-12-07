@@ -1746,5 +1746,43 @@
   "crits1": 0,
   "crits2": 1,
   "events": 44
+ },
+ {
+  "id": "2725308207",
+  "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725308207",
+  "week": 9,
+  "game": 1,
+  "matchup": "Brayden vs David Kim",
+  "player1": "Brayden",
+  "player2": "David Kim",
+  "winner": "David Kim",
+  "turns": 13,
+  "luckier": "Brayden",
+  "edge": 0.87,
+  "edge_score": 0.52,
+  "swing": "",
+  "luckier_won": "No",
+  "crits1": 1,
+  "crits2": 1,
+  "events": 31
+ },
+ {
+  "id": "2725313350",
+  "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725313350",
+  "week": 9,
+  "game": 2,
+  "matchup": "David Kim vs Brayden",
+  "player1": "David Kim",
+  "player2": "Brayden",
+  "winner": "David Kim",
+  "turns": 21,
+  "luckier": "David Kim",
+  "edge": 2.66,
+  "edge_score": 1.28,
+  "swing": "",
+  "luckier_won": "Yes",
+  "crits1": 2,
+  "crits2": 1,
+  "events": 44
  }
 ]
