@@ -1784,5 +1784,43 @@
   "crits1": 2,
   "crits2": 1,
   "events": 44
+ },
+ {
+  "id": "2725352469",
+  "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725352469",
+  "week": 9,
+  "game": 1,
+  "matchup": "Connor vs Ethan",
+  "player1": "Connor",
+  "player2": "Ethan",
+  "winner": "Connor",
+  "turns": 17,
+  "luckier": "Ethan",
+  "edge": 0.22,
+  "edge_score": 0.13,
+  "swing": "",
+  "luckier_won": "No",
+  "crits1": 0,
+  "crits2": 0,
+  "events": 39
+ },
+ {
+  "id": "2725359544",
+  "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725359544",
+  "week": 9,
+  "game": 2,
+  "matchup": "Ethan vs Connor",
+  "player1": "Ethan",
+  "player2": "Connor",
+  "winner": "Connor",
+  "turns": 20,
+  "luckier": "Ethan",
+  "edge": 3.49,
+  "edge_score": 2.01,
+  "swing": "Big swing",
+  "luckier_won": "No",
+  "crits1": 1,
+  "crits2": 1,
+  "events": 38
  }
 ]

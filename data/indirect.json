@@ -7,20 +7,20 @@
  },
  {
   "source": "Burn",
-  "hits": 215,
-  "damage": 26.08,
+  "hits": 220,
+  "damage": 26.69,
   "faints": 13
  },
  {
   "source": "Poison",
-  "hits": 206,
-  "damage": 25.37,
-  "faints": 20
+  "hits": 210,
+  "damage": 25.81,
+  "faints": 21
  },
  {
   "source": "Life Orb recoil",
-  "hits": 244,
-  "damage": 23.51,
+  "hits": 246,
+  "damage": 23.71,
   "faints": 11
  },
  {

@@ -576,33 +576,33 @@
   "player": "Connor",
   "event": "Crits you landed",
   "kind": "Critical hits",
-  "tries": 182,
-  "happened": 10,
-  "expected": 11.75,
-  "luck": -1.75,
-  "score": -0.53
+  "tries": 203,
+  "happened": 11,
+  "expected": 13.12,
+  "luck": -2.12,
+  "score": -0.61
  },
  {
   "id": "Connor|crit|vic",
   "player": "Connor",
   "event": "Crits you took",
   "kind": "Critical hits",
-  "tries": 242,
-  "happened": 19,
-  "expected": 16.12,
-  "luck": -2.88,
-  "score": -0.74
+  "tries": 275,
+  "happened": 20,
+  "expected": 18.19,
+  "luck": -1.81,
+  "score": -0.44
  },
  {
   "id": "Connor|acc|ben",
   "player": "Connor",
   "event": "Your moves hitting",
   "kind": "Accuracy",
-  "tries": 83,
-  "happened": 72,
-  "expected": 64.35,
-  "luck": 7.65,
-  "score": 2.19
+  "tries": 89,
+  "happened": 77,
+  "expected": 69.75,
+  "luck": 7.25,
+  "score": 2.03
  },
  {
   "id": "Connor|acc|vic",
@@ -653,11 +653,11 @@
   "player": "Connor",
   "event": "Freezes you took",
   "kind": "Freezes",
-  "tries": 14,
-  "happened": 3,
-  "expected": 1.4,
-  "luck": -1.6,
-  "score": -1.43
+  "tries": 18,
+  "happened": 5,
+  "expected": 1.8,
+  "luck": -3.2,
+  "score": -2.51
  },
  {
   "id": "Connor|par|ben",
@@ -675,11 +675,11 @@
   "player": "Connor",
   "event": "Paralysis you took",
   "kind": "Paralysis",
-  "tries": 10,
-  "happened": 1,
-  "expected": 2.0,
-  "luck": 1.0,
-  "score": 0.82
+  "tries": 12,
+  "happened": 2,
+  "expected": 2.2,
+  "luck": 0.2,
+  "score": 0.15
  },
  {
   "id": "Connor|flinch|ben",
@@ -708,22 +708,22 @@
   "player": "Connor",
   "event": "Stat drops you caused",
   "kind": "Stat drops",
-  "tries": 2,
+  "tries": 3,
   "happened": 0,
-  "expected": 0.3,
-  "luck": -0.3,
-  "score": -0.6
+  "expected": 0.5,
+  "luck": -0.5,
+  "score": -0.78
  },
  {
   "id": "Connor|drop|vic",
   "player": "Connor",
   "event": "Stat drops you took",
   "kind": "Stat drops",
-  "tries": 20,
-  "happened": 1,
-  "expected": 3.4,
-  "luck": 2.4,
-  "score": 1.47
+  "tries": 22,
+  "happened": 2,
+  "expected": 3.6,
+  "luck": 1.6,
+  "score": 0.95
  },
  {
   "id": "Connor|conf|vic",
@@ -774,11 +774,11 @@
   "player": "Connor",
   "event": "Your Pokémon thawing out",
   "kind": "Thawing",
-  "tries": 10,
-  "happened": 0,
-  "expected": 2.0,
-  "luck": -2.0,
-  "score": -1.58
+  "tries": 18,
+  "happened": 1,
+  "expected": 3.6,
+  "luck": -2.6,
+  "score": -1.53
  },
  {
   "id": "Danny|crit|ben",
@@ -1522,22 +1522,22 @@
   "player": "Ethan",
   "event": "Crits you landed",
   "kind": "Critical hits",
-  "tries": 202,
-  "happened": 14,
-  "expected": 12.62,
-  "luck": 1.38,
-  "score": 0.4
+  "tries": 235,
+  "happened": 15,
+  "expected": 14.69,
+  "luck": 0.31,
+  "score": 0.08
  },
  {
   "id": "Ethan|crit|vic",
   "player": "Ethan",
   "event": "Crits you took",
   "kind": "Critical hits",
-  "tries": 234,
-  "happened": 11,
-  "expected": 14.81,
-  "luck": 3.81,
-  "score": 1.02
+  "tries": 255,
+  "happened": 12,
+  "expected": 16.19,
+  "luck": 4.19,
+  "score": 1.08
  },
  {
   "id": "Ethan|acc|ben",
@@ -1555,11 +1555,11 @@
   "player": "Ethan",
   "event": "Opponent moves hitting you",
   "kind": "Accuracy",
-  "tries": 95,
-  "happened": 87,
-  "expected": 84.65,
-  "luck": -2.35,
-  "score": -0.78
+  "tries": 101,
+  "happened": 92,
+  "expected": 90.05,
+  "luck": -1.95,
+  "score": -0.63
  },
  {
   "id": "Ethan|brn|ben",
@@ -1588,11 +1588,11 @@
   "player": "Ethan",
   "event": "Freezes you inflicted",
   "kind": "Freezes",
-  "tries": 24,
-  "happened": 3,
-  "expected": 2.4,
-  "luck": 0.6,
-  "score": 0.41
+  "tries": 28,
+  "happened": 5,
+  "expected": 2.8,
+  "luck": 2.2,
+  "score": 1.39
  },
  {
   "id": "Ethan|frz|vic",
@@ -1610,11 +1610,11 @@
   "player": "Ethan",
   "event": "Paralysis you inflicted",
   "kind": "Paralysis",
-  "tries": 9,
-  "happened": 1,
-  "expected": 0.9,
-  "luck": 0.1,
-  "score": 0.11
+  "tries": 11,
+  "happened": 2,
+  "expected": 1.1,
+  "luck": 0.9,
+  "score": 0.9
  },
  {
   "id": "Ethan|par|vic",
@@ -1654,22 +1654,22 @@
   "player": "Ethan",
   "event": "Stat drops you caused",
   "kind": "Stat drops",
-  "tries": 12,
-  "happened": 2,
-  "expected": 1.2,
-  "luck": 0.8,
-  "score": 0.77
+  "tries": 14,
+  "happened": 3,
+  "expected": 1.4,
+  "luck": 1.6,
+  "score": 1.43
  },
  {
   "id": "Ethan|drop|vic",
   "player": "Ethan",
   "event": "Stat drops you took",
   "kind": "Stat drops",
-  "tries": 17,
+  "tries": 18,
   "happened": 3,
-  "expected": 2.0,
-  "luck": -1.0,
-  "score": -0.76
+  "expected": 2.2,
+  "luck": -0.8,
+  "score": -0.58
  },
  {
   "id": "Ethan|other|ben",
@@ -1731,11 +1731,11 @@
   "player": "Ethan",
   "event": "Opponent's Pokémon thawing out",
   "kind": "Thawing",
-  "tries": 2,
-  "happened": 2,
-  "expected": 0.4,
-  "luck": -1.6,
-  "score": -2.83
+  "tries": 10,
+  "happened": 3,
+  "expected": 2.0,
+  "luck": -1.0,
+  "score": -0.79
  },
  {
   "id": "Max|crit|ben",

@@ -1,16 +1,16 @@
 [
  {
-  "id": "Bo|Eelektrik",
-  "rank_half": 2,
+  "id": "Max|Camerupt",
+  "rank_half": 1,
   "rank": 1,
-  "rank_double": 1,
+  "rank_double": 2,
   "moves": 1
  },
  {
-  "id": "Max|Camerupt",
-  "rank_half": 1,
+  "id": "Bo|Eelektrik",
+  "rank_half": 2,
   "rank": 2,
-  "rank_double": 2,
+  "rank_double": 1,
   "moves": 1
  },
  {
@@ -29,10 +29,10 @@
  },
  {
   "id": "Max|Wartortle",
-  "rank_half": 10,
+  "rank_half": 11,
   "rank": 5,
   "rank_double": 3,
-  "moves": 7
+  "moves": 8
  },
  {
   "id": "Brayden|Hippowdon",
@@ -63,66 +63,66 @@
   "moves": 1
  },
  {
-  "id": "David Kim|Lapras",
+  "id": "Connor|Beartic",
   "rank_half": 9,
   "rank": 10,
   "rank_double": 10,
   "moves": 1
  },
  {
-  "id": "Max|Ninetales",
-  "rank_half": 11,
+  "id": "David Kim|Lapras",
+  "rank_half": 10,
   "rank": 11,
-  "rank_double": 14,
-  "moves": 3
+  "rank_double": 11,
+  "moves": 1
+ },
+ {
+  "id": "Max|Ninetales",
+  "rank_half": 12,
+  "rank": 12,
+  "rank_double": 16,
+  "moves": 4
  },
  {
   "id": "Max|Alomomola",
-  "rank_half": 12,
-  "rank": 12,
-  "rank_double": 13,
+  "rank_half": 13,
+  "rank": 13,
+  "rank_double": 14,
   "moves": 1
  },
  {
   "id": "Dennis|Cresselia",
-  "rank_half": 15,
-  "rank": 13,
-  "rank_double": 11,
+  "rank_half": 16,
+  "rank": 14,
+  "rank_double": 12,
   "moves": 4
  },
  {
   "id": "Brayden|Celebi",
-  "rank_half": 13,
-  "rank": 14,
-  "rank_double": 12,
+  "rank_half": 14,
+  "rank": 15,
+  "rank_double": 13,
   "moves": 2
  },
  {
   "id": "Alex|Tyranitar",
-  "rank_half": 14,
-  "rank": 15,
+  "rank_half": 15,
+  "rank": 16,
   "rank_double": 15,
   "moves": 1
  },
  {
   "id": "Max|Porygon2",
-  "rank_half": 16,
-  "rank": 16,
-  "rank_double": 17,
-  "moves": 1
- },
- {
-  "id": "Connor|Suicune",
   "rank_half": 17,
   "rank": 17,
-  "rank_double": 16,
-  "moves": 1
+  "rank_double": 17,
+  "moves": 0
  },
  {
   "id": "David Kim|Magneton",
   "rank_half": 19,
   "rank": 18,
-  "rank_double": 18,
+  "rank_double": 19,
   "moves": 1
  },
  {
@@ -133,102 +133,102 @@
   "moves": 2
  },
  {
-  "id": "Connor|Beartic",
-  "rank_half": 20,
+  "id": "Connor|Dusclops",
+  "rank_half": 23,
   "rank": 20,
-  "rank_double": 21,
-  "moves": 1
+  "rank_double": 18,
+  "moves": 5
  },
  {
   "id": "Connor|Chansey",
-  "rank_half": 21,
+  "rank_half": 20,
   "rank": 21,
-  "rank_double": 23,
+  "rank_double": 22,
   "moves": 2
  },
  {
   "id": "Dzzy|Lickilicky",
-  "rank_half": 22,
+  "rank_half": 21,
   "rank": 22,
   "rank_double": 24,
-  "moves": 2
+  "moves": 3
  },
  {
   "id": "Ethan|Blissey",
   "rank_half": 25,
   "rank": 23,
-  "rank_double": 22,
-  "moves": 3
+  "rank_double": 21,
+  "moves": 4
  },
  {
-  "id": "Danny|Rhydon",
-  "rank_half": 23,
+  "id": "Connor|Scrafty",
+  "rank_half": 22,
   "rank": 24,
-  "rank_double": 25,
-  "moves": 2
+  "rank_double": 28,
+  "moves": 6
  },
  {
   "id": "Alex|Piloswine",
   "rank_half": 24,
   "rank": 25,
-  "rank_double": 26,
-  "moves": 2
+  "rank_double": 25,
+  "moves": 1
  },
  {
-  "id": "Connor|Dusclops",
-  "rank_half": 30,
+  "id": "Connor|Suicune",
+  "rank_half": 27,
   "rank": 26,
-  "rank_double": 19,
-  "moves": 11
+  "rank_double": 23,
+  "moves": 4
+ },
+ {
+  "id": "Danny|Rhydon",
+  "rank_half": 26,
+  "rank": 27,
+  "rank_double": 26,
+  "moves": 1
  },
  {
   "id": "David Kim|Raikou",
-  "rank_half": 27,
-  "rank": 27,
-  "rank_double": 28,
+  "rank_half": 28,
+  "rank": 28,
+  "rank_double": 29,
   "moves": 1
  },
  {
   "id": "Max|Vileplume",
-  "rank_half": 29,
-  "rank": 28,
-  "rank_double": 30,
-  "moves": 2
- },
- {
-  "id": "Connor|Scrafty",
-  "rank_half": 26,
+  "rank_half": 30,
   "rank": 29,
-  "rank_double": 33,
-  "moves": 7
+  "rank_double": 30,
+  "moves": 1
  },
  {
   "id": "Danny|Kyurem-Black",
-  "rank_half": 28,
+  "rank_half": 29,
   "rank": 30,
   "rank_double": 34,
-  "moves": 6
- },
- {
-  "id": "Ethan|Garchomp",
-  "rank_half": 31,
-  "rank": 31,
-  "rank_double": 31,
-  "moves": 0
+  "moves": 5
  },
  {
   "id": "Max|Shaymin",
+  "rank_half": 31,
+  "rank": 31,
+  "rank_double": 32,
+  "moves": 1
+ },
+ {
+  "id": "Connor|Landorus-Therian",
   "rank_half": 32,
   "rank": 32,
-  "rank_double": 32,
-  "moves": 0
+  "rank_double": 33,
+  "moves": 1
  },
  {
   "id": "Dzzy|Kyurem",
   "rank_half": 33,
   "rank": 33,
-  "rank_double": 35,
-  "moves": 2
+  "rank_double": 36,
+  "moves": 3
  },
  {
   "id": "Brayden|Milotic",
@@ -238,18 +238,18 @@
   "moves": 3
  },
  {
-  "id": "David Kim|Tornadus",
+  "id": "Ethan|Zapdos",
   "rank_half": 35,
   "rank": 35,
-  "rank_double": 38,
-  "moves": 3
+  "rank_double": 35,
+  "moves": 0
  },
  {
-  "id": "Ethan|Zapdos",
+  "id": "David Kim|Tornadus",
   "rank_half": 36,
   "rank": 36,
-  "rank_double": 36,
-  "moves": 0
+  "rank_double": 38,
+  "moves": 2
  },
  {
   "id": "Dennis|Dusknoir",
@@ -260,66 +260,66 @@
  },
  {
   "id": "Max|Bronzong",
-  "rank_half": 39,
+  "rank_half": 40,
   "rank": 38,
-  "rank_double": 29,
-  "moves": 10
+  "rank_double": 31,
+  "moves": 9
+ },
+ {
+  "id": "Ethan|Garchomp",
+  "rank_half": 38,
+  "rank": 39,
+  "rank_double": 40,
+  "moves": 2
  },
  {
   "id": "Dzzy|Drifblim",
-  "rank_half": 38,
-  "rank": 39,
-  "rank_double": 42,
+  "rank_half": 39,
+  "rank": 40,
+  "rank_double": 43,
   "moves": 4
  },
  {
   "id": "Alex|Tangrowth",
   "rank_half": 50,
-  "rank": 40,
+  "rank": 41,
   "rank_double": 27,
   "moves": 23
  },
  {
   "id": "Dzzy|Jellicent",
   "rank_half": 41,
-  "rank": 41,
-  "rank_double": 40,
+  "rank": 42,
+  "rank_double": 41,
   "moves": 1
  },
  {
   "id": "Bo|Mandibuzz",
-  "rank_half": 43,
-  "rank": 42,
-  "rank_double": 41,
+  "rank_half": 44,
+  "rank": 43,
+  "rank_double": 42,
   "moves": 2
  },
  {
   "id": "Danny|Manaphy",
-  "rank_half": 40,
-  "rank": 43,
-  "rank_double": 45,
-  "moves": 5
- },
- {
-  "id": "Alex|Stoutland",
   "rank_half": 42,
   "rank": 44,
   "rank_double": 46,
   "moves": 4
  },
  {
-  "id": "Brayden|Uxie",
-  "rank_half": 46,
+  "id": "Alex|Stoutland",
+  "rank_half": 43,
   "rank": 45,
-  "rank_double": 43,
-  "moves": 3
+  "rank_double": 47,
+  "moves": 4
  },
  {
-  "id": "Connor|Landorus-Therian",
-  "rank_half": 44,
+  "id": "Brayden|Uxie",
+  "rank_half": 46,
   "rank": 46,
-  "rank_double": 47,
-  "moves": 3
+  "rank_double": 44,
+  "moves": 2
  },
  {
   "id": "Dzzy|Bisharp",
@@ -353,8 +353,8 @@
   "id": "Brayden|Gligar",
   "rank_half": 49,
   "rank": 51,
-  "rank_double": 62,
-  "moves": 13
+  "rank_double": 64,
+  "moves": 15
  },
  {
   "id": "Alex|Metagross",
@@ -388,8 +388,8 @@
   "id": "Dzzy|Amoonguss",
   "rank_half": 64,
   "rank": 56,
-  "rank_double": 44,
-  "moves": 20
+  "rank_double": 45,
+  "moves": 19
  },
  {
   "id": "Bo|Hydreigon",
@@ -399,102 +399,102 @@
   "moves": 2
  },
  {
-  "id": "Alex|Gurdurr",
-  "rank_half": 58,
+  "id": "Connor|Rotom-Heat",
+  "rank_half": 57,
   "rank": 58,
-  "rank_double": 61,
-  "moves": 3
+  "rank_double": 59,
+  "moves": 2
+ },
+ {
+  "id": "Ethan|Starmie",
+  "rank_half": 58,
+  "rank": 59,
+  "rank_double": 65,
+  "moves": 7
+ },
+ {
+  "id": "Alex|Gurdurr",
+  "rank_half": 60,
+  "rank": 60,
+  "rank_double": 62,
+  "moves": 2
  },
  {
   "id": "Max|Swampert",
-  "rank_half": 57,
-  "rank": 59,
-  "rank_double": 70,
-  "moves": 13
+  "rank_half": 59,
+  "rank": 61,
+  "rank_double": 71,
+  "moves": 12
  },
  {
   "id": "Max|Volcarona",
   "rank_half": 63,
-  "rank": 60,
-  "rank_double": 59,
-  "moves": 4
- },
- {
-  "id": "Ethan|Alakazam",
-  "rank_half": 61,
-  "rank": 61,
-  "rank_double": 63,
-  "moves": 2
- },
- {
-  "id": "Connor|Rotom-Heat",
-  "rank_half": 60,
   "rank": 62,
-  "rank_double": 65,
-  "moves": 5
+  "rank_double": 60,
+  "moves": 3
  },
  {
   "id": "Max|Hariyama",
-  "rank_half": 59,
+  "rank_half": 61,
   "rank": 63,
-  "rank_double": 68,
-  "moves": 9
+  "rank_double": 69,
+  "moves": 8
  },
  {
   "id": "Dennis|Togetic",
-  "rank_half": 67,
+  "rank_half": 66,
   "rank": 64,
   "rank_double": 57,
-  "moves": 10
+  "moves": 9
  },
  {
   "id": "Brayden|Honchkrow",
   "rank_half": 62,
   "rank": 65,
-  "rank_double": 67,
-  "moves": 5
+  "rank_double": 68,
+  "moves": 6
  },
  {
   "id": "Danny|Staraptor",
   "rank_half": 70,
   "rank": 66,
-  "rank_double": 64,
-  "moves": 6
- },
- {
-  "id": "Connor|Genesect",
-  "rank_half": 65,
-  "rank": 67,
-  "rank_double": 69,
+  "rank_double": 66,
   "moves": 4
  },
  {
   "id": "Ethan|Deoxys-Speed",
-  "rank_half": 69,
-  "rank": 68,
-  "rank_double": 66,
-  "moves": 3
+  "rank_half": 68,
+  "rank": 67,
+  "rank_double": 67,
+  "moves": 1
  },
  {
   "id": "Danny|Thundurus",
-  "rank_half": 66,
+  "rank_half": 67,
+  "rank": 68,
+  "rank_double": 73,
+  "moves": 6
+ },
+ {
+  "id": "Ethan|Alakazam",
+  "rank_half": 69,
   "rank": 69,
-  "rank_double": 71,
-  "moves": 5
+  "rank_double": 70,
+  "moves": 1
  },
  {
   "id": "David Kim|Politoed",
   "rank_half": 72,
   "rank": 70,
-  "rank_double": 73,
-  "moves": 3
+  "rank_double": 74,
+  "moves": 4
  },
  {
   "id": "Brayden|Mienshao",
   "rank_half": 73,
   "rank": 71,
-  "rank_double": 74,
-  "moves": 3
+  "rank_double": 75,
+  "moves": 4
  },
  {
   "id": "David Kim|Tangela",
@@ -505,150 +505,150 @@
  },
  {
   "id": "Dzzy|Clefairy",
-  "rank_half": 80,
+  "rank_half": 79,
   "rank": 73,
-  "rank_double": 60,
-  "moves": 20
+  "rank_double": 61,
+  "moves": 18
  },
  {
   "id": "Dennis|Snorlax",
-  "rank_half": 68,
+  "rank_half": 65,
   "rank": 74,
-  "rank_double": 81,
-  "moves": 13
+  "rank_double": 80,
+  "moves": 15
+ },
+ {
+  "id": "Connor|Genesect",
+  "rank_half": 74,
+  "rank": 75,
+  "rank_double": 76,
+  "moves": 2
  },
  {
   "id": "Dzzy|Boldore",
   "rank_half": 71,
-  "rank": 75,
+  "rank": 76,
   "rank_double": 84,
   "moves": 13
  },
  {
   "id": "Alex|Kangaskhan",
-  "rank_half": 74,
-  "rank": 76,
-  "rank_double": 76,
+  "rank_half": 75,
+  "rank": 77,
+  "rank_double": 77,
   "moves": 2
  },
  {
+  "id": "Connor|Magmar",
+  "rank_half": 84,
+  "rank": 78,
+  "rank_double": 63,
+  "moves": 21
+ },
+ {
   "id": "Dennis|Lanturn",
-  "rank_half": 75,
-  "rank": 77,
+  "rank_half": 76,
+  "rank": 79,
   "rank_double": 83,
-  "moves": 8
+  "moves": 7
  },
  {
   "id": "Alex|Cradily",
-  "rank_half": 78,
-  "rank": 78,
-  "rank_double": 77,
-  "moves": 1
+  "rank_half": 77,
+  "rank": 80,
+  "rank_double": 78,
+  "moves": 3
  },
  {
   "id": "David Kim|Blastoise",
   "rank_half": 83,
-  "rank": 79,
+  "rank": 81,
   "rank_double": 72,
   "moves": 11
  },
  {
-  "id": "Ethan|Starmie",
-  "rank_half": 76,
-  "rank": 80,
-  "rank_double": 79,
-  "moves": 4
- },
- {
   "id": "Ethan|Magnezone",
-  "rank_half": 79,
-  "rank": 81,
-  "rank_double": 82,
-  "moves": 3
- },
- {
-  "id": "Ethan|Emboar",
-  "rank_half": 77,
+  "rank_half": 78,
   "rank": 82,
-  "rank_double": 86,
-  "moves": 9
+  "rank_double": 82,
+  "moves": 4
  },
  {
   "id": "Alex|Keldeo",
   "rank_half": 82,
   "rank": 83,
-  "rank_double": 80,
-  "moves": 3
+  "rank_double": 81,
+  "moves": 2
  },
  {
-  "id": "Connor|Magmar",
-  "rank_half": 93,
+  "id": "Ethan|Emboar",
+  "rank_half": 80,
   "rank": 84,
-  "rank_double": 75,
-  "moves": 18
+  "rank_double": 90,
+  "moves": 10
  },
  {
   "id": "Dennis|Tornadus-Therian",
-  "rank_half": 84,
+  "rank_half": 85,
   "rank": 85,
-  "rank_double": 78,
-  "moves": 7
+  "rank_double": 79,
+  "moves": 6
  },
  {
   "id": "Dennis|Landorus",
-  "rank_half": 85,
+  "rank_half": 86,
   "rank": 86,
   "rank_double": 85,
   "moves": 1
  },
  {
-  "id": "Danny|Hitmonlee",
-  "rank_half": 86,
+  "id": "Brayden|Excadrill",
+  "rank_half": 87,
   "rank": 87,
+  "rank_double": 86,
+  "moves": 1
+ },
+ {
+  "id": "Danny|Hitmonlee",
+  "rank_half": 88,
+  "rank": 88,
   "rank_double": 87,
   "moves": 1
  },
  {
-  "id": "Brayden|Excadrill",
-  "rank_half": 87,
-  "rank": 88,
-  "rank_double": 88,
-  "moves": 1
- },
- {
   "id": "Brayden|Salamence",
-  "rank_half": 88,
+  "rank_half": 89,
   "rank": 89,
   "rank_double": 89,
-  "moves": 1
+  "moves": 0
  },
  {
   "id": "Bo|Chandelure",
-  "rank_half": 89,
+  "rank_half": 90,
   "rank": 90,
-  "rank_double": 90,
-  "moves": 1
+  "rank_double": 88,
+  "moves": 2
  },
  {
   "id": "Dennis|Scizor",
-  "rank_half": 90,
-  "rank": 91,
-  "rank_double": 91,
-  "moves": 1
- },
- {
-  "id": "Danny|Latias",
   "rank_half": 91,
-  "rank": 92,
+  "rank": 91,
   "rank_double": 92,
   "moves": 1
  },
  {
   "id": "Connor|Latios",
   "rank_half": 92,
+  "rank": 92,
+  "rank_double": 91,
+  "moves": 1
+ },
+ {
+  "id": "Danny|Latias",
+  "rank_half": 93,
   "rank": 93,
   "rank_double": 93,
-  "moves": 1
+  "moves": 0
  },
  {
   "id": "Dennis|Darkrai",
@@ -675,71 +675,71 @@
   "id": "Max|Rampardos",
   "rank_half": 97,
   "rank": 97,
-  "rank_double": 99,
-  "moves": 2
+  "rank_double": 98,
+  "moves": 1
  },
  {
   "id": "Connor|Eelektross",
   "rank_half": 96,
   "rank": 98,
-  "rank_double": 100,
-  "moves": 4
+  "rank_double": 99,
+  "moves": 3
  },
  {
   "id": "Bo|Seismitoad",
   "rank_half": 99,
   "rank": 99,
-  "rank_double": 101,
-  "moves": 2
+  "rank_double": 100,
+  "moves": 1
  },
  {
   "id": "Alex|Crobat",
-  "rank_half": 102,
+  "rank_half": 100,
   "rank": 100,
   "rank_double": 97,
-  "moves": 5
- },
- {
-  "id": "Ethan|Haunter",
-  "rank_half": 100,
-  "rank": 101,
-  "rank_double": 98,
   "moves": 3
  },
  {
   "id": "Bo|Pikachu",
   "rank_half": 101,
-  "rank": 102,
+  "rank": 101,
   "rank_double": 102,
   "moves": 1
  },
  {
+  "id": "Ethan|Haunter",
+  "rank_half": 106,
+  "rank": 102,
+  "rank_double": 101,
+  "moves": 5
+ },
+ {
   "id": "Danny|Golbat",
-  "rank_half": 103,
+  "rank_half": 102,
   "rank": 103,
   "rank_double": 103,
-  "moves": 0
+  "moves": 1
  },
  {
   "id": "Dennis|Moltres",
-  "rank_half": 104,
+  "rank_half": 103,
   "rank": 104,
   "rank_double": 104,
-  "moves": 0
+  "moves": 1
  },
  {
   "id": "Danny|Cobalion",
-  "rank_half": 105,
+  "rank_half": 104,
   "rank": 105,
   "rank_double": 105,
-  "moves": 0
+  "moves": 1
  },
  {
   "id": "Bo|Haxorus",
-  "rank_half": 106,
+  "rank_half": 105,
   "rank": 106,
   "rank_double": 106,
-  "moves": 0
+  "moves": 1
  },
  {
   "id": "Alex|Rotom-Wash",
@@ -759,46 +759,46 @@
   "id": "Bo|Darmanitan",
   "rank_half": 109,
   "rank": 109,
+  "rank_double": 110,
+  "moves": 1
+ },
+ {
+  "id": "Ethan|Zoroark",
+  "rank_half": 110,
+  "rank": 110,
   "rank_double": 109,
-  "moves": 0
+  "moves": 1
  },
  {
   "id": "David Kim|Quagsire",
-  "rank_half": 110,
-  "rank": 110,
-  "rank_double": 110,
-  "moves": 0
- },
- {
-  "id": "David Kim|Rhyperior",
   "rank_half": 111,
   "rank": 111,
   "rank_double": 111,
   "moves": 0
  },
  {
-  "id": "Bo|Lucario",
+  "id": "David Kim|Rhyperior",
   "rank_half": 112,
   "rank": 112,
   "rank_double": 112,
   "moves": 0
  },
  {
-  "id": "Dzzy|Krookodile",
+  "id": "Bo|Lucario",
   "rank_half": 113,
   "rank": 113,
   "rank_double": 113,
   "moves": 0
  },
  {
-  "id": "Brayden|Vulpix",
+  "id": "Dzzy|Krookodile",
   "rank_half": 114,
   "rank": 114,
   "rank_double": 114,
   "moves": 0
  },
  {
-  "id": "Ethan|Zoroark",
+  "id": "Brayden|Vulpix",
   "rank_half": 115,
   "rank": 115,
   "rank_double": 115,
