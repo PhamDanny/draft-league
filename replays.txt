@@ -100,6 +100,6 @@ https://replay.pokemonshowdown.com/gen5doublescustomgame-2725368759
 https://replay.pokemonshowdown.com/gen5doublescustomgame-2725371605
 https://replay.pokemonshowdown.com/gen5doublescustomgame-2725374946
 https://replay.pokemonshowdown.com/gen5doublescustomgame-2725378537
-replays/alexdennyg1
-replays/alexdennyg2
-replays/alexdennyg3
+replays/alexdennyg1.html
+replays/alexdennyg2.html
+replays/alexdennyg3.html
