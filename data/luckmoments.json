@@ -962,6 +962,45 @@
   "id": "m73"
  },
  {
+  "game": "2726484182",
+  "week": 9,
+  "gnum": 2,
+  "matchup": "Alex vs Dennis",
+  "turn": 9,
+  "what": "Gothitelle's Psychic was a critical hit on Lanturn",
+  "odds": 0.06,
+  "replay": "replays/alexdennyg2.html",
+  "lucky": "Alex",
+  "unlucky": "Dennis",
+  "id": "m74"
+ },
+ {
+  "game": "2726487906",
+  "week": 9,
+  "gnum": 3,
+  "matchup": "Alex vs Dennis",
+  "turn": 5,
+  "what": "Darkrai's Ice Beam was a critical hit on Tyranitar",
+  "odds": 0.06,
+  "replay": "replays/alexdennyg3.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m75"
+ },
+ {
+  "game": "2726487906",
+  "week": 9,
+  "gnum": 3,
+  "matchup": "Alex vs Dennis",
+  "turn": 6,
+  "what": "Tornadus-Therian's Air Slash was a critical hit on Tangrowth",
+  "odds": 0.06,
+  "replay": "replays/alexdennyg3.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m76"
+ },
+ {
   "game": "2695413030",
   "week": 1,
   "gnum": 1,
@@ -972,7 +1011,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2695413030",
   "lucky": "Brayden",
   "unlucky": "Bo",
-  "id": "m74"
+  "id": "m77"
  },
  {
   "game": "2695413030",
@@ -985,7 +1024,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2695413030",
   "lucky": "Brayden",
   "unlucky": "Bo",
-  "id": "m75"
+  "id": "m78"
  },
  {
   "game": "2699305959",
@@ -998,7 +1037,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2699305959",
   "lucky": "Bo",
   "unlucky": "Dzzy",
-  "id": "m76"
+  "id": "m79"
  },
  {
   "game": "2699305959",
@@ -1011,7 +1050,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2699305959",
   "lucky": "Bo",
   "unlucky": "Dzzy",
-  "id": "m77"
+  "id": "m80"
  },
  {
   "game": "2700176469",
@@ -1024,7 +1063,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700176469",
   "lucky": "Connor",
   "unlucky": "David Kim",
-  "id": "m78"
+  "id": "m81"
  },
  {
   "game": "2700176469",
@@ -1037,7 +1076,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700176469",
   "lucky": "Connor",
   "unlucky": "David Kim",
-  "id": "m79"
+  "id": "m82"
  },
  {
   "game": "2700271309",
@@ -1050,7 +1089,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700271309",
   "lucky": "Dennis",
   "unlucky": "Danny",
-  "id": "m80"
+  "id": "m83"
  },
  {
   "game": "2703145418",
@@ -1063,7 +1102,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703145418",
   "lucky": "Connor",
   "unlucky": "Bo",
-  "id": "m81"
+  "id": "m84"
  },
  {
   "game": "2703145418",
@@ -1076,7 +1115,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703145418",
   "lucky": "Connor",
   "unlucky": "Bo",
-  "id": "m82"
+  "id": "m85"
  },
  {
   "game": "2703149394",
@@ -1089,7 +1128,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703149394",
   "lucky": "Connor",
   "unlucky": "Bo",
-  "id": "m83"
+  "id": "m86"
  },
  {
   "game": "2703157167",
@@ -1102,7 +1141,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703157167",
   "lucky": "Max",
   "unlucky": "David Kim",
-  "id": "m84"
+  "id": "m87"
  },
  {
   "game": "2704696809",
@@ -1115,7 +1154,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2704696809",
   "lucky": "Dzzy",
   "unlucky": "Alex",
-  "id": "m85"
+  "id": "m88"
  },
  {
   "game": "2704703137",
@@ -1128,7 +1167,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2704703137",
   "lucky": "Dzzy",
   "unlucky": "Alex",
-  "id": "m86"
+  "id": "m89"
  },
  {
   "game": "2706590747",
@@ -1141,7 +1180,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706590747",
   "lucky": "Brayden",
   "unlucky": "Connor",
-  "id": "m87"
+  "id": "m90"
  },
  {
   "game": "2706626343",
@@ -1154,7 +1193,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706626343",
   "lucky": "Connor",
   "unlucky": "Brayden",
-  "id": "m88"
+  "id": "m91"
  },
  {
   "game": "2706632014",
@@ -1167,7 +1206,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706632014",
   "lucky": "Connor",
   "unlucky": "Brayden",
-  "id": "m89"
+  "id": "m92"
  },
  {
   "game": "2707496957",
@@ -1180,7 +1219,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707496957",
   "lucky": "Dennis",
   "unlucky": "Ethan",
-  "id": "m90"
+  "id": "m93"
  },
  {
   "game": "2707504678",
@@ -1193,7 +1232,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707504678",
   "lucky": "Dzzy",
   "unlucky": "David Kim",
-  "id": "m91"
+  "id": "m94"
  },
  {
   "game": "2707504678",
@@ -1206,7 +1245,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707504678",
   "lucky": "Dzzy",
   "unlucky": "David Kim",
-  "id": "m92"
+  "id": "m95"
  },
  {
   "game": "2707997564",
@@ -1219,7 +1258,7 @@
   "replay": "replays/Gen5DoublesCustomGame-2026-11-01-wizior-nikeja3.html",
   "lucky": "Bo",
   "unlucky": "Alex",
-  "id": "m93"
+  "id": "m96"
  },
  {
   "game": "2708015115",
@@ -1232,7 +1271,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2708015115",
   "lucky": "Bo",
   "unlucky": "Alex",
-  "id": "m94"
+  "id": "m97"
  },
  {
   "game": "kbus6lnon4epfaxnhvit9ketljxqec1pw",
@@ -1245,7 +1284,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706578313-kbus6lnon4epfaxnhvit9ketljxqec1pw",
   "lucky": "Max",
   "unlucky": "Danny",
-  "id": "m95"
+  "id": "m98"
  },
  {
   "game": "kbus6lnon4epfaxnhvit9ketljxqec1pw",
@@ -1258,7 +1297,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706578313-kbus6lnon4epfaxnhvit9ketljxqec1pw",
   "lucky": "Max",
   "unlucky": "Danny",
-  "id": "m96"
+  "id": "m99"
  },
  {
   "game": "2710805765",
@@ -1271,7 +1310,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2710805765",
   "lucky": "Connor",
   "unlucky": "Danny",
-  "id": "m97"
+  "id": "m100"
  },
  {
   "game": "2711184417",
@@ -1284,7 +1323,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711184417",
   "lucky": "David Kim",
   "unlucky": "Alex",
-  "id": "m98"
+  "id": "m101"
  },
  {
   "game": "2711184417",
@@ -1297,7 +1336,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711184417",
   "lucky": "Alex",
   "unlucky": "David Kim",
-  "id": "m99"
+  "id": "m102"
  },
  {
   "game": "2711193088",
@@ -1310,7 +1349,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711193088",
   "lucky": "David Kim",
   "unlucky": "Alex",
-  "id": "m100"
+  "id": "m103"
  },
  {
   "game": "2713345125",
@@ -1323,7 +1362,7 @@
   "replay": "replays/Gen5DoublesCustomGame-2026-11-12-dzzy444-wienerdogmaster.html",
   "lucky": "Dzzy",
   "unlucky": "Ethan",
-  "id": "m101"
+  "id": "m104"
  },
  {
   "game": "2713349250",
@@ -1336,7 +1375,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2713349250",
   "lucky": "Ethan",
   "unlucky": "Dzzy",
-  "id": "m102"
+  "id": "m105"
  },
  {
   "game": "2714205882",
@@ -1349,7 +1388,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2714205882",
   "lucky": "Max",
   "unlucky": "Bo",
-  "id": "m103"
+  "id": "m106"
  },
  {
   "game": "2714211188",
@@ -1362,7 +1401,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2714211188",
   "lucky": "Max",
   "unlucky": "Bo",
-  "id": "m104"
+  "id": "m107"
  },
  {
   "game": "2715220385",
@@ -1375,7 +1414,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2715220385",
   "lucky": "Dennis",
   "unlucky": "David Kim",
-  "id": "m105"
+  "id": "m108"
  },
  {
   "game": "2717596513",
@@ -1388,7 +1427,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2717596513",
   "lucky": "Dzzy",
   "unlucky": "Connor",
-  "id": "m106"
+  "id": "m109"
  },
  {
   "game": "2717596513",
@@ -1401,7 +1440,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2717596513",
   "lucky": "Dzzy",
   "unlucky": "Connor",
-  "id": "m107"
+  "id": "m110"
  },
  {
   "game": "2717747092",
@@ -1414,7 +1453,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2717747092",
   "lucky": "Alex",
   "unlucky": "Max",
-  "id": "m108"
+  "id": "m111"
  },
  {
   "game": "2717747092",
@@ -1427,7 +1466,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2717747092",
   "lucky": "Max",
   "unlucky": "Alex",
-  "id": "m109"
+  "id": "m112"
  },
  {
   "game": "2717749887",
@@ -1440,7 +1479,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2717749887",
   "lucky": "Alex",
   "unlucky": "Max",
-  "id": "m110"
+  "id": "m113"
  },
  {
   "game": "2718092791",
@@ -1453,7 +1492,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718092791",
   "lucky": "Ethan",
   "unlucky": "Brayden",
-  "id": "m111"
+  "id": "m114"
  },
  {
   "game": "2718092791",
@@ -1466,7 +1505,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718092791",
   "lucky": "Brayden",
   "unlucky": "Ethan",
-  "id": "m112"
+  "id": "m115"
  },
  {
   "game": "2718099368",
@@ -1479,7 +1518,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718099368",
   "lucky": "Brayden",
   "unlucky": "Ethan",
-  "id": "m113"
+  "id": "m116"
  },
  {
   "game": "2719615182",
@@ -1492,7 +1531,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2719615182",
   "lucky": "Dzzy",
   "unlucky": "Danny",
-  "id": "m114"
+  "id": "m117"
  },
  {
   "game": "2721546509",
@@ -1505,7 +1544,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721546509",
   "lucky": "Max",
   "unlucky": "Ethan",
-  "id": "m115"
+  "id": "m118"
  },
  {
   "game": "2721546509",
@@ -1518,7 +1557,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721546509",
   "lucky": "Ethan",
   "unlucky": "Max",
-  "id": "m116"
+  "id": "m119"
  },
  {
   "game": "2721554195",
@@ -1531,7 +1570,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721554195",
   "lucky": "Ethan",
   "unlucky": "Max",
-  "id": "m117"
+  "id": "m120"
  },
  {
   "game": "2721554195",
@@ -1544,7 +1583,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721554195",
   "lucky": "Ethan",
   "unlucky": "Max",
-  "id": "m118"
+  "id": "m121"
  },
  {
   "game": "2721554195",
@@ -1557,7 +1596,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721554195",
   "lucky": "Ethan",
   "unlucky": "Max",
-  "id": "m119"
+  "id": "m122"
  },
  {
   "game": "2721563902",
@@ -1570,7 +1609,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721563902",
   "lucky": "Ethan",
   "unlucky": "Max",
-  "id": "m120"
+  "id": "m123"
  },
  {
   "game": "2722090817",
@@ -1583,7 +1622,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2722090817",
   "lucky": "Bo",
   "unlucky": "David Kim",
-  "id": "m121"
+  "id": "m124"
  },
  {
   "game": "2725313350",
@@ -1596,7 +1635,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725313350",
   "lucky": "David Kim",
   "unlucky": "Brayden",
-  "id": "m122"
+  "id": "m125"
  },
  {
   "game": "2725359544",
@@ -1609,7 +1648,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725359544",
   "lucky": "Ethan",
   "unlucky": "Connor",
-  "id": "m123"
+  "id": "m126"
  },
  {
   "game": "2725374946",
@@ -1622,7 +1661,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725374946",
   "lucky": "Dzzy",
   "unlucky": "Max",
-  "id": "m124"
+  "id": "m127"
  },
  {
   "game": "2725374946",
@@ -1635,7 +1674,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725374946",
   "lucky": "Dzzy",
   "unlucky": "Max",
-  "id": "m125"
+  "id": "m128"
  },
  {
   "game": "2725374946",
@@ -1648,7 +1687,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725374946",
   "lucky": "Dzzy",
   "unlucky": "Max",
-  "id": "m126"
+  "id": "m129"
  },
  {
   "game": "2725378537",
@@ -1661,7 +1700,46 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725378537",
   "lucky": "Dzzy",
   "unlucky": "Max",
-  "id": "m127"
+  "id": "m130"
+ },
+ {
+  "game": "2726480187",
+  "week": 9,
+  "gnum": 1,
+  "matchup": "Alex vs Dennis",
+  "turn": 1,
+  "what": "Tyranitar's Rock Slide missed Scizor (90% accurate)",
+  "odds": 0.1,
+  "replay": "replays/alexdennyg1.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m131"
+ },
+ {
+  "game": "2726480187",
+  "week": 9,
+  "gnum": 1,
+  "matchup": "Alex vs Dennis",
+  "turn": 3,
+  "what": "Cradily's Toxic missed Scizor (90% accurate)",
+  "odds": 0.1,
+  "replay": "replays/alexdennyg1.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m132"
+ },
+ {
+  "game": "2726484182",
+  "week": 9,
+  "gnum": 2,
+  "matchup": "Alex vs Dennis",
+  "turn": 1,
+  "what": "Metagross's Zen Headbutt missed Hitmontop (90% accurate)",
+  "odds": 0.1,
+  "replay": "replays/alexdennyg2.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m133"
  },
  {
   "game": "2695417408",
@@ -1674,7 +1752,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2695417408",
   "lucky": "Brayden",
   "unlucky": "Bo",
-  "id": "m128"
+  "id": "m134"
  },
  {
   "game": "2695417408",
@@ -1687,7 +1765,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2695417408",
   "lucky": "Bo",
   "unlucky": "Brayden",
-  "id": "m129"
+  "id": "m135"
  },
  {
   "game": "2700271309",
@@ -1700,7 +1778,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700271309",
   "lucky": "Danny",
   "unlucky": "Dennis",
-  "id": "m130"
+  "id": "m136"
  },
  {
   "game": "2700807864",
@@ -1713,7 +1791,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700807864",
   "lucky": "Brayden",
   "unlucky": "Max",
-  "id": "m131"
+  "id": "m137"
  },
  {
   "game": "2700807864",
@@ -1726,7 +1804,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700807864",
   "lucky": "Brayden",
   "unlucky": "Max",
-  "id": "m132"
+  "id": "m138"
  },
  {
   "game": "2700817133",
@@ -1739,7 +1817,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700817133",
   "lucky": "Brayden",
   "unlucky": "Max",
-  "id": "m133"
+  "id": "m139"
  },
  {
   "game": "2700853719",
@@ -1752,7 +1830,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700853719",
   "lucky": "Ethan",
   "unlucky": "Alex",
-  "id": "m134"
+  "id": "m140"
  },
  {
   "game": "2700859652",
@@ -1765,7 +1843,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700859652",
   "lucky": "Alex",
   "unlucky": "Ethan",
-  "id": "m135"
+  "id": "m141"
  },
  {
   "game": "2703148857",
@@ -1778,7 +1856,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703148857",
   "lucky": "Max",
   "unlucky": "David Kim",
-  "id": "m136"
+  "id": "m142"
  },
  {
   "game": "2703717005",
@@ -1791,7 +1869,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703717005",
   "lucky": "Danny",
   "unlucky": "Ethan",
-  "id": "m137"
+  "id": "m143"
  },
  {
   "game": "2703717005",
@@ -1804,7 +1882,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703717005",
   "lucky": "Ethan",
   "unlucky": "Danny",
-  "id": "m138"
+  "id": "m144"
  },
  {
   "game": "2703719604",
@@ -1817,7 +1895,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703719604",
   "lucky": "Ethan",
   "unlucky": "Danny",
-  "id": "m139"
+  "id": "m145"
  },
  {
   "game": "2703719604",
@@ -1830,7 +1908,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703719604",
   "lucky": "Ethan",
   "unlucky": "Danny",
-  "id": "m140"
+  "id": "m146"
  },
  {
   "game": "2706590747",
@@ -1843,7 +1921,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706590747",
   "lucky": "Brayden",
   "unlucky": "Connor",
-  "id": "m141"
+  "id": "m147"
  },
  {
   "game": "2706626343",
@@ -1856,7 +1934,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706626343",
   "lucky": "Brayden",
   "unlucky": "Connor",
-  "id": "m142"
+  "id": "m148"
  },
  {
   "game": "2706632014",
@@ -1869,7 +1947,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706632014",
   "lucky": "Brayden",
   "unlucky": "Connor",
-  "id": "m143"
+  "id": "m149"
  },
  {
   "game": "2707496957",
@@ -1882,7 +1960,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707496957",
   "lucky": "Ethan",
   "unlucky": "Dennis",
-  "id": "m144"
+  "id": "m150"
  },
  {
   "game": "2707496957",
@@ -1895,7 +1973,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707496957",
   "lucky": "Dennis",
   "unlucky": "Ethan",
-  "id": "m145"
+  "id": "m151"
  },
  {
   "game": "d8a1foi3lxecbntyycdvmhn6p7vtmnepw",
@@ -1908,7 +1986,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706573984-d8a1foi3lxecbntyycdvmhn6p7vtmnepw",
   "lucky": "Danny",
   "unlucky": "Max",
-  "id": "m146"
+  "id": "m152"
  },
  {
   "game": "d8a1foi3lxecbntyycdvmhn6p7vtmnepw",
@@ -1921,7 +1999,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706573984-d8a1foi3lxecbntyycdvmhn6p7vtmnepw",
   "lucky": "Max",
   "unlucky": "Danny",
-  "id": "m147"
+  "id": "m153"
  },
  {
   "game": "kbus6lnon4epfaxnhvit9ketljxqec1pw",
@@ -1934,7 +2012,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706578313-kbus6lnon4epfaxnhvit9ketljxqec1pw",
   "lucky": "Danny",
   "unlucky": "Max",
-  "id": "m148"
+  "id": "m154"
  },
  {
   "game": "2709851288",
@@ -1947,7 +2025,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2709851288",
   "lucky": "Brayden",
   "unlucky": "Dzzy",
-  "id": "m149"
+  "id": "m155"
  },
  {
   "game": "2711181186",
@@ -1960,7 +2038,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711181186",
   "lucky": "Dennis",
   "unlucky": "Max",
-  "id": "m150"
+  "id": "m156"
  },
  {
   "game": "2711181186",
@@ -1973,7 +2051,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711181186",
   "lucky": "Dennis",
   "unlucky": "Max",
-  "id": "m151"
+  "id": "m157"
  },
  {
   "game": "2717596513",
@@ -1986,7 +2064,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2717596513",
   "lucky": "Connor",
   "unlucky": "Dzzy",
-  "id": "m152"
+  "id": "m158"
  },
  {
   "game": "2718092791",
@@ -1999,7 +2077,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718092791",
   "lucky": "Brayden",
   "unlucky": "Ethan",
-  "id": "m153"
+  "id": "m159"
  },
  {
   "game": "2718092791",
@@ -2012,7 +2090,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718092791",
   "lucky": "Ethan",
   "unlucky": "Brayden",
-  "id": "m154"
+  "id": "m160"
  },
  {
   "game": "2718092791",
@@ -2025,7 +2103,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718092791",
   "lucky": "Ethan",
   "unlucky": "Brayden",
-  "id": "m155"
+  "id": "m161"
  },
  {
   "game": "2718108977",
@@ -2038,7 +2116,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718108977",
   "lucky": "Dennis",
   "unlucky": "Bo",
-  "id": "m156"
+  "id": "m162"
  },
  {
   "game": "2719615182",
@@ -2051,7 +2129,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2719615182",
   "lucky": "Danny",
   "unlucky": "Dzzy",
-  "id": "m157"
+  "id": "m163"
  },
  {
   "game": "2721563902",
@@ -2064,7 +2142,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721563902",
   "lucky": "Max",
   "unlucky": "Ethan",
-  "id": "m158"
+  "id": "m164"
  },
  {
   "game": "2725313350",
@@ -2077,7 +2155,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725313350",
   "lucky": "David Kim",
   "unlucky": "Brayden",
-  "id": "m159"
+  "id": "m165"
  },
  {
   "game": "2725352469",
@@ -2090,7 +2168,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725352469",
   "lucky": "Ethan",
   "unlucky": "Connor",
-  "id": "m160"
+  "id": "m166"
  },
  {
   "game": "2725359544",
@@ -2103,7 +2181,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725359544",
   "lucky": "Ethan",
   "unlucky": "Connor",
-  "id": "m161"
+  "id": "m167"
  },
  {
   "game": "2725359544",
@@ -2116,7 +2194,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725359544",
   "lucky": "Ethan",
   "unlucky": "Connor",
-  "id": "m162"
+  "id": "m168"
  },
  {
   "game": "2725359544",
@@ -2129,7 +2207,46 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725359544",
   "lucky": "Ethan",
   "unlucky": "Connor",
-  "id": "m163"
+  "id": "m169"
+ },
+ {
+  "game": "2726484182",
+  "week": 9,
+  "gnum": 2,
+  "matchup": "Alex vs Dennis",
+  "turn": 7,
+  "what": "Gothitelle's Psychic lowered the stats of Lanturn (10%)",
+  "odds": 0.1,
+  "replay": "replays/alexdennyg2.html",
+  "lucky": "Alex",
+  "unlucky": "Dennis",
+  "id": "m170"
+ },
+ {
+  "game": "2726484182",
+  "week": 9,
+  "gnum": 2,
+  "matchup": "Alex vs Dennis",
+  "turn": 12,
+  "what": "Cresselia's Psychic lowered the stats of Rotom-Wash (10%)",
+  "odds": 0.1,
+  "replay": "replays/alexdennyg2.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m171"
+ },
+ {
+  "game": "2726487906",
+  "week": 9,
+  "gnum": 3,
+  "matchup": "Alex vs Dennis",
+  "turn": 3,
+  "what": "Darkrai's Ice Beam froze Tyranitar (10%)",
+  "odds": 0.1,
+  "replay": "replays/alexdennyg3.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m172"
  },
  {
   "game": "2696468150",
@@ -2142,7 +2259,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2696468150",
   "lucky": "Danny",
   "unlucky": "Alex",
-  "id": "m164"
+  "id": "m173"
  },
  {
   "game": "2710810790",
@@ -2155,7 +2272,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2710810790",
   "lucky": "Danny",
   "unlucky": "Connor",
-  "id": "m165"
+  "id": "m174"
  },
  {
   "game": "2717600522",
@@ -2168,7 +2285,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2717600522",
   "lucky": "Dzzy",
   "unlucky": "Connor",
-  "id": "m166"
+  "id": "m175"
  },
  {
   "game": "2703148857",
@@ -2181,7 +2298,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703148857",
   "lucky": "Max",
   "unlucky": "David Kim",
-  "id": "m167"
+  "id": "m176"
  },
  {
   "game": "2703169361",
@@ -2194,7 +2311,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703169361",
   "lucky": "Max",
   "unlucky": "David Kim",
-  "id": "m168"
+  "id": "m177"
  },
  {
   "game": "2707511616",
@@ -2207,7 +2324,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707511616",
   "lucky": "Dzzy",
   "unlucky": "David Kim",
-  "id": "m169"
+  "id": "m178"
  },
  {
   "game": "2707997564",
@@ -2220,7 +2337,7 @@
   "replay": "replays/Gen5DoublesCustomGame-2026-11-01-wizior-nikeja3.html",
   "lucky": "Bo",
   "unlucky": "Alex",
-  "id": "m170"
+  "id": "m179"
  },
  {
   "game": "2709847817",
@@ -2233,7 +2350,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2709847817",
   "lucky": "Brayden",
   "unlucky": "Dzzy",
-  "id": "m171"
+  "id": "m180"
  },
  {
   "game": "2711184417",
@@ -2246,7 +2363,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711184417",
   "lucky": "David Kim",
   "unlucky": "Alex",
-  "id": "m172"
+  "id": "m181"
  },
  {
   "game": "2715218969",
@@ -2259,7 +2376,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2715218969",
   "lucky": "Dennis",
   "unlucky": "David Kim",
-  "id": "m173"
+  "id": "m182"
  },
  {
   "game": "2715220385",
@@ -2272,7 +2389,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2715220385",
   "lucky": "Dennis",
   "unlucky": "David Kim",
-  "id": "m174"
+  "id": "m183"
  },
  {
   "game": "2715220385",
@@ -2285,7 +2402,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2715220385",
   "lucky": "Dennis",
   "unlucky": "David Kim",
-  "id": "m175"
+  "id": "m184"
  },
  {
   "game": "2722077818",
@@ -2298,7 +2415,20 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2722077818",
   "lucky": "Bo",
   "unlucky": "David Kim",
-  "id": "m176"
+  "id": "m185"
+ },
+ {
+  "game": "2726484182",
+  "week": 9,
+  "gnum": 2,
+  "matchup": "Alex vs Dennis",
+  "turn": 9,
+  "what": "Metagross's Meteor Mash missed Darkrai (85% accurate)",
+  "odds": 0.15,
+  "replay": "replays/alexdennyg2.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m186"
  },
  {
   "game": "2703719604",
@@ -2311,7 +2441,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703719604",
   "lucky": "Danny",
   "unlucky": "Ethan",
-  "id": "m177"
+  "id": "m187"
  },
  {
   "game": "2710805765",
@@ -2324,7 +2454,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2710805765",
   "lucky": "Danny",
   "unlucky": "Connor",
-  "id": "m178"
+  "id": "m188"
  },
  {
   "game": "2717749887",
@@ -2337,7 +2467,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2717749887",
   "lucky": "Max",
   "unlucky": "Alex",
-  "id": "m179"
+  "id": "m189"
  },
  {
   "game": "2719615182",
@@ -2350,7 +2480,20 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2719615182",
   "lucky": "Danny",
   "unlucky": "Dzzy",
-  "id": "m180"
+  "id": "m190"
+ },
+ {
+  "game": "2726484182",
+  "week": 9,
+  "gnum": 2,
+  "matchup": "Alex vs Dennis",
+  "turn": 17,
+  "what": "Rotom-Wash's Hydro Pump missed Cresselia (80% accurate)",
+  "odds": 0.2,
+  "replay": "replays/alexdennyg2.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m191"
  },
  {
   "game": "2695417408",
@@ -2363,7 +2506,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2695417408",
   "lucky": "Bo",
   "unlucky": "Brayden",
-  "id": "m181"
+  "id": "m192"
  },
  {
   "game": "2700807864",
@@ -2376,7 +2519,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700807864",
   "lucky": "Brayden",
   "unlucky": "Max",
-  "id": "m182"
+  "id": "m193"
  },
  {
   "game": "2700817133",
@@ -2389,7 +2532,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700817133",
   "lucky": "Max",
   "unlucky": "Brayden",
-  "id": "m183"
+  "id": "m194"
  },
  {
   "game": "2700817133",
@@ -2402,7 +2545,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700817133",
   "lucky": "Brayden",
   "unlucky": "Max",
-  "id": "m184"
+  "id": "m195"
  },
  {
   "game": "2704645206",
@@ -2415,7 +2558,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2704645206",
   "lucky": "Brayden",
   "unlucky": "Dennis",
-  "id": "m185"
+  "id": "m196"
  },
  {
   "game": "2704645206",
@@ -2428,7 +2571,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2704645206",
   "lucky": "Brayden",
   "unlucky": "Dennis",
-  "id": "m186"
+  "id": "m197"
  },
  {
   "game": "2704703137",
@@ -2441,7 +2584,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2704703137",
   "lucky": "Alex",
   "unlucky": "Dzzy",
-  "id": "m187"
+  "id": "m198"
  },
  {
   "game": "2714717527",
@@ -2454,7 +2597,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2714717527",
   "lucky": "Brayden",
   "unlucky": "Danny",
-  "id": "m188"
+  "id": "m199"
  },
  {
   "game": "2718092791",
@@ -2467,7 +2610,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718092791",
   "lucky": "Brayden",
   "unlucky": "Ethan",
-  "id": "m189"
+  "id": "m200"
  },
  {
   "game": "2718092791",
@@ -2480,7 +2623,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718092791",
   "lucky": "Brayden",
   "unlucky": "Ethan",
-  "id": "m190"
+  "id": "m201"
  },
  {
   "game": "2718102134",
@@ -2493,7 +2636,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718102134",
   "lucky": "Bo",
   "unlucky": "Dennis",
-  "id": "m191"
+  "id": "m202"
  },
  {
   "game": "2718108977",
@@ -2506,7 +2649,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718108977",
   "lucky": "Bo",
   "unlucky": "Dennis",
-  "id": "m192"
+  "id": "m203"
  },
  {
   "game": "2725313350",
@@ -2519,7 +2662,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725313350",
   "lucky": "Brayden",
   "unlucky": "David Kim",
-  "id": "m193"
+  "id": "m204"
  },
  {
   "game": "2725352469",
@@ -2532,7 +2675,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725352469",
   "lucky": "Connor",
   "unlucky": "Ethan",
-  "id": "m194"
+  "id": "m205"
  },
  {
   "game": "2725378537",
@@ -2545,7 +2688,46 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725378537",
   "lucky": "Dzzy",
   "unlucky": "Max",
-  "id": "m195"
+  "id": "m206"
+ },
+ {
+  "game": "2726484182",
+  "week": 9,
+  "gnum": 2,
+  "matchup": "Alex vs Dennis",
+  "turn": 8,
+  "what": "Metagross's Zen Headbutt flinched Lanturn (20%)",
+  "odds": 0.2,
+  "replay": "replays/alexdennyg2.html",
+  "lucky": "Alex",
+  "unlucky": "Dennis",
+  "id": "m207"
+ },
+ {
+  "game": "2726484182",
+  "week": 9,
+  "gnum": 2,
+  "matchup": "Alex vs Dennis",
+  "turn": 11,
+  "what": "Darkrai's Dark Pulse flinched Metagross (20%)",
+  "odds": 0.2,
+  "replay": "replays/alexdennyg2.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m208"
+ },
+ {
+  "game": "2726484182",
+  "week": 9,
+  "gnum": 2,
+  "matchup": "Alex vs Dennis",
+  "turn": 12,
+  "what": "Darkrai's Dark Pulse flinched Gothitelle (20%)",
+  "odds": 0.2,
+  "replay": "replays/alexdennyg2.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m209"
  },
  {
   "game": "2696363795",
@@ -2558,7 +2740,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2696363795",
   "lucky": "Ethan",
   "unlucky": "David Kim",
-  "id": "m196"
+  "id": "m210"
  },
  {
   "game": "2696363795",
@@ -2571,7 +2753,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2696363795",
   "lucky": "Ethan",
   "unlucky": "David Kim",
-  "id": "m197"
+  "id": "m211"
  },
  {
   "game": "2696363795",
@@ -2584,7 +2766,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2696363795",
   "lucky": "Ethan",
   "unlucky": "David Kim",
-  "id": "m198"
+  "id": "m212"
  },
  {
   "game": "2696369469",
@@ -2597,7 +2779,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2696369469",
   "lucky": "Ethan",
   "unlucky": "David Kim",
-  "id": "m199"
+  "id": "m213"
  },
  {
   "game": "2696369469",
@@ -2610,7 +2792,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2696369469",
   "lucky": "Ethan",
   "unlucky": "David Kim",
-  "id": "m200"
+  "id": "m214"
  },
  {
   "game": "2696374950",
@@ -2623,7 +2805,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2696374950",
   "lucky": "Ethan",
   "unlucky": "David Kim",
-  "id": "m201"
+  "id": "m215"
  },
  {
   "game": "2699305959",
@@ -2636,7 +2818,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2699305959",
   "lucky": "Bo",
   "unlucky": "Dzzy",
-  "id": "m202"
+  "id": "m216"
  },
  {
   "game": "2700859652",
@@ -2649,7 +2831,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700859652",
   "lucky": "Alex",
   "unlucky": "Ethan",
-  "id": "m203"
+  "id": "m217"
  },
  {
   "game": "2700859652",
@@ -2662,7 +2844,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700859652",
   "lucky": "Ethan",
   "unlucky": "Alex",
-  "id": "m204"
+  "id": "m218"
  },
  {
   "game": "2703157167",
@@ -2675,7 +2857,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703157167",
   "lucky": "David Kim",
   "unlucky": "Max",
-  "id": "m205"
+  "id": "m219"
  },
  {
   "game": "2704703137",
@@ -2688,7 +2870,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2704703137",
   "lucky": "Alex",
   "unlucky": "Dzzy",
-  "id": "m206"
+  "id": "m220"
  },
  {
   "game": "2706632014",
@@ -2701,7 +2883,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706632014",
   "lucky": "Brayden",
   "unlucky": "Connor",
-  "id": "m207"
+  "id": "m221"
  },
  {
   "game": "2706632014",
@@ -2714,7 +2896,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706632014",
   "lucky": "Brayden",
   "unlucky": "Connor",
-  "id": "m208"
+  "id": "m222"
  },
  {
   "game": "2706632014",
@@ -2727,7 +2909,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706632014",
   "lucky": "Brayden",
   "unlucky": "Connor",
-  "id": "m209"
+  "id": "m223"
  },
  {
   "game": "2707493080",
@@ -2740,7 +2922,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707493080",
   "lucky": "Ethan",
   "unlucky": "Dennis",
-  "id": "m210"
+  "id": "m224"
  },
  {
   "game": "2707504678",
@@ -2753,7 +2935,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707504678",
   "lucky": "David Kim",
   "unlucky": "Dzzy",
-  "id": "m211"
+  "id": "m225"
  },
  {
   "game": "2707504678",
@@ -2766,7 +2948,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707504678",
   "lucky": "David Kim",
   "unlucky": "Dzzy",
-  "id": "m212"
+  "id": "m226"
  },
  {
   "game": "2707504678",
@@ -2779,7 +2961,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707504678",
   "lucky": "Dzzy",
   "unlucky": "David Kim",
-  "id": "m213"
+  "id": "m227"
  },
  {
   "game": "2707504678",
@@ -2792,7 +2974,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707504678",
   "lucky": "Dzzy",
   "unlucky": "David Kim",
-  "id": "m214"
+  "id": "m228"
  },
  {
   "game": "2707504678",
@@ -2805,7 +2987,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707504678",
   "lucky": "Dzzy",
   "unlucky": "David Kim",
-  "id": "m215"
+  "id": "m229"
  },
  {
   "game": "2707511616",
@@ -2818,7 +3000,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707511616",
   "lucky": "Dzzy",
   "unlucky": "David Kim",
-  "id": "m216"
+  "id": "m230"
  },
  {
   "game": "2709847817",
@@ -2831,7 +3013,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2709847817",
   "lucky": "Brayden",
   "unlucky": "Dzzy",
-  "id": "m217"
+  "id": "m231"
  },
  {
   "game": "2710810790",
@@ -2844,7 +3026,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2710810790",
   "lucky": "Danny",
   "unlucky": "Connor",
-  "id": "m218"
+  "id": "m232"
  },
  {
   "game": "2711184417",
@@ -2857,7 +3039,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711184417",
   "lucky": "Alex",
   "unlucky": "David Kim",
-  "id": "m219"
+  "id": "m233"
  },
  {
   "game": "2711184417",
@@ -2870,7 +3052,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711184417",
   "lucky": "Alex",
   "unlucky": "David Kim",
-  "id": "m220"
+  "id": "m234"
  },
  {
   "game": "2711201330",
@@ -2883,7 +3065,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711201330",
   "lucky": "Alex",
   "unlucky": "David Kim",
-  "id": "m221"
+  "id": "m235"
  },
  {
   "game": "2715218969",
@@ -2896,7 +3078,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2715218969",
   "lucky": "Dennis",
   "unlucky": "David Kim",
-  "id": "m222"
+  "id": "m236"
  },
  {
   "game": "2715218969",
@@ -2909,7 +3091,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2715218969",
   "lucky": "David Kim",
   "unlucky": "Dennis",
-  "id": "m223"
+  "id": "m237"
  },
  {
   "game": "2718102134",
@@ -2922,7 +3104,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2718102134",
   "lucky": "Dennis",
   "unlucky": "Bo",
-  "id": "m224"
+  "id": "m238"
  },
  {
   "game": "2721521831",
@@ -2935,7 +3117,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721521831",
   "lucky": "Connor",
   "unlucky": "Dennis",
-  "id": "m225"
+  "id": "m239"
  },
  {
   "game": "2721521831",
@@ -2948,7 +3130,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721521831",
   "lucky": "Connor",
   "unlucky": "Dennis",
-  "id": "m226"
+  "id": "m240"
  },
  {
   "game": "2721525966",
@@ -2961,7 +3143,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721525966",
   "lucky": "Dennis",
   "unlucky": "Connor",
-  "id": "m227"
+  "id": "m241"
  },
  {
   "game": "2721525966",
@@ -2974,7 +3156,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721525966",
   "lucky": "Dennis",
   "unlucky": "Connor",
-  "id": "m228"
+  "id": "m242"
  },
  {
   "game": "2721525966",
@@ -2987,7 +3169,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721525966",
   "lucky": "Dennis",
   "unlucky": "Connor",
-  "id": "m229"
+  "id": "m243"
  },
  {
   "game": "2725313350",
@@ -3000,7 +3182,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725313350",
   "lucky": "Brayden",
   "unlucky": "David Kim",
-  "id": "m230"
+  "id": "m244"
  },
  {
   "game": "2725368759",
@@ -3013,7 +3195,20 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725368759",
   "lucky": "Danny",
   "unlucky": "Bo",
-  "id": "m231"
+  "id": "m245"
+ },
+ {
+  "game": "2726487906",
+  "week": 9,
+  "gnum": 3,
+  "matchup": "Alex vs Dennis",
+  "turn": 7,
+  "what": "Metagross was fully paralyzed",
+  "odds": 0.25,
+  "replay": "replays/alexdennyg3.html",
+  "lucky": "Dennis",
+  "unlucky": "Alex",
+  "id": "m246"
  },
  {
   "game": "2695875340",
@@ -3026,7 +3221,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2695875340",
   "lucky": "Connor",
   "unlucky": "Max",
-  "id": "m232"
+  "id": "m247"
  },
  {
   "game": "2695897212",
@@ -3039,7 +3234,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2695897212",
   "lucky": "Connor",
   "unlucky": "Max",
-  "id": "m233"
+  "id": "m248"
  },
  {
   "game": "2696363795",
@@ -3052,7 +3247,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2696363795",
   "lucky": "David Kim",
   "unlucky": "Ethan",
-  "id": "m234"
+  "id": "m249"
  },
  {
   "game": "2696369469",
@@ -3065,7 +3260,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2696369469",
   "lucky": "David Kim",
   "unlucky": "Ethan",
-  "id": "m235"
+  "id": "m250"
  },
  {
   "game": "2696374950",
@@ -3078,7 +3273,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2696374950",
   "lucky": "David Kim",
   "unlucky": "Ethan",
-  "id": "m236"
+  "id": "m251"
  },
  {
   "game": "2700072500",
@@ -3091,7 +3286,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700072500",
   "lucky": "David Kim",
   "unlucky": "Connor",
-  "id": "m237"
+  "id": "m252"
  },
  {
   "game": "2700079479",
@@ -3104,7 +3299,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700079479",
   "lucky": "David Kim",
   "unlucky": "Connor",
-  "id": "m238"
+  "id": "m253"
  },
  {
   "game": "2700079479",
@@ -3117,7 +3312,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700079479",
   "lucky": "David Kim",
   "unlucky": "Connor",
-  "id": "m239"
+  "id": "m254"
  },
  {
   "game": "2700079479",
@@ -3130,7 +3325,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2700079479",
   "lucky": "David Kim",
   "unlucky": "Connor",
-  "id": "m240"
+  "id": "m255"
  },
  {
   "game": "2703157167",
@@ -3143,7 +3338,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703157167",
   "lucky": "Max",
   "unlucky": "David Kim",
-  "id": "m241"
+  "id": "m256"
  },
  {
   "game": "2703157167",
@@ -3156,7 +3351,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2703157167",
   "lucky": "Max",
   "unlucky": "David Kim",
-  "id": "m242"
+  "id": "m257"
  },
  {
   "game": "2704645206",
@@ -3169,7 +3364,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2704645206",
   "lucky": "Brayden",
   "unlucky": "Dennis",
-  "id": "m243"
+  "id": "m258"
  },
  {
   "game": "2704648705",
@@ -3182,7 +3377,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2704648705",
   "lucky": "Brayden",
   "unlucky": "Dennis",
-  "id": "m244"
+  "id": "m259"
  },
  {
   "game": "2706590747",
@@ -3195,7 +3390,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706590747",
   "lucky": "Brayden",
   "unlucky": "Connor",
-  "id": "m245"
+  "id": "m260"
  },
  {
   "game": "2706632014",
@@ -3208,7 +3403,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706632014",
   "lucky": "Brayden",
   "unlucky": "Connor",
-  "id": "m246"
+  "id": "m261"
  },
  {
   "game": "2706632014",
@@ -3221,7 +3416,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706632014",
   "lucky": "Brayden",
   "unlucky": "Connor",
-  "id": "m247"
+  "id": "m262"
  },
  {
   "game": "2707504678",
@@ -3234,7 +3429,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707504678",
   "lucky": "David Kim",
   "unlucky": "Dzzy",
-  "id": "m248"
+  "id": "m263"
  },
  {
   "game": "2707504678",
@@ -3247,7 +3442,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707504678",
   "lucky": "Dzzy",
   "unlucky": "David Kim",
-  "id": "m249"
+  "id": "m264"
  },
  {
   "game": "2707504678",
@@ -3260,7 +3455,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707504678",
   "lucky": "David Kim",
   "unlucky": "Dzzy",
-  "id": "m250"
+  "id": "m265"
  },
  {
   "game": "2707511616",
@@ -3273,7 +3468,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707511616",
   "lucky": "Dzzy",
   "unlucky": "David Kim",
-  "id": "m251"
+  "id": "m266"
  },
  {
   "game": "2707511616",
@@ -3286,7 +3481,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707511616",
   "lucky": "Dzzy",
   "unlucky": "David Kim",
-  "id": "m252"
+  "id": "m267"
  },
  {
   "game": "2707511616",
@@ -3299,7 +3494,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2707511616",
   "lucky": "Dzzy",
   "unlucky": "David Kim",
-  "id": "m253"
+  "id": "m268"
  },
  {
   "game": "2708015115",
@@ -3312,7 +3507,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2708015115",
   "lucky": "Alex",
   "unlucky": "Bo",
-  "id": "m254"
+  "id": "m269"
  },
  {
   "game": "kbus6lnon4epfaxnhvit9ketljxqec1pw",
@@ -3325,7 +3520,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2706578313-kbus6lnon4epfaxnhvit9ketljxqec1pw",
   "lucky": "Danny",
   "unlucky": "Max",
-  "id": "m255"
+  "id": "m270"
  },
  {
   "game": "2711184417",
@@ -3338,7 +3533,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711184417",
   "lucky": "Alex",
   "unlucky": "David Kim",
-  "id": "m256"
+  "id": "m271"
  },
  {
   "game": "2711185168",
@@ -3351,7 +3546,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711185168",
   "lucky": "Max",
   "unlucky": "Dennis",
-  "id": "m257"
+  "id": "m272"
  },
  {
   "game": "2711185168",
@@ -3364,7 +3559,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711185168",
   "lucky": "Dennis",
   "unlucky": "Max",
-  "id": "m258"
+  "id": "m273"
  },
  {
   "game": "2711193088",
@@ -3377,7 +3572,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2711193088",
   "lucky": "Alex",
   "unlucky": "David Kim",
-  "id": "m259"
+  "id": "m274"
  },
  {
   "game": "2715220385",
@@ -3390,7 +3585,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2715220385",
   "lucky": "Dennis",
   "unlucky": "David Kim",
-  "id": "m260"
+  "id": "m275"
  },
  {
   "game": "2719607642",
@@ -3403,7 +3598,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2719607642",
   "lucky": "Dzzy",
   "unlucky": "Danny",
-  "id": "m261"
+  "id": "m276"
  },
  {
   "game": "2721546509",
@@ -3416,7 +3611,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721546509",
   "lucky": "Ethan",
   "unlucky": "Max",
-  "id": "m262"
+  "id": "m277"
  },
  {
   "game": "2721546509",
@@ -3429,7 +3624,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721546509",
   "lucky": "Ethan",
   "unlucky": "Max",
-  "id": "m263"
+  "id": "m278"
  },
  {
   "game": "2721546509",
@@ -3442,7 +3637,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721546509",
   "lucky": "Ethan",
   "unlucky": "Max",
-  "id": "m264"
+  "id": "m279"
  },
  {
   "game": "2721546509",
@@ -3455,7 +3650,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721546509",
   "lucky": "Ethan",
   "unlucky": "Max",
-  "id": "m265"
+  "id": "m280"
  },
  {
   "game": "2721554195",
@@ -3468,7 +3663,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721554195",
   "lucky": "Max",
   "unlucky": "Ethan",
-  "id": "m266"
+  "id": "m281"
  },
  {
   "game": "2721563902",
@@ -3481,7 +3676,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2721563902",
   "lucky": "Max",
   "unlucky": "Ethan",
-  "id": "m267"
+  "id": "m282"
  },
  {
   "game": "2722077818",
@@ -3494,7 +3689,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2722077818",
   "lucky": "David Kim",
   "unlucky": "Bo",
-  "id": "m268"
+  "id": "m283"
  },
  {
   "game": "2722090817",
@@ -3507,7 +3702,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2722090817",
   "lucky": "Bo",
   "unlucky": "David Kim",
-  "id": "m269"
+  "id": "m284"
  },
  {
   "game": "2722090817",
@@ -3520,7 +3715,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2722090817",
   "lucky": "David Kim",
   "unlucky": "Bo",
-  "id": "m270"
+  "id": "m285"
  },
  {
   "game": "2725308207",
@@ -3533,7 +3728,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725308207",
   "lucky": "David Kim",
   "unlucky": "Brayden",
-  "id": "m271"
+  "id": "m286"
  },
  {
   "game": "2725313350",
@@ -3546,7 +3741,7 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725313350",
   "lucky": "David Kim",
   "unlucky": "Brayden",
-  "id": "m272"
+  "id": "m287"
  },
  {
   "game": "2725378537",
@@ -3559,6 +3754,6 @@
   "replay": "https://replay.pokemonshowdown.com/gen5doublescustomgame-2725378537",
   "lucky": "Max",
   "unlucky": "Dzzy",
-  "id": "m273"
+  "id": "m288"
  }
 ]
